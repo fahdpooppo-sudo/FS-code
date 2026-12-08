@@ -1,0 +1,33 @@
+{
+  "id": "bash",
+  "displayName": "Bash / Shell / Zsh",
+  "extensions": [
+    "sh",
+    "bash",
+    "zsh"
+  ],
+  "keywords": [
+    "if",
+    "then",
+    "else",
+    "elif",
+    "fi",
+    "for",
+    "in",
+    "while",
+    "do",
+    "done",
+    "case",
+    "esac",
+    "function",
+    "echo",
+    "export",
+    "local",
+    "return",
+    "exit",
+    "source"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

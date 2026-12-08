@@ -1,0 +1,26 @@
+{
+  "id": "matlab",
+  "displayName": "MATLAB / Octave",
+  "extensions": [
+    "mat",
+    "mlx"
+  ],
+  "keywords": [
+    "function",
+    "end",
+    "if",
+    "elseif",
+    "else",
+    "for",
+    "while",
+    "switch",
+    "case",
+    "return",
+    "disp",
+    "true",
+    "false"
+  ],
+  "lineComment": "%",
+  "blockCommentStart": "%{",
+  "blockCommentEnd": "%}"
+}

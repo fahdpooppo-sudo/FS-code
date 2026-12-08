@@ -1,0 +1,24 @@
+{
+  "id": "svelte",
+  "displayName": "Svelte",
+  "extensions": [
+    "svelte"
+  ],
+  "keywords": [
+    "script",
+    "style",
+    "each",
+    "if",
+    "else",
+    "await",
+    "then",
+    "catch",
+    "let",
+    "const",
+    "export",
+    "import"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "<!--",
+  "blockCommentEnd": "-->"
+}

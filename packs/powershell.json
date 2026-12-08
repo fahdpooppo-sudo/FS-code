@@ -1,0 +1,28 @@
+{
+  "id": "powershell",
+  "displayName": "PowerShell",
+  "extensions": [
+    "ps1",
+    "psm1",
+    "psd1"
+  ],
+  "keywords": [
+    "function",
+    "param",
+    "begin",
+    "process",
+    "end",
+    "if",
+    "else",
+    "elseif",
+    "foreach",
+    "while",
+    "return",
+    "Write-Host",
+    "true",
+    "false"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": "<#",
+  "blockCommentEnd": "#>"
+}

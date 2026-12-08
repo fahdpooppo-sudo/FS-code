@@ -1,0 +1,26 @@
+{
+  "id": "batch",
+  "displayName": "Windows Batch",
+  "extensions": [
+    "bat",
+    "cmd"
+  ],
+  "keywords": [
+    "echo",
+    "set",
+    "setlocal",
+    "endlocal",
+    "if",
+    "else",
+    "for",
+    "in",
+    "do",
+    "goto",
+    "call",
+    "exit",
+    "off"
+  ],
+  "lineComment": "REM",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

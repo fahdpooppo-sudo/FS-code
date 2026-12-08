@@ -1,0 +1,21 @@
+{
+  "id": "asciidoc",
+  "displayName": "AsciiDoc",
+  "extensions": [
+    "adoc",
+    "asciidoc"
+  ],
+  "keywords": [
+    "include",
+    "ifdef",
+    "ifndef",
+    "endif",
+    "source",
+    "note",
+    "tip",
+    "warning"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "////",
+  "blockCommentEnd": "////"
+}

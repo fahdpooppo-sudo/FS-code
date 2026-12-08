@@ -1,0 +1,33 @@
+{
+  "id": "haskell",
+  "displayName": "Haskell",
+  "extensions": [
+    "hs",
+    "lhs"
+  ],
+  "keywords": [
+    "module",
+    "import",
+    "qualified",
+    "as",
+    "where",
+    "let",
+    "in",
+    "data",
+    "type",
+    "newtype",
+    "class",
+    "instance",
+    "deriving",
+    "case",
+    "of",
+    "if",
+    "then",
+    "else",
+    "do",
+    "return"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "{-",
+  "blockCommentEnd": "-}"
+}

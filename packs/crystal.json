@@ -1,0 +1,31 @@
+{
+  "id": "crystal",
+  "displayName": "Crystal",
+  "extensions": [
+    "cr"
+  ],
+  "keywords": [
+    "def",
+    "end",
+    "class",
+    "struct",
+    "module",
+    "enum",
+    "if",
+    "elsif",
+    "else",
+    "unless",
+    "case",
+    "when",
+    "while",
+    "return",
+    "require",
+    "true",
+    "false",
+    "nil",
+    "puts"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

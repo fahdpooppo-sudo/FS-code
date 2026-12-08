@@ -1,0 +1,43 @@
+{
+  "id": "sql",
+  "displayName": "SQL",
+  "extensions": [
+    "sql"
+  ],
+  "keywords": [
+    "SELECT",
+    "FROM",
+    "WHERE",
+    "INSERT",
+    "INTO",
+    "VALUES",
+    "UPDATE",
+    "SET",
+    "DELETE",
+    "CREATE",
+    "TABLE",
+    "ALTER",
+    "DROP",
+    "INDEX",
+    "JOIN",
+    "INNER",
+    "LEFT",
+    "RIGHT",
+    "ON",
+    "GROUP",
+    "BY",
+    "HAVING",
+    "ORDER",
+    "LIMIT",
+    "AS",
+    "AND",
+    "OR",
+    "NOT",
+    "NULL",
+    "PRIMARY",
+    "KEY"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

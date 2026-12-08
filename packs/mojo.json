@@ -1,0 +1,29 @@
+{
+  "id": "mojo",
+  "displayName": "Mojo",
+  "extensions": [
+    "mojo",
+    "🔥"
+  ],
+  "keywords": [
+    "fn",
+    "def",
+    "struct",
+    "var",
+    "let",
+    "alias",
+    "import",
+    "from",
+    "if",
+    "elif",
+    "else",
+    "for",
+    "while",
+    "return",
+    "True",
+    "False"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

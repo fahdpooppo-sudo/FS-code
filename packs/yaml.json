@@ -1,0 +1,20 @@
+{
+  "id": "yaml",
+  "displayName": "YAML",
+  "extensions": [
+    "yml",
+    "yaml"
+  ],
+  "keywords": [
+    "true",
+    "false",
+    "null",
+    "yes",
+    "no",
+    "on",
+    "off"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

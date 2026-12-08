@@ -1,0 +1,42 @@
+{
+  "id": "csharp",
+  "displayName": "C#",
+  "extensions": [
+    "cs",
+    "csx"
+  ],
+  "keywords": [
+    "using",
+    "namespace",
+    "class",
+    "struct",
+    "interface",
+    "record",
+    "enum",
+    "public",
+    "private",
+    "protected",
+    "internal",
+    "static",
+    "void",
+    "int",
+    "string",
+    "bool",
+    "var",
+    "async",
+    "await",
+    "new",
+    "override",
+    "if",
+    "else",
+    "for",
+    "foreach",
+    "return",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

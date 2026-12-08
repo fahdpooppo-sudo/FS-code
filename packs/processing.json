@@ -1,0 +1,27 @@
+{
+  "id": "processing",
+  "displayName": "Processing",
+  "extensions": [
+    "pde"
+  ],
+  "keywords": [
+    "setup",
+    "draw",
+    "size",
+    "background",
+    "fill",
+    "stroke",
+    "rect",
+    "ellipse",
+    "line",
+    "void",
+    "int",
+    "float",
+    "if",
+    "else",
+    "for"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

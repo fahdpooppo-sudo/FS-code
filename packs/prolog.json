@@ -1,0 +1,24 @@
+{
+  "id": "prolog",
+  "displayName": "Prolog",
+  "extensions": [
+    "pro",
+    "plg",
+    "P"
+  ],
+  "keywords": [
+    "is",
+    "not",
+    "true",
+    "fail",
+    "cut",
+    "write",
+    "nl",
+    "assert",
+    "retract",
+    "findall"
+  ],
+  "lineComment": "%",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

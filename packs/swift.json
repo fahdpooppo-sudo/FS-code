@@ -1,0 +1,36 @@
+{
+  "id": "swift",
+  "displayName": "Swift",
+  "extensions": [
+    "swift"
+  ],
+  "keywords": [
+    "import",
+    "func",
+    "let",
+    "var",
+    "struct",
+    "class",
+    "enum",
+    "protocol",
+    "extension",
+    "guard",
+    "defer",
+    "if",
+    "else",
+    "switch",
+    "case",
+    "for",
+    "while",
+    "return",
+    "async",
+    "await",
+    "nil",
+    "self",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

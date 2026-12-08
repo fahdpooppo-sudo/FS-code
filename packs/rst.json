@@ -1,0 +1,18 @@
+{
+  "id": "rst",
+  "displayName": "reStructuredText",
+  "extensions": [
+    "rst"
+  ],
+  "keywords": [
+    "toctree",
+    "note",
+    "warning",
+    "code-block",
+    "image",
+    "figure"
+  ],
+  "lineComment": "..",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

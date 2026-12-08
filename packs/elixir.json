@@ -1,0 +1,33 @@
+{
+  "id": "elixir",
+  "displayName": "Elixir",
+  "extensions": [
+    "ex",
+    "exs"
+  ],
+  "keywords": [
+    "def",
+    "defp",
+    "defmodule",
+    "defstruct",
+    "do",
+    "end",
+    "if",
+    "unless",
+    "else",
+    "case",
+    "cond",
+    "with",
+    "fn",
+    "alias",
+    "import",
+    "use",
+    "require",
+    "true",
+    "false",
+    "nil"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

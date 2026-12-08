@@ -1,0 +1,29 @@
+{
+  "id": "wat",
+  "displayName": "WebAssembly Text",
+  "extensions": [
+    "wat",
+    "wast"
+  ],
+  "keywords": [
+    "module",
+    "func",
+    "param",
+    "result",
+    "local",
+    "global",
+    "memory",
+    "table",
+    "export",
+    "import",
+    "i32",
+    "i64",
+    "f32",
+    "f64",
+    "call",
+    "return"
+  ],
+  "lineComment": ";;",
+  "blockCommentStart": "(;",
+  "blockCommentEnd": ";)"
+}

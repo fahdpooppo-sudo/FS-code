@@ -1,0 +1,32 @@
+{
+  "id": "cobol",
+  "displayName": "COBOL",
+  "extensions": [
+    "cob",
+    "cbl",
+    "cpy"
+  ],
+  "keywords": [
+    "IDENTIFICATION",
+    "DIVISION",
+    "PROGRAM-ID",
+    "ENVIRONMENT",
+    "DATA",
+    "WORKING-STORAGE",
+    "SECTION",
+    "PROCEDURE",
+    "DISPLAY",
+    "ACCEPT",
+    "MOVE",
+    "ADD",
+    "PERFORM",
+    "IF",
+    "ELSE",
+    "END-IF",
+    "STOP",
+    "RUN"
+  ],
+  "lineComment": "*>",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

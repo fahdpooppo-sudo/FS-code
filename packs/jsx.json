@@ -1,0 +1,27 @@
+{
+  "id": "jsx",
+  "displayName": "React JSX",
+  "extensions": [
+    "jsx"
+  ],
+  "keywords": [
+    "import",
+    "export",
+    "default",
+    "function",
+    "const",
+    "let",
+    "return",
+    "useState",
+    "useEffect",
+    "if",
+    "else",
+    "map",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

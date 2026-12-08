@@ -1,0 +1,27 @@
+{
+  "id": "wolfram",
+  "displayName": "Wolfram / Mathematica",
+  "extensions": [
+    "wl",
+    "wls",
+    "nb"
+  ],
+  "keywords": [
+    "Module",
+    "Block",
+    "With",
+    "Function",
+    "If",
+    "For",
+    "While",
+    "Table",
+    "Map",
+    "Plot",
+    "Print",
+    "True",
+    "False"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "(*",
+  "blockCommentEnd": "*)"
+}

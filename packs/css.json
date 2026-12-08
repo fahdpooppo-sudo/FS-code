@@ -1,0 +1,25 @@
+{
+  "id": "css",
+  "displayName": "CSS",
+  "extensions": [
+    "css"
+  ],
+  "keywords": [
+    "color",
+    "background",
+    "display",
+    "flex",
+    "grid",
+    "margin",
+    "padding",
+    "font-size",
+    "border",
+    "width",
+    "height",
+    "position",
+    "media"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "java",
+  "displayName": "Java",
+  "extensions": [
+    "java",
+    "jsp"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "public",
+    "private",
+    "protected",
+    "class",
+    "interface",
+    "enum",
+    "void",
+    "int",
+    "long",
+    "double",
+    "boolean",
+    "String",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "new",
+    "static",
+    "final",
+    "extends",
+    "implements"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

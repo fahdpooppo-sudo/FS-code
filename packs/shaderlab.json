@@ -1,0 +1,25 @@
+{
+  "id": "shaderlab",
+  "displayName": "Unity ShaderLab",
+  "extensions": [
+    "shader",
+    "cginc"
+  ],
+  "keywords": [
+    "Shader",
+    "Properties",
+    "SubShader",
+    "Pass",
+    "Tags",
+    "CGPROGRAM",
+    "ENDCG",
+    "HLSLPROGRAM",
+    "ENDHLSL",
+    "float",
+    "fixed4",
+    "half4"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

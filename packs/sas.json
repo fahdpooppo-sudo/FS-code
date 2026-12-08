@@ -1,0 +1,26 @@
+{
+  "id": "sas",
+  "displayName": "SAS",
+  "extensions": [
+    "sas"
+  ],
+  "keywords": [
+    "DATA",
+    "SET",
+    "MERGE",
+    "PROC",
+    "RUN",
+    "QUIT",
+    "WHERE",
+    "IF",
+    "THEN",
+    "ELSE",
+    "DO",
+    "END",
+    "VAR",
+    "BY"
+  ],
+  "lineComment": "*",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

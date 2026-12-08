@@ -1,0 +1,21 @@
+{
+  "id": "gradle",
+  "displayName": "Gradle Groovy",
+  "extensions": [
+    "gradle"
+  ],
+  "keywords": [
+    "plugins",
+    "dependencies",
+    "implementation",
+    "testImplementation",
+    "android",
+    "repositories",
+    "id",
+    "alias",
+    "apply"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

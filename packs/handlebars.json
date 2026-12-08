@@ -1,0 +1,19 @@
+{
+  "id": "handlebars",
+  "displayName": "Handlebars / Mustache",
+  "extensions": [
+    "hbs",
+    "handlebars",
+    "mustache"
+  ],
+  "keywords": [
+    "if",
+    "else",
+    "each",
+    "with",
+    "unless"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "{{!--",
+  "blockCommentEnd": "--}}"
+}

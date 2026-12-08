@@ -1,0 +1,29 @@
+{
+  "id": "julia",
+  "displayName": "Julia",
+  "extensions": [
+    "jl"
+  ],
+  "keywords": [
+    "function",
+    "end",
+    "struct",
+    "mutable",
+    "module",
+    "using",
+    "import",
+    "export",
+    "if",
+    "elseif",
+    "else",
+    "for",
+    "while",
+    "return",
+    "true",
+    "false",
+    "nothing"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": "#=",
+  "blockCommentEnd": "=#"
+}

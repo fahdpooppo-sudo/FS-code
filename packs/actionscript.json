@@ -1,0 +1,29 @@
+{
+  "id": "actionscript",
+  "displayName": "ActionScript 3",
+  "extensions": [
+    "as"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "public",
+    "private",
+    "class",
+    "interface",
+    "function",
+    "var",
+    "const",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

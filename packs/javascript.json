@@ -1,0 +1,34 @@
+{
+  "id": "javascript",
+  "displayName": "JavaScript",
+  "extensions": [
+    "js",
+    "mjs",
+    "cjs"
+  ],
+  "keywords": [
+    "const",
+    "let",
+    "var",
+    "function",
+    "return",
+    "if",
+    "else",
+    "for",
+    "while",
+    "import",
+    "export",
+    "async",
+    "await",
+    "class",
+    "new",
+    "try",
+    "catch",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

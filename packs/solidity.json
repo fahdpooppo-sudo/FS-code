@@ -1,0 +1,38 @@
+{
+  "id": "solidity",
+  "displayName": "Solidity",
+  "extensions": [
+    "sol"
+  ],
+  "keywords": [
+    "pragma",
+    "solidity",
+    "contract",
+    "interface",
+    "library",
+    "struct",
+    "enum",
+    "function",
+    "modifier",
+    "event",
+    "emit",
+    "mapping",
+    "address",
+    "uint256",
+    "bytes32",
+    "bool",
+    "public",
+    "external",
+    "internal",
+    "private",
+    "view",
+    "pure",
+    "payable",
+    "returns",
+    "require",
+    "revert"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

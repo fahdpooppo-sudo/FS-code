@@ -1,0 +1,24 @@
+{
+  "id": "gleam",
+  "displayName": "Gleam",
+  "extensions": [
+    "gleam"
+  ],
+  "keywords": [
+    "import",
+    "pub",
+    "fn",
+    "let",
+    "type",
+    "opaque",
+    "case",
+    "if",
+    "else",
+    "todo",
+    "True",
+    "False"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

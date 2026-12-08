@@ -1,0 +1,23 @@
+{
+  "id": "nginx",
+  "displayName": "Nginx Config",
+  "extensions": [
+    "nginx",
+    "conf"
+  ],
+  "keywords": [
+    "server",
+    "location",
+    "listen",
+    "server_name",
+    "proxy_pass",
+    "root",
+    "index",
+    "upstream",
+    "http",
+    "events"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

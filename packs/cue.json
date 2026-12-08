@@ -1,0 +1,24 @@
+{
+  "id": "cue",
+  "displayName": "CUE",
+  "extensions": [
+    "cue"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "let",
+    "if",
+    "for",
+    "in",
+    "true",
+    "false",
+    "null",
+    "string",
+    "int",
+    "bool"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

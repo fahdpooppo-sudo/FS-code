@@ -1,0 +1,35 @@
+{
+  "id": "zig",
+  "displayName": "Zig",
+  "extensions": [
+    "zig"
+  ],
+  "keywords": [
+    "const",
+    "var",
+    "fn",
+    "pub",
+    "struct",
+    "enum",
+    "union",
+    "error",
+    "if",
+    "else",
+    "for",
+    "while",
+    "switch",
+    "return",
+    "defer",
+    "errdefer",
+    "try",
+    "catch",
+    "comptime",
+    "inline",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

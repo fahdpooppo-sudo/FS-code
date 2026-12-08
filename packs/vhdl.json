@@ -1,0 +1,29 @@
+{
+  "id": "vhdl",
+  "displayName": "VHDL",
+  "extensions": [
+    "vhd",
+    "vhdl"
+  ],
+  "keywords": [
+    "library",
+    "use",
+    "entity",
+    "architecture",
+    "of",
+    "is",
+    "begin",
+    "end",
+    "port",
+    "signal",
+    "variable",
+    "process",
+    "if",
+    "then",
+    "else",
+    "elsif"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

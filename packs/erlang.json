@@ -1,0 +1,28 @@
+{
+  "id": "erlang",
+  "displayName": "Erlang",
+  "extensions": [
+    "erl",
+    "hrl"
+  ],
+  "keywords": [
+    "module",
+    "export",
+    "import",
+    "record",
+    "case",
+    "of",
+    "end",
+    "fun",
+    "when",
+    "receive",
+    "after",
+    "try",
+    "catch",
+    "true",
+    "false"
+  ],
+  "lineComment": "%",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

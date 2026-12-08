@@ -1,0 +1,25 @@
+{
+  "id": "svg",
+  "displayName": "SVG Vector",
+  "extensions": [
+    "svg"
+  ],
+  "keywords": [
+    "svg",
+    "path",
+    "rect",
+    "circle",
+    "ellipse",
+    "line",
+    "polygon",
+    "g",
+    "defs",
+    "linearGradient",
+    "viewBox",
+    "fill",
+    "stroke"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "<!--",
+  "blockCommentEnd": "-->"
+}

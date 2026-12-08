@@ -1,0 +1,13 @@
+{
+  "id": "markdown",
+  "displayName": "Markdown / MDX",
+  "extensions": [
+    "md",
+    "mdx",
+    "markdown"
+  ],
+  "keywords": [],
+  "lineComment": null,
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

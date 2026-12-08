@@ -1,0 +1,32 @@
+{
+  "id": "ada",
+  "displayName": "Ada",
+  "extensions": [
+    "adb",
+    "ads"
+  ],
+  "keywords": [
+    "procedure",
+    "function",
+    "package",
+    "body",
+    "is",
+    "begin",
+    "end",
+    "if",
+    "then",
+    "else",
+    "elsif",
+    "for",
+    "loop",
+    "while",
+    "return",
+    "with",
+    "use",
+    "type",
+    "subtype"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

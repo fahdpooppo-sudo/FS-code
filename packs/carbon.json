@@ -1,0 +1,27 @@
+{
+  "id": "carbon",
+  "displayName": "Carbon",
+  "extensions": [
+    "carbon"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "fn",
+    "var",
+    "let",
+    "class",
+    "interface",
+    "struct",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

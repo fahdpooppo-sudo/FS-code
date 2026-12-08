@@ -1,0 +1,30 @@
+{
+  "id": "objc",
+  "displayName": "Objective-C",
+  "extensions": [
+    "m",
+    "mm"
+  ],
+  "keywords": [
+    "interface",
+    "implementation",
+    "end",
+    "protocol",
+    "property",
+    "synthesize",
+    "import",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "YES",
+    "NO",
+    "nil",
+    "self",
+    "super"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ejs",
+  "displayName": "EJS Templates",
+  "extensions": [
+    "ejs"
+  ],
+  "keywords": [
+    "include",
+    "if",
+    "else",
+    "forEach",
+    "var",
+    "let",
+    "const"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "<%#",
+  "blockCommentEnd": "%>"
+}

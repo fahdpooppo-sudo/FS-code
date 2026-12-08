@@ -1,0 +1,35 @@
+{
+  "id": "pascal",
+  "displayName": "Pascal / Delphi",
+  "extensions": [
+    "pas",
+    "pp",
+    "dpr"
+  ],
+  "keywords": [
+    "program",
+    "unit",
+    "uses",
+    "interface",
+    "implementation",
+    "begin",
+    "end",
+    "var",
+    "const",
+    "type",
+    "procedure",
+    "function",
+    "if",
+    "then",
+    "else",
+    "for",
+    "to",
+    "while",
+    "do",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "{",
+  "blockCommentEnd": "}"
+}

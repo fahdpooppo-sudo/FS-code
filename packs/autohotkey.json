@@ -1,0 +1,22 @@
+{
+  "id": "autohotkey",
+  "displayName": "AutoHotkey",
+  "extensions": [
+    "ahk"
+  ],
+  "keywords": [
+    "MsgBox",
+    "Send",
+    "Run",
+    "If",
+    "Else",
+    "Loop",
+    "Return",
+    "ExitApp",
+    "Global",
+    "Local"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

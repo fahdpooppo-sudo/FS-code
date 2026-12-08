@@ -1,0 +1,30 @@
+{
+  "id": "vala",
+  "displayName": "Vala",
+  "extensions": [
+    "vala",
+    "vapi"
+  ],
+  "keywords": [
+    "using",
+    "namespace",
+    "class",
+    "interface",
+    "struct",
+    "enum",
+    "public",
+    "private",
+    "void",
+    "int",
+    "string",
+    "var",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "hack",
+  "displayName": "Hack (HHVM)",
+  "extensions": [
+    "hack",
+    "hhi"
+  ],
+  "keywords": [
+    "function",
+    "class",
+    "interface",
+    "trait",
+    "async",
+    "await",
+    "public",
+    "private",
+    "protected",
+    "vec",
+    "dict",
+    "keyset",
+    "if",
+    "else",
+    "return"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

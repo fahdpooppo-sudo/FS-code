@@ -1,0 +1,17 @@
+{
+  "id": "ini",
+  "displayName": "INI / Properties / Env",
+  "extensions": [
+    "ini",
+    "cfg",
+    "properties",
+    "env"
+  ],
+  "keywords": [
+    "true",
+    "false"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

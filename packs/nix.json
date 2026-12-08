@@ -1,0 +1,25 @@
+{
+  "id": "nix",
+  "displayName": "Nix",
+  "extensions": [
+    "nix"
+  ],
+  "keywords": [
+    "let",
+    "in",
+    "with",
+    "rec",
+    "inherit",
+    "if",
+    "then",
+    "else",
+    "import",
+    "builtins",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

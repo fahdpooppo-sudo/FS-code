@@ -1,0 +1,32 @@
+{
+  "id": "gdscript",
+  "displayName": "GDScript (Godot)",
+  "extensions": [
+    "gd"
+  ],
+  "keywords": [
+    "extends",
+    "class_name",
+    "func",
+    "var",
+    "const",
+    "signal",
+    "export",
+    "onready",
+    "if",
+    "elif",
+    "else",
+    "for",
+    "while",
+    "match",
+    "return",
+    "pass",
+    "await",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

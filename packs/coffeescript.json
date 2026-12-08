@@ -1,0 +1,27 @@
+{
+  "id": "coffeescript",
+  "displayName": "CoffeeScript",
+  "extensions": [
+    "coffee"
+  ],
+  "keywords": [
+    "if",
+    "then",
+    "else",
+    "unless",
+    "for",
+    "in",
+    "of",
+    "while",
+    "until",
+    "class",
+    "extends",
+    "return",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": "###",
+  "blockCommentEnd": "###"
+}

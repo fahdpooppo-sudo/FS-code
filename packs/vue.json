@@ -1,0 +1,25 @@
+{
+  "id": "vue",
+  "displayName": "Vue SFC",
+  "extensions": [
+    "vue"
+  ],
+  "keywords": [
+    "template",
+    "script",
+    "style",
+    "setup",
+    "ref",
+    "reactive",
+    "computed",
+    "watch",
+    "onMounted",
+    "import",
+    "export",
+    "const",
+    "return"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "<!--",
+  "blockCommentEnd": "-->"
+}

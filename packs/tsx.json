@@ -1,0 +1,28 @@
+{
+  "id": "tsx",
+  "displayName": "React TSX",
+  "extensions": [
+    "tsx"
+  ],
+  "keywords": [
+    "import",
+    "export",
+    "default",
+    "function",
+    "interface",
+    "type",
+    "const",
+    "let",
+    "return",
+    "useState",
+    "useEffect",
+    "if",
+    "else",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

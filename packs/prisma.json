@@ -1,0 +1,23 @@
+{
+  "id": "prisma",
+  "displayName": "Prisma Schema",
+  "extensions": [
+    "prisma"
+  ],
+  "keywords": [
+    "datasource",
+    "generator",
+    "model",
+    "enum",
+    "type",
+    "String",
+    "Int",
+    "Float",
+    "Boolean",
+    "DateTime",
+    "Json"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

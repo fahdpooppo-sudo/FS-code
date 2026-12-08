@@ -1,0 +1,28 @@
+{
+  "id": "purescript",
+  "displayName": "PureScript",
+  "extensions": [
+    "purs"
+  ],
+  "keywords": [
+    "module",
+    "where",
+    "import",
+    "data",
+    "type",
+    "newtype",
+    "class",
+    "instance",
+    "let",
+    "in",
+    "case",
+    "of",
+    "if",
+    "then",
+    "else",
+    "do"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "{-",
+  "blockCommentEnd": "-}"
+}

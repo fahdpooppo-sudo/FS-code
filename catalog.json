@@ -1,0 +1,1398 @@
+{
+  "version": 3,
+  "count": 128,
+  "languages": [
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "Backend & General",
+      "extensions": [
+        "py",
+        "pyw",
+        "pyi"
+      ],
+      "file": "packs/python.json",
+      "size": "498 B"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "category": "Backend & General",
+      "extensions": [
+        "java",
+        "jsp"
+      ],
+      "file": "packs/java.json",
+      "size": "513 B"
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "category": "Mobile & UI",
+      "extensions": [
+        "kt",
+        "kts"
+      ],
+      "file": "packs/kotlin.json",
+      "size": "465 B"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "Web & Frontend",
+      "extensions": [
+        "js",
+        "mjs",
+        "cjs"
+      ],
+      "file": "packs/javascript.json",
+      "size": "458 B"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "Web & Frontend",
+      "extensions": [
+        "ts",
+        "mts",
+        "cts"
+      ],
+      "file": "packs/typescript.json",
+      "size": "452 B"
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "category": "Web & Frontend",
+      "extensions": [
+        "html",
+        "htm"
+      ],
+      "file": "packs/html.json",
+      "size": "410 B"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "category": "Web & Frontend",
+      "extensions": [
+        "css"
+      ],
+      "file": "packs/css.json",
+      "size": "359 B"
+    },
+    {
+      "id": "json",
+      "name": "JSON / JSON5 / JSONC",
+      "category": "Config & Data",
+      "extensions": [
+        "json",
+        "json5",
+        "jsonc"
+      ],
+      "file": "packs/json.json",
+      "size": "255 B"
+    },
+    {
+      "id": "markdown",
+      "name": "Markdown / MDX",
+      "category": "Docs & Markup",
+      "extensions": [
+        "md",
+        "mdx",
+        "markdown"
+      ],
+      "file": "packs/markdown.json",
+      "size": "213 B"
+    },
+    {
+      "id": "xml",
+      "name": "XML / XSD",
+      "category": "Config & Data",
+      "extensions": [
+        "xml",
+        "xsd",
+        "xsl"
+      ],
+      "file": "packs/xml.json",
+      "size": "248 B"
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino (C/C++)",
+      "category": "Scientific & Hardware",
+      "extensions": [
+        "ino"
+      ],
+      "file": "packs/arduino.json",
+      "size": "438 B"
+    },
+    {
+      "id": "processing",
+      "name": "Processing",
+      "category": "Game Dev & Shaders",
+      "extensions": [
+        "pde"
+      ],
+      "file": "packs/processing.json",
+      "size": "376 B"
+    },
+    {
+      "id": "coffeescript",
+      "name": "CoffeeScript",
+      "category": "Web & Frontend",
+      "extensions": [
+        "coffee"
+      ],
+      "file": "packs/coffeescript.json",
+      "size": "379 B"
+    },
+    {
+      "id": "pug",
+      "name": "Pug / Jade",
+      "category": "Web & Frontend",
+      "extensions": [
+        "pug",
+        "jade"
+      ],
+      "file": "packs/pug.json",
+      "size": "333 B"
+    },
+    {
+      "id": "handlebars",
+      "name": "Handlebars / Mustache",
+      "category": "Web & Frontend",
+      "extensions": [
+        "hbs",
+        "handlebars",
+        "mustache"
+      ],
+      "file": "packs/handlebars.json",
+      "size": "297 B"
+    },
+    {
+      "id": "ejs",
+      "name": "EJS Templates",
+      "category": "Web & Frontend",
+      "extensions": [
+        "ejs"
+      ],
+      "file": "packs/ejs.json",
+      "size": "271 B"
+    },
+    {
+      "id": "jinja",
+      "name": "Jinja2 / Twig",
+      "category": "Web & Frontend",
+      "extensions": [
+        "j2",
+        "jinja",
+        "jinja2",
+        "twig"
+      ],
+      "file": "packs/jinja.json",
+      "size": "353 B"
+    },
+    {
+      "id": "abap",
+      "name": "SAP ABAP",
+      "category": "Backend & General",
+      "extensions": [
+        "abap"
+      ],
+      "file": "packs/abap.json",
+      "size": "394 B"
+    },
+    {
+      "id": "apex",
+      "name": "Salesforce Apex",
+      "category": "Backend & General",
+      "extensions": [
+        "cls",
+        "trigger"
+      ],
+      "file": "packs/apex.json",
+      "size": "454 B"
+    },
+    {
+      "id": "sas",
+      "name": "SAS",
+      "category": "Scientific & Hardware",
+      "extensions": [
+        "sas"
+      ],
+      "file": "packs/sas.json",
+      "size": "332 B"
+    },
+    {
+      "id": "wolfram",
+      "name": "Wolfram / Mathematica",
+      "category": "Scientific & Hardware",
+      "extensions": [
+        "wl",
+        "wls",
+        "nb"
+      ],
+      "file": "packs/wolfram.json",
+      "size": "378 B"
+    },
+    {
+      "id": "hack",
+      "name": "Hack (HHVM)",
+      "category": "Web & Frontend",
+      "extensions": [
+        "hack",
+        "hhi"
+      ],
+      "file": "packs/hack.json",
+      "size": "398 B"
+    },
+    {
+      "id": "actionscript",
+      "name": "ActionScript 3",
+      "category": "Web & Frontend",
+      "extensions": [
+        "as"
+      ],
+      "file": "packs/actionscript.json",
+      "size": "417 B"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion (CFML)",
+      "category": "Web & Frontend",
+      "extensions": [
+        "cfm",
+        "cfc"
+      ],
+      "file": "packs/coldfusion.json",
+      "size": "370 B"
+    },
+    {
+      "id": "smalltalk",
+      "name": "Smalltalk",
+      "category": "Functional & Logic",
+      "extensions": [
+        "st"
+      ],
+      "file": "packs/smalltalk.json",
+      "size": "264 B"
+    },
+    {
+      "id": "autohotkey",
+      "name": "AutoHotkey",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "ahk"
+      ],
+      "file": "packs/autohotkey.json",
+      "size": "313 B"
+    },
+    {
+      "id": "applescript",
+      "name": "AppleScript",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "applescript",
+        "scpt"
+      ],
+      "file": "packs/applescript.json",
+      "size": "371 B"
+    },
+    {
+      "id": "vala",
+      "name": "Vala",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "vala",
+        "vapi"
+      ],
+      "file": "packs/vala.json",
+      "size": "411 B"
+    },
+    {
+      "id": "bicep",
+      "name": "Azure Bicep",
+      "category": "Config & Data",
+      "extensions": [
+        "bicep"
+      ],
+      "file": "packs/bicep.json",
+      "size": "344 B"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "c",
+        "h"
+      ],
+      "file": "packs/c.json",
+      "size": "517 B"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "cpp",
+        "hpp",
+        "cc",
+        "cxx",
+        "hh"
+      ],
+      "file": "packs/cpp.json",
+      "size": "600 B"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "rs"
+      ],
+      "file": "packs/rust.json",
+      "size": "492 B"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "go"
+      ],
+      "file": "packs/go.json",
+      "size": "460 B"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "zig"
+      ],
+      "file": "packs/zig.json",
+      "size": "464 B"
+    },
+    {
+      "id": "vlang",
+      "name": "V",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "v"
+      ],
+      "file": "packs/vlang.json",
+      "size": "384 B"
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "nim"
+      ],
+      "file": "packs/nim.json",
+      "size": "439 B"
+    },
+    {
+      "id": "dlang",
+      "name": "D",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "d"
+      ],
+      "file": "packs/dlang.json",
+      "size": "446 B"
+    },
+    {
+      "id": "odin",
+      "name": "Odin",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "odin"
+      ],
+      "file": "packs/odin.json",
+      "size": "391 B"
+    },
+    {
+      "id": "carbon",
+      "name": "Carbon",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "carbon"
+      ],
+      "file": "packs/carbon.json",
+      "size": "372 B"
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly (x86/ARM)",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "asm",
+        "s",
+        "S",
+        "nasm"
+      ],
+      "file": "packs/assembly.json",
+      "size": "481 B"
+    },
+    {
+      "id": "wat",
+      "name": "WebAssembly Text",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "wat",
+        "wast"
+      ],
+      "file": "packs/wat.json",
+      "size": "403 B"
+    },
+    {
+      "id": "scss",
+      "name": "SCSS",
+      "category": "Web & Frontend",
+      "extensions": [
+        "scss"
+      ],
+      "file": "packs/scss.json",
+      "size": "429 B"
+    },
+    {
+      "id": "sass",
+      "name": "Sass",
+      "category": "Web & Frontend",
+      "extensions": [
+        "sass"
+      ],
+      "file": "packs/sass.json",
+      "size": "330 B"
+    },
+    {
+      "id": "less",
+      "name": "Less",
+      "category": "Web & Frontend",
+      "extensions": [
+        "less"
+      ],
+      "file": "packs/less.json",
+      "size": "303 B"
+    },
+    {
+      "id": "jsx",
+      "name": "React JSX",
+      "category": "Web & Frontend",
+      "extensions": [
+        "jsx"
+      ],
+      "file": "packs/jsx.json",
+      "size": "379 B"
+    },
+    {
+      "id": "tsx",
+      "name": "React TSX",
+      "category": "Web & Frontend",
+      "extensions": [
+        "tsx"
+      ],
+      "file": "packs/tsx.json",
+      "size": "397 B"
+    },
+    {
+      "id": "vue",
+      "name": "Vue SFC",
+      "category": "Web & Frontend",
+      "extensions": [
+        "vue"
+      ],
+      "file": "packs/vue.json",
+      "size": "364 B"
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "category": "Web & Frontend",
+      "extensions": [
+        "svelte"
+      ],
+      "file": "packs/svelte.json",
+      "size": "336 B"
+    },
+    {
+      "id": "astro",
+      "name": "Astro",
+      "category": "Web & Frontend",
+      "extensions": [
+        "astro"
+      ],
+      "file": "packs/astro.json",
+      "size": "272 B"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "category": "Web & Frontend",
+      "extensions": [
+        "php",
+        "phtml"
+      ],
+      "file": "packs/php.json",
+      "size": "514 B"
+    },
+    {
+      "id": "wasm",
+      "name": "WASM / WAT",
+      "category": "Web & Frontend",
+      "extensions": [
+        "wasm"
+      ],
+      "file": "packs/wasm.json",
+      "size": "250 B"
+    },
+    {
+      "id": "svg",
+      "name": "SVG Vector",
+      "category": "Web & Frontend",
+      "extensions": [
+        "svg"
+      ],
+      "file": "packs/svg.json",
+      "size": "358 B"
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "category": "Backend & General",
+      "extensions": [
+        "cs",
+        "csx"
+      ],
+      "file": "packs/csharp.json",
+      "size": "573 B"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "category": "Backend & General",
+      "extensions": [
+        "rb",
+        "rake",
+        "gemspec"
+      ],
+      "file": "packs/ruby.json",
+      "size": "480 B"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "category": "Backend & General",
+      "extensions": [
+        "pl",
+        "pm",
+        "t"
+      ],
+      "file": "packs/perl.json",
+      "size": "391 B"
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "category": "Backend & General",
+      "extensions": [
+        "lua"
+      ],
+      "file": "packs/lua.json",
+      "size": "419 B"
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal",
+      "category": "Backend & General",
+      "extensions": [
+        "cr"
+      ],
+      "file": "packs/crystal.json",
+      "size": "417 B"
+    },
+    {
+      "id": "scala",
+      "name": "Scala",
+      "category": "Backend & General",
+      "extensions": [
+        "scala",
+        "sc"
+      ],
+      "file": "packs/scala.json",
+      "size": "440 B"
+    },
+    {
+      "id": "groovy",
+      "name": "Groovy",
+      "category": "Backend & General",
+      "extensions": [
+        "groovy",
+        "gvy"
+      ],
+      "file": "packs/groovy.json",
+      "size": "397 B"
+    },
+    {
+      "id": "vb",
+      "name": "Visual Basic .NET",
+      "category": "Backend & General",
+      "extensions": [
+        "vb",
+        "vbs"
+      ],
+      "file": "packs/vb.json",
+      "size": "437 B"
+    },
+    {
+      "id": "pascal",
+      "name": "Pascal / Delphi",
+      "category": "Backend & General",
+      "extensions": [
+        "pas",
+        "pp",
+        "dpr"
+      ],
+      "file": "packs/pascal.json",
+      "size": "481 B"
+    },
+    {
+      "id": "ada",
+      "name": "Ada",
+      "category": "Backend & General",
+      "extensions": [
+        "adb",
+        "ads"
+      ],
+      "file": "packs/ada.json",
+      "size": "425 B"
+    },
+    {
+      "id": "fortran",
+      "name": "Fortran",
+      "category": "Backend & General",
+      "extensions": [
+        "f90",
+        "f95",
+        "f03",
+        "f08",
+        "f"
+      ],
+      "file": "packs/fortran.json",
+      "size": "466 B"
+    },
+    {
+      "id": "cobol",
+      "name": "COBOL",
+      "category": "Backend & General",
+      "extensions": [
+        "cob",
+        "cbl",
+        "cpy"
+      ],
+      "file": "packs/cobol.json",
+      "size": "467 B"
+    },
+    {
+      "id": "tcl",
+      "name": "Tcl",
+      "category": "Backend & General",
+      "extensions": [
+        "tcl"
+      ],
+      "file": "packs/tcl.json",
+      "size": "337 B"
+    },
+    {
+      "id": "awk",
+      "name": "AWK",
+      "category": "Backend & General",
+      "extensions": [
+        "awk"
+      ],
+      "file": "packs/awk.json",
+      "size": "338 B"
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "category": "Mobile & UI",
+      "extensions": [
+        "swift"
+      ],
+      "file": "packs/swift.json",
+      "size": "485 B"
+    },
+    {
+      "id": "dart",
+      "name": "Dart / Flutter",
+      "category": "Mobile & UI",
+      "extensions": [
+        "dart"
+      ],
+      "file": "packs/dart.json",
+      "size": "512 B"
+    },
+    {
+      "id": "objc",
+      "name": "Objective-C",
+      "category": "Mobile & UI",
+      "extensions": [
+        "m",
+        "mm"
+      ],
+      "file": "packs/objc.json",
+      "size": "421 B"
+    },
+    {
+      "id": "qml",
+      "name": "Qt QML",
+      "category": "Mobile & UI",
+      "extensions": [
+        "qml"
+      ],
+      "file": "packs/qml.json",
+      "size": "356 B"
+    },
+    {
+      "id": "haskell",
+      "name": "Haskell",
+      "category": "Functional & Logic",
+      "extensions": [
+        "hs",
+        "lhs"
+      ],
+      "file": "packs/haskell.json",
+      "size": "444 B"
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "category": "Functional & Logic",
+      "extensions": [
+        "ex",
+        "exs"
+      ],
+      "file": "packs/elixir.json",
+      "size": "437 B"
+    },
+    {
+      "id": "erlang",
+      "name": "Erlang",
+      "category": "Functional & Logic",
+      "extensions": [
+        "erl",
+        "hrl"
+      ],
+      "file": "packs/erlang.json",
+      "size": "378 B"
+    },
+    {
+      "id": "fsharp",
+      "name": "F#",
+      "category": "Functional & Logic",
+      "extensions": [
+        "fs",
+        "fsx",
+        "fsi"
+      ],
+      "file": "packs/fsharp.json",
+      "size": "428 B"
+    },
+    {
+      "id": "ocaml",
+      "name": "OCaml",
+      "category": "Functional & Logic",
+      "extensions": [
+        "ml",
+        "mli"
+      ],
+      "file": "packs/ocaml.json",
+      "size": "393 B"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "category": "Functional & Logic",
+      "extensions": [
+        "clj",
+        "cljs",
+        "cljc",
+        "edn"
+      ],
+      "file": "packs/clojure.json",
+      "size": "419 B"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "category": "Functional & Logic",
+      "extensions": [
+        "lisp",
+        "lsp",
+        "cl"
+      ],
+      "file": "packs/lisp.json",
+      "size": "401 B"
+    },
+    {
+      "id": "scheme",
+      "name": "Scheme / Racket",
+      "category": "Functional & Logic",
+      "extensions": [
+        "scm",
+        "ss",
+        "rkt"
+      ],
+      "file": "packs/scheme.json",
+      "size": "384 B"
+    },
+    {
+      "id": "elm",
+      "name": "Elm",
+      "category": "Functional & Logic",
+      "extensions": [
+        "elm"
+      ],
+      "file": "packs/elm.json",
+      "size": "329 B"
+    },
+    {
+      "id": "purescript",
+      "name": "PureScript",
+      "category": "Functional & Logic",
+      "extensions": [
+        "purs"
+      ],
+      "file": "packs/purescript.json",
+      "size": "384 B"
+    },
+    {
+      "id": "prolog",
+      "name": "Prolog",
+      "category": "Functional & Logic",
+      "extensions": [
+        "pro",
+        "plg",
+        "P"
+      ],
+      "file": "packs/prolog.json",
+      "size": "321 B"
+    },
+    {
+      "id": "reason",
+      "name": "ReasonML / ReScript",
+      "category": "Functional & Logic",
+      "extensions": [
+        "re",
+        "rei",
+        "res",
+        "resi"
+      ],
+      "file": "packs/reason.json",
+      "size": "346 B"
+    },
+    {
+      "id": "bash",
+      "name": "Bash / Shell / Zsh",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "sh",
+        "bash",
+        "zsh"
+      ],
+      "file": "packs/bash.json",
+      "size": "441 B"
+    },
+    {
+      "id": "fish",
+      "name": "Fish Shell",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "fish"
+      ],
+      "file": "packs/fish.json",
+      "size": "329 B"
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "ps1",
+        "psm1",
+        "psd1"
+      ],
+      "file": "packs/powershell.json",
+      "size": "399 B"
+    },
+    {
+      "id": "batch",
+      "name": "Windows Batch",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "bat",
+        "cmd"
+      ],
+      "file": "packs/batch.json",
+      "size": "352 B"
+    },
+    {
+      "id": "dockerfile",
+      "name": "Dockerfile",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "dockerfile"
+      ],
+      "file": "packs/dockerfile.json",
+      "size": "358 B"
+    },
+    {
+      "id": "makefile",
+      "name": "Makefile",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "mk",
+        "mak"
+      ],
+      "file": "packs/makefile.json",
+      "size": "319 B"
+    },
+    {
+      "id": "cmake",
+      "name": "CMake",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "cmake"
+      ],
+      "file": "packs/cmake.json",
+      "size": "375 B"
+    },
+    {
+      "id": "gradle",
+      "name": "Gradle Groovy",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "gradle"
+      ],
+      "file": "packs/gradle.json",
+      "size": "343 B"
+    },
+    {
+      "id": "bazel",
+      "name": "Bazel / Starlark",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "bzl",
+        "bazel"
+      ],
+      "file": "packs/bazel.json",
+      "size": "357 B"
+    },
+    {
+      "id": "nginx",
+      "name": "Nginx Config",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "nginx",
+        "conf"
+      ],
+      "file": "packs/nginx.json",
+      "size": "345 B"
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "category": "Database & Query",
+      "extensions": [
+        "sql"
+      ],
+      "file": "packs/sql.json",
+      "size": "559 B"
+    },
+    {
+      "id": "plsql",
+      "name": "Oracle PL/SQL",
+      "category": "Database & Query",
+      "extensions": [
+        "pls",
+        "plb",
+        "pck"
+      ],
+      "file": "packs/plsql.json",
+      "size": "433 B"
+    },
+    {
+      "id": "tsql",
+      "name": "T-SQL (SQL Server)",
+      "category": "Database & Query",
+      "extensions": [
+        "tsql"
+      ],
+      "file": "packs/tsql.json",
+      "size": "380 B"
+    },
+    {
+      "id": "graphql",
+      "name": "GraphQL",
+      "category": "Database & Query",
+      "extensions": [
+        "graphql",
+        "gql"
+      ],
+      "file": "packs/graphql.json",
+      "size": "373 B"
+    },
+    {
+      "id": "prisma",
+      "name": "Prisma Schema",
+      "category": "Database & Query",
+      "extensions": [
+        "prisma"
+      ],
+      "file": "packs/prisma.json",
+      "size": "342 B"
+    },
+    {
+      "id": "sparql",
+      "name": "SPARQL",
+      "category": "Database & Query",
+      "extensions": [
+        "rq",
+        "sparql"
+      ],
+      "file": "packs/sparql.json",
+      "size": "339 B"
+    },
+    {
+      "id": "cypher",
+      "name": "Cypher (Neo4j)",
+      "category": "Database & Query",
+      "extensions": [
+        "cyp",
+        "cypher"
+      ],
+      "file": "packs/cypher.json",
+      "size": "357 B"
+    },
+    {
+      "id": "yaml",
+      "name": "YAML",
+      "category": "Config & Data",
+      "extensions": [
+        "yml",
+        "yaml"
+      ],
+      "file": "packs/yaml.json",
+      "size": "265 B"
+    },
+    {
+      "id": "toml",
+      "name": "TOML",
+      "category": "Config & Data",
+      "extensions": [
+        "toml"
+      ],
+      "file": "packs/toml.json",
+      "size": "200 B"
+    },
+    {
+      "id": "ini",
+      "name": "INI / Properties / Env",
+      "category": "Config & Data",
+      "extensions": [
+        "ini",
+        "cfg",
+        "properties",
+        "env"
+      ],
+      "file": "packs/ini.json",
+      "size": "256 B"
+    },
+    {
+      "id": "csv",
+      "name": "CSV / TSV",
+      "category": "Config & Data",
+      "extensions": [
+        "csv",
+        "tsv"
+      ],
+      "file": "packs/csv.json",
+      "size": "188 B"
+    },
+    {
+      "id": "proto",
+      "name": "Protocol Buffers",
+      "category": "Config & Data",
+      "extensions": [
+        "proto"
+      ],
+      "file": "packs/proto.json",
+      "size": "440 B"
+    },
+    {
+      "id": "hcl",
+      "name": "HCL / Terraform",
+      "category": "Config & DevOps",
+      "extensions": [
+        "hcl",
+        "tf",
+        "tfvars"
+      ],
+      "file": "packs/hcl.json",
+      "size": "364 B"
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "category": "Config & Data",
+      "extensions": [
+        "nix"
+      ],
+      "file": "packs/nix.json",
+      "size": "332 B"
+    },
+    {
+      "id": "cue",
+      "name": "CUE",
+      "category": "Config & Data",
+      "extensions": [
+        "cue"
+      ],
+      "file": "packs/cue.json",
+      "size": "318 B"
+    },
+    {
+      "id": "rst",
+      "name": "reStructuredText",
+      "category": "Docs & Markup",
+      "extensions": [
+        "rst"
+      ],
+      "file": "packs/rst.json",
+      "size": "273 B"
+    },
+    {
+      "id": "latex",
+      "name": "LaTeX",
+      "category": "Docs & Markup",
+      "extensions": [
+        "tex",
+        "sty",
+        "cls",
+        "bib"
+      ],
+      "file": "packs/latex.json",
+      "size": "399 B"
+    },
+    {
+      "id": "asciidoc",
+      "name": "AsciiDoc",
+      "category": "Docs & Markup",
+      "extensions": [
+        "adoc",
+        "asciidoc"
+      ],
+      "file": "packs/asciidoc.json",
+      "size": "311 B"
+    },
+    {
+      "id": "org",
+      "name": "Org-mode",
+      "category": "Docs & Markup",
+      "extensions": [
+        "org"
+      ],
+      "file": "packs/org.json",
+      "size": "260 B"
+    },
+    {
+      "id": "gdscript",
+      "name": "GDScript (Godot)",
+      "category": "Game Dev & Shaders",
+      "extensions": [
+        "gd"
+      ],
+      "file": "packs/gdscript.json",
+      "size": "448 B"
+    },
+    {
+      "id": "gml",
+      "name": "GameMaker (GML)",
+      "category": "Game Dev & Shaders",
+      "extensions": [
+        "gml"
+      ],
+      "file": "packs/gml.json",
+      "size": "366 B"
+    },
+    {
+      "id": "glsl",
+      "name": "GLSL Shader",
+      "category": "Game Dev & Shaders",
+      "extensions": [
+        "glsl",
+        "vert",
+        "frag",
+        "comp",
+        "geom"
+      ],
+      "file": "packs/glsl.json",
+      "size": "469 B"
+    },
+    {
+      "id": "hlsl",
+      "name": "HLSL Shader",
+      "category": "Game Dev & Shaders",
+      "extensions": [
+        "hlsl",
+        "fx",
+        "fxh"
+      ],
+      "file": "packs/hlsl.json",
+      "size": "411 B"
+    },
+    {
+      "id": "wgsl",
+      "name": "WebGPU (WGSL)",
+      "category": "Game Dev & Shaders",
+      "extensions": [
+        "wgsl"
+      ],
+      "file": "packs/wgsl.json",
+      "size": "374 B"
+    },
+    {
+      "id": "shaderlab",
+      "name": "Unity ShaderLab",
+      "category": "Game Dev & Shaders",
+      "extensions": [
+        "shader",
+        "cginc"
+      ],
+      "file": "packs/shaderlab.json",
+      "size": "384 B"
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "category": "Scientific & Hardware",
+      "extensions": [
+        "r",
+        "R",
+        "rmd"
+      ],
+      "file": "packs/r.json",
+      "size": "374 B"
+    },
+    {
+      "id": "julia",
+      "name": "Julia",
+      "category": "Scientific & Hardware",
+      "extensions": [
+        "jl"
+      ],
+      "file": "packs/julia.json",
+      "size": "400 B"
+    },
+    {
+      "id": "matlab",
+      "name": "MATLAB / Octave",
+      "category": "Scientific & Hardware",
+      "extensions": [
+        "mat",
+        "mlx"
+      ],
+      "file": "packs/matlab.json",
+      "size": "362 B"
+    },
+    {
+      "id": "verilog",
+      "name": "Verilog / SystemVerilog",
+      "category": "Scientific & Hardware",
+      "extensions": [
+        "v",
+        "sv",
+        "svh"
+      ],
+      "file": "packs/verilog.json",
+      "size": "445 B"
+    },
+    {
+      "id": "vhdl",
+      "name": "VHDL",
+      "category": "Scientific & Hardware",
+      "extensions": [
+        "vhd",
+        "vhdl"
+      ],
+      "file": "packs/vhdl.json",
+      "size": "395 B"
+    },
+    {
+      "id": "solidity",
+      "name": "Solidity",
+      "category": "Blockchain & Emerging",
+      "extensions": [
+        "sol"
+      ],
+      "file": "packs/solidity.json",
+      "size": "560 B"
+    },
+    {
+      "id": "move",
+      "name": "Move",
+      "category": "Blockchain & Emerging",
+      "extensions": [
+        "move"
+      ],
+      "file": "packs/move.json",
+      "size": "408 B"
+    },
+    {
+      "id": "cairo",
+      "name": "Cairo",
+      "category": "Blockchain & Emerging",
+      "extensions": [
+        "cairo"
+      ],
+      "file": "packs/cairo.json",
+      "size": "358 B"
+    },
+    {
+      "id": "vyper",
+      "name": "Vyper",
+      "category": "Blockchain & Emerging",
+      "extensions": [
+        "vy"
+      ],
+      "file": "packs/vyper.json",
+      "size": "403 B"
+    },
+    {
+      "id": "gleam",
+      "name": "Gleam",
+      "category": "Blockchain & Emerging",
+      "extensions": [
+        "gleam"
+      ],
+      "file": "packs/gleam.json",
+      "size": "322 B"
+    },
+    {
+      "id": "mojo",
+      "name": "Mojo",
+      "category": "Blockchain & Emerging",
+      "extensions": [
+        "mojo",
+        "🔥"
+      ],
+      "file": "packs/mojo.json",
+      "size": "380 B"
+    }
+  ]
+}

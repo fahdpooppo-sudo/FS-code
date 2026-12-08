@@ -1,0 +1,25 @@
+{
+  "id": "hcl",
+  "displayName": "HCL / Terraform",
+  "extensions": [
+    "hcl",
+    "tf",
+    "tfvars"
+  ],
+  "keywords": [
+    "resource",
+    "data",
+    "variable",
+    "output",
+    "provider",
+    "module",
+    "locals",
+    "terraform",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

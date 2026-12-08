@@ -1,0 +1,29 @@
+{
+  "id": "vyper",
+  "displayName": "Vyper",
+  "extensions": [
+    "vy"
+  ],
+  "keywords": [
+    "def",
+    "struct",
+    "event",
+    "interface",
+    "implements",
+    "external",
+    "internal",
+    "view",
+    "pure",
+    "payable",
+    "if",
+    "elif",
+    "else",
+    "for",
+    "return",
+    "True",
+    "False"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

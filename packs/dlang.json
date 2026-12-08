@@ -1,0 +1,33 @@
+{
+  "id": "dlang",
+  "displayName": "D",
+  "extensions": [
+    "d"
+  ],
+  "keywords": [
+    "import",
+    "module",
+    "void",
+    "int",
+    "auto",
+    "struct",
+    "class",
+    "interface",
+    "enum",
+    "if",
+    "else",
+    "for",
+    "foreach",
+    "while",
+    "return",
+    "pure",
+    "nothrow",
+    "immutable",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

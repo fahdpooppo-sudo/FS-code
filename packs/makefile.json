@@ -1,0 +1,23 @@
+{
+  "id": "makefile",
+  "displayName": "Makefile",
+  "extensions": [
+    "mk",
+    "mak"
+  ],
+  "keywords": [
+    "PHONY",
+    "all",
+    "clean",
+    "install",
+    "test",
+    "ifeq",
+    "ifneq",
+    "ifdef",
+    "else",
+    "endif"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

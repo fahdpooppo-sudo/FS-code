@@ -1,0 +1,29 @@
+{
+  "id": "hlsl",
+  "displayName": "HLSL Shader",
+  "extensions": [
+    "hlsl",
+    "fx",
+    "fxh"
+  ],
+  "keywords": [
+    "void",
+    "float",
+    "float2",
+    "float3",
+    "float4",
+    "float4x4",
+    "int",
+    "cbuffer",
+    "struct",
+    "Texture2D",
+    "SamplerState",
+    "if",
+    "else",
+    "for",
+    "return"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

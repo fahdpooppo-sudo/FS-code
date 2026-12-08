@@ -1,0 +1,30 @@
+{
+  "id": "arduino",
+  "displayName": "Arduino (C/C++)",
+  "extensions": [
+    "ino"
+  ],
+  "keywords": [
+    "setup",
+    "loop",
+    "pinMode",
+    "digitalWrite",
+    "digitalRead",
+    "analogRead",
+    "analogWrite",
+    "Serial",
+    "delay",
+    "HIGH",
+    "LOW",
+    "INPUT",
+    "OUTPUT",
+    "int",
+    "void",
+    "if",
+    "else",
+    "for"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

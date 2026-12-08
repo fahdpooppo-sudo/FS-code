@@ -1,0 +1,25 @@
+{
+  "id": "cypher",
+  "displayName": "Cypher (Neo4j)",
+  "extensions": [
+    "cyp",
+    "cypher"
+  ],
+  "keywords": [
+    "MATCH",
+    "OPTIONAL",
+    "WHERE",
+    "RETURN",
+    "CREATE",
+    "MERGE",
+    "DELETE",
+    "SET",
+    "WITH",
+    "ORDER",
+    "BY",
+    "LIMIT"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

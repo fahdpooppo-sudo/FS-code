@@ -1,0 +1,31 @@
+{
+  "id": "plsql",
+  "displayName": "Oracle PL/SQL",
+  "extensions": [
+    "pls",
+    "plb",
+    "pck"
+  ],
+  "keywords": [
+    "DECLARE",
+    "BEGIN",
+    "END",
+    "EXCEPTION",
+    "WHEN",
+    "PROCEDURE",
+    "FUNCTION",
+    "PACKAGE",
+    "SELECT",
+    "INTO",
+    "FROM",
+    "WHERE",
+    "IF",
+    "THEN",
+    "ELSIF",
+    "ELSE",
+    "LOOP"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

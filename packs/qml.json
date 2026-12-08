@@ -1,0 +1,25 @@
+{
+  "id": "qml",
+  "displayName": "Qt QML",
+  "extensions": [
+    "qml"
+  ],
+  "keywords": [
+    "import",
+    "property",
+    "signal",
+    "function",
+    "readonly",
+    "alias",
+    "Item",
+    "Rectangle",
+    "Text",
+    "Column",
+    "Row",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

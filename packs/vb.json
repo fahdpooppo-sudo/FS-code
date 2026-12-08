@@ -1,0 +1,32 @@
+{
+  "id": "vb",
+  "displayName": "Visual Basic .NET",
+  "extensions": [
+    "vb",
+    "vbs"
+  ],
+  "keywords": [
+    "Imports",
+    "Namespace",
+    "Module",
+    "Class",
+    "Sub",
+    "Function",
+    "Dim",
+    "As",
+    "End",
+    "If",
+    "Then",
+    "Else",
+    "For",
+    "Next",
+    "While",
+    "Return",
+    "True",
+    "False",
+    "Nothing"
+  ],
+  "lineComment": "'",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

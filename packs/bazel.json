@@ -1,0 +1,24 @@
+{
+  "id": "bazel",
+  "displayName": "Bazel / Starlark",
+  "extensions": [
+    "bzl",
+    "bazel"
+  ],
+  "keywords": [
+    "load",
+    "def",
+    "return",
+    "if",
+    "else",
+    "for",
+    "in",
+    "cc_library",
+    "cc_binary",
+    "java_library",
+    "android_binary"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

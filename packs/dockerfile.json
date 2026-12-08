@@ -1,0 +1,25 @@
+{
+  "id": "dockerfile",
+  "displayName": "Dockerfile",
+  "extensions": [
+    "dockerfile"
+  ],
+  "keywords": [
+    "FROM",
+    "RUN",
+    "CMD",
+    "ENTRYPOINT",
+    "COPY",
+    "ADD",
+    "WORKDIR",
+    "ENV",
+    "EXPOSE",
+    "ARG",
+    "VOLUME",
+    "USER",
+    "LABEL"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

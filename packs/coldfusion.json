@@ -1,0 +1,24 @@
+{
+  "id": "coldfusion",
+  "displayName": "ColdFusion (CFML)",
+  "extensions": [
+    "cfm",
+    "cfc"
+  ],
+  "keywords": [
+    "cfset",
+    "cfif",
+    "cfelse",
+    "cfloop",
+    "cfoutput",
+    "cfquery",
+    "cffunction",
+    "component",
+    "function",
+    "var",
+    "return"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "<!---",
+  "blockCommentEnd": "--->"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ocaml",
+  "displayName": "OCaml",
+  "extensions": [
+    "ml",
+    "mli"
+  ],
+  "keywords": [
+    "let",
+    "rec",
+    "in",
+    "fun",
+    "function",
+    "match",
+    "with",
+    "type",
+    "module",
+    "struct",
+    "sig",
+    "open",
+    "if",
+    "then",
+    "else",
+    "true",
+    "false"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "(*",
+  "blockCommentEnd": "*)"
+}

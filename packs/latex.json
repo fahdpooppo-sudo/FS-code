@@ -1,0 +1,28 @@
+{
+  "id": "latex",
+  "displayName": "LaTeX",
+  "extensions": [
+    "tex",
+    "sty",
+    "cls",
+    "bib"
+  ],
+  "keywords": [
+    "documentclass",
+    "usepackage",
+    "begin",
+    "end",
+    "section",
+    "subsection",
+    "title",
+    "author",
+    "maketitle",
+    "item",
+    "frac",
+    "textbf",
+    "emph"
+  ],
+  "lineComment": "%",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

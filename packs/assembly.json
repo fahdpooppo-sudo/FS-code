@@ -1,0 +1,38 @@
+{
+  "id": "assembly",
+  "displayName": "Assembly (x86/ARM)",
+  "extensions": [
+    "asm",
+    "s",
+    "S",
+    "nasm"
+  ],
+  "keywords": [
+    "mov",
+    "add",
+    "sub",
+    "mul",
+    "div",
+    "jmp",
+    "je",
+    "jne",
+    "jg",
+    "jl",
+    "cmp",
+    "call",
+    "ret",
+    "push",
+    "pop",
+    "ldr",
+    "str",
+    "section",
+    "global",
+    "extern",
+    "db",
+    "dw",
+    "dd"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

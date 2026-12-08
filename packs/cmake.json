@@ -1,0 +1,23 @@
+{
+  "id": "cmake",
+  "displayName": "CMake",
+  "extensions": [
+    "cmake"
+  ],
+  "keywords": [
+    "cmake_minimum_required",
+    "project",
+    "add_executable",
+    "add_library",
+    "target_link_libraries",
+    "set",
+    "if",
+    "else",
+    "endif",
+    "foreach",
+    "find_package"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": "#[[",
+  "blockCommentEnd": "]]"
+}

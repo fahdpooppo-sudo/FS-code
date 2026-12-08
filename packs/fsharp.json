@@ -1,0 +1,33 @@
+{
+  "id": "fsharp",
+  "displayName": "F#",
+  "extensions": [
+    "fs",
+    "fsx",
+    "fsi"
+  ],
+  "keywords": [
+    "let",
+    "rec",
+    "mutable",
+    "in",
+    "fun",
+    "function",
+    "match",
+    "with",
+    "type",
+    "module",
+    "open",
+    "if",
+    "then",
+    "elif",
+    "else",
+    "for",
+    "while",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "(*",
+  "blockCommentEnd": "*)"
+}

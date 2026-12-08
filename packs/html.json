@@ -1,0 +1,30 @@
+{
+  "id": "html",
+  "displayName": "HTML",
+  "extensions": [
+    "html",
+    "htm"
+  ],
+  "keywords": [
+    "DOCTYPE",
+    "html",
+    "head",
+    "body",
+    "div",
+    "span",
+    "script",
+    "style",
+    "link",
+    "meta",
+    "title",
+    "button",
+    "input",
+    "main",
+    "section",
+    "header",
+    "footer"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "<!--",
+  "blockCommentEnd": "-->"
+}

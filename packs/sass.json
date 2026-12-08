@@ -1,0 +1,23 @@
+{
+  "id": "sass",
+  "displayName": "Sass",
+  "extensions": [
+    "sass"
+  ],
+  "keywords": [
+    "mixin",
+    "include",
+    "extend",
+    "import",
+    "use",
+    "color",
+    "background",
+    "display",
+    "flex",
+    "margin",
+    "padding"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

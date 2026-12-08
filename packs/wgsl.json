@@ -1,0 +1,28 @@
+{
+  "id": "wgsl",
+  "displayName": "WebGPU (WGSL)",
+  "extensions": [
+    "wgsl"
+  ],
+  "keywords": [
+    "fn",
+    "var",
+    "let",
+    "const",
+    "struct",
+    "vec2",
+    "vec3",
+    "vec4",
+    "mat4x4",
+    "f32",
+    "i32",
+    "u32",
+    "if",
+    "else",
+    "for",
+    "return"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

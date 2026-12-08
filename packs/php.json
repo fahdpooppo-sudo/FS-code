@@ -1,0 +1,37 @@
+{
+  "id": "php",
+  "displayName": "PHP",
+  "extensions": [
+    "php",
+    "phtml"
+  ],
+  "keywords": [
+    "echo",
+    "print",
+    "function",
+    "class",
+    "interface",
+    "trait",
+    "public",
+    "private",
+    "protected",
+    "static",
+    "namespace",
+    "use",
+    "require",
+    "include",
+    "if",
+    "else",
+    "elseif",
+    "foreach",
+    "while",
+    "return",
+    "new",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "elm",
+  "displayName": "Elm",
+  "extensions": [
+    "elm"
+  ],
+  "keywords": [
+    "module",
+    "exposing",
+    "import",
+    "as",
+    "type",
+    "alias",
+    "let",
+    "in",
+    "case",
+    "of",
+    "if",
+    "then",
+    "else"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "{-",
+  "blockCommentEnd": "-}"
+}

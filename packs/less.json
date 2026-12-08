@@ -1,0 +1,21 @@
+{
+  "id": "less",
+  "displayName": "Less",
+  "extensions": [
+    "less"
+  ],
+  "keywords": [
+    "import",
+    "when",
+    "color",
+    "background",
+    "display",
+    "flex",
+    "margin",
+    "padding",
+    "border"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

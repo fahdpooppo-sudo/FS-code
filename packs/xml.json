@@ -1,0 +1,17 @@
+{
+  "id": "xml",
+  "displayName": "XML / XSD",
+  "extensions": [
+    "xml",
+    "xsd",
+    "xsl"
+  ],
+  "keywords": [
+    "version",
+    "encoding",
+    "xmlns"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "<!--",
+  "blockCommentEnd": "-->"
+}

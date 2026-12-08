@@ -1,0 +1,31 @@
+{
+  "id": "verilog",
+  "displayName": "Verilog / SystemVerilog",
+  "extensions": [
+    "v",
+    "sv",
+    "svh"
+  ],
+  "keywords": [
+    "module",
+    "endmodule",
+    "input",
+    "output",
+    "inout",
+    "wire",
+    "reg",
+    "logic",
+    "always",
+    "always_ff",
+    "always_comb",
+    "begin",
+    "end",
+    "if",
+    "else",
+    "case",
+    "assign"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

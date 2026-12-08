@@ -1,0 +1,17 @@
+{
+  "id": "wasm",
+  "displayName": "WASM / WAT",
+  "extensions": [
+    "wasm"
+  ],
+  "keywords": [
+    "module",
+    "func",
+    "export",
+    "import",
+    "memory"
+  ],
+  "lineComment": ";;",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

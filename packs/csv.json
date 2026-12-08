@@ -1,0 +1,12 @@
+{
+  "id": "csv",
+  "displayName": "CSV / TSV",
+  "extensions": [
+    "csv",
+    "tsv"
+  ],
+  "keywords": [],
+  "lineComment": null,
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

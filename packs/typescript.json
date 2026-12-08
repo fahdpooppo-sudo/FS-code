@@ -1,0 +1,32 @@
+{
+  "id": "typescript",
+  "displayName": "TypeScript",
+  "extensions": [
+    "ts",
+    "mts",
+    "cts"
+  ],
+  "keywords": [
+    "const",
+    "let",
+    "var",
+    "function",
+    "interface",
+    "type",
+    "enum",
+    "return",
+    "if",
+    "else",
+    "import",
+    "export",
+    "async",
+    "await",
+    "class",
+    "implements",
+    "extends",
+    "readonly"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

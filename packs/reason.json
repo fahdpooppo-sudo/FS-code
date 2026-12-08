@@ -1,0 +1,25 @@
+{
+  "id": "reason",
+  "displayName": "ReasonML / ReScript",
+  "extensions": [
+    "re",
+    "rei",
+    "res",
+    "resi"
+  ],
+  "keywords": [
+    "let",
+    "rec",
+    "type",
+    "module",
+    "open",
+    "switch",
+    "if",
+    "else",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

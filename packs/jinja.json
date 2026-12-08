@@ -1,0 +1,25 @@
+{
+  "id": "jinja",
+  "displayName": "Jinja2 / Twig",
+  "extensions": [
+    "j2",
+    "jinja",
+    "jinja2",
+    "twig"
+  ],
+  "keywords": [
+    "block",
+    "endblock",
+    "extends",
+    "include",
+    "for",
+    "endfor",
+    "if",
+    "endif",
+    "else",
+    "set"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "{#",
+  "blockCommentEnd": "#}"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "lisp",
+  "displayName": "Common Lisp",
+  "extensions": [
+    "lisp",
+    "lsp",
+    "cl"
+  ],
+  "keywords": [
+    "defun",
+    "defvar",
+    "defparameter",
+    "lambda",
+    "let",
+    "if",
+    "cond",
+    "when",
+    "unless",
+    "loop",
+    "car",
+    "cdr",
+    "cons",
+    "list",
+    "t",
+    "nil"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": "#|",
+  "blockCommentEnd": "|#"
+}

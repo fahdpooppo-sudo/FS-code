@@ -1,0 +1,35 @@
+{
+  "id": "go",
+  "displayName": "Go",
+  "extensions": [
+    "go"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "func",
+    "var",
+    "const",
+    "type",
+    "struct",
+    "interface",
+    "map",
+    "chan",
+    "go",
+    "defer",
+    "select",
+    "if",
+    "else",
+    "for",
+    "range",
+    "switch",
+    "case",
+    "return",
+    "true",
+    "false",
+    "nil"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "nim",
+  "displayName": "Nim",
+  "extensions": [
+    "nim"
+  ],
+  "keywords": [
+    "proc",
+    "func",
+    "method",
+    "var",
+    "let",
+    "const",
+    "type",
+    "object",
+    "enum",
+    "if",
+    "elif",
+    "else",
+    "for",
+    "while",
+    "case",
+    "of",
+    "return",
+    "import",
+    "from",
+    "true",
+    "false",
+    "nil"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": "#[",
+  "blockCommentEnd": "]#"
+}

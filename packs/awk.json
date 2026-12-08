@@ -1,0 +1,25 @@
+{
+  "id": "awk",
+  "displayName": "AWK",
+  "extensions": [
+    "awk"
+  ],
+  "keywords": [
+    "BEGIN",
+    "END",
+    "if",
+    "else",
+    "for",
+    "while",
+    "do",
+    "break",
+    "continue",
+    "return",
+    "function",
+    "print",
+    "printf"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

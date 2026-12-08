@@ -1,0 +1,35 @@
+{
+  "id": "glsl",
+  "displayName": "GLSL Shader",
+  "extensions": [
+    "glsl",
+    "vert",
+    "frag",
+    "comp",
+    "geom"
+  ],
+  "keywords": [
+    "void",
+    "float",
+    "int",
+    "bool",
+    "vec2",
+    "vec3",
+    "vec4",
+    "mat3",
+    "mat4",
+    "sampler2D",
+    "uniform",
+    "in",
+    "out",
+    "layout",
+    "location",
+    "if",
+    "else",
+    "for",
+    "return"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

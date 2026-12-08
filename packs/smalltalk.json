@@ -1,0 +1,18 @@
+{
+  "id": "smalltalk",
+  "displayName": "Smalltalk",
+  "extensions": [
+    "st"
+  ],
+  "keywords": [
+    "self",
+    "super",
+    "nil",
+    "true",
+    "false",
+    "thisContext"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "\"",
+  "blockCommentEnd": "\""
+}

@@ -1,0 +1,29 @@
+{
+  "id": "abap",
+  "displayName": "SAP ABAP",
+  "extensions": [
+    "abap"
+  ],
+  "keywords": [
+    "REPORT",
+    "DATA",
+    "TYPES",
+    "SELECT",
+    "FROM",
+    "WHERE",
+    "INTO",
+    "TABLE",
+    "LOOP",
+    "AT",
+    "ENDLOOP",
+    "IF",
+    "ELSE",
+    "ENDIF",
+    "WRITE",
+    "CLASS",
+    "METHOD"
+  ],
+  "lineComment": "*",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

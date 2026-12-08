@@ -1,0 +1,32 @@
+{
+  "id": "lua",
+  "displayName": "Lua",
+  "extensions": [
+    "lua"
+  ],
+  "keywords": [
+    "local",
+    "function",
+    "end",
+    "if",
+    "then",
+    "elseif",
+    "else",
+    "for",
+    "in",
+    "while",
+    "repeat",
+    "until",
+    "return",
+    "break",
+    "and",
+    "or",
+    "not",
+    "true",
+    "false",
+    "nil"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "--[[",
+  "blockCommentEnd": "]]"
+}

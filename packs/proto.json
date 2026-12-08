@@ -1,0 +1,30 @@
+{
+  "id": "proto",
+  "displayName": "Protocol Buffers",
+  "extensions": [
+    "proto"
+  ],
+  "keywords": [
+    "syntax",
+    "edition",
+    "package",
+    "import",
+    "option",
+    "message",
+    "enum",
+    "oneof",
+    "service",
+    "rpc",
+    "returns",
+    "repeated",
+    "optional",
+    "string",
+    "int32",
+    "int64",
+    "bool",
+    "bytes"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

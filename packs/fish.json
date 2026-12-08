@@ -1,0 +1,24 @@
+{
+  "id": "fish",
+  "displayName": "Fish Shell",
+  "extensions": [
+    "fish"
+  ],
+  "keywords": [
+    "function",
+    "end",
+    "set",
+    "if",
+    "else",
+    "switch",
+    "case",
+    "for",
+    "while",
+    "echo",
+    "return",
+    "exit"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

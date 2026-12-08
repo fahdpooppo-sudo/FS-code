@@ -1,0 +1,26 @@
+{
+  "id": "gml",
+  "displayName": "GameMaker (GML)",
+  "extensions": [
+    "gml"
+  ],
+  "keywords": [
+    "var",
+    "globalvar",
+    "function",
+    "if",
+    "else",
+    "for",
+    "while",
+    "repeat",
+    "switch",
+    "case",
+    "with",
+    "return",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

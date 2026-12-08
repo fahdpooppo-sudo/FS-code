@@ -1,0 +1,19 @@
+{
+  "id": "astro",
+  "displayName": "Astro",
+  "extensions": [
+    "astro"
+  ],
+  "keywords": [
+    "import",
+    "export",
+    "const",
+    "let",
+    "Astro",
+    "props",
+    "slot"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "<!--",
+  "blockCommentEnd": "-->"
+}

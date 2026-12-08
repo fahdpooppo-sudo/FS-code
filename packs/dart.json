@@ -1,0 +1,37 @@
+{
+  "id": "dart",
+  "displayName": "Dart / Flutter",
+  "extensions": [
+    "dart"
+  ],
+  "keywords": [
+    "import",
+    "part",
+    "library",
+    "void",
+    "var",
+    "final",
+    "const",
+    "class",
+    "extends",
+    "implements",
+    "with",
+    "mixin",
+    "async",
+    "await",
+    "Future",
+    "Stream",
+    "Widget",
+    "build",
+    "if",
+    "else",
+    "for",
+    "return",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

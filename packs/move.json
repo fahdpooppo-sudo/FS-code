@@ -1,0 +1,31 @@
+{
+  "id": "move",
+  "displayName": "Move",
+  "extensions": [
+    "move"
+  ],
+  "keywords": [
+    "module",
+    "struct",
+    "fun",
+    "public",
+    "entry",
+    "use",
+    "let",
+    "mut",
+    "has",
+    "key",
+    "store",
+    "copy",
+    "drop",
+    "if",
+    "else",
+    "while",
+    "return",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "sparql",
+  "displayName": "SPARQL",
+  "extensions": [
+    "rq",
+    "sparql"
+  ],
+  "keywords": [
+    "PREFIX",
+    "BASE",
+    "SELECT",
+    "DISTINCT",
+    "WHERE",
+    "FILTER",
+    "OPTIONAL",
+    "UNION",
+    "ORDER",
+    "BY",
+    "LIMIT"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

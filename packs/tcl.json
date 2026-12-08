@@ -1,0 +1,25 @@
+{
+  "id": "tcl",
+  "displayName": "Tcl",
+  "extensions": [
+    "tcl"
+  ],
+  "keywords": [
+    "proc",
+    "set",
+    "puts",
+    "if",
+    "else",
+    "elseif",
+    "for",
+    "foreach",
+    "while",
+    "return",
+    "expr",
+    "package",
+    "source"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

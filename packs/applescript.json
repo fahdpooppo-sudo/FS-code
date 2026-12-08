@@ -1,0 +1,26 @@
+{
+  "id": "applescript",
+  "displayName": "AppleScript",
+  "extensions": [
+    "applescript",
+    "scpt"
+  ],
+  "keywords": [
+    "tell",
+    "end",
+    "application",
+    "set",
+    "to",
+    "if",
+    "then",
+    "else",
+    "repeat",
+    "with",
+    "return",
+    "true",
+    "false"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "(*",
+  "blockCommentEnd": "*)"
+}

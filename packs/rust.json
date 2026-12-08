@@ -1,0 +1,38 @@
+{
+  "id": "rust",
+  "displayName": "Rust",
+  "extensions": [
+    "rs"
+  ],
+  "keywords": [
+    "fn",
+    "let",
+    "mut",
+    "const",
+    "static",
+    "pub",
+    "struct",
+    "enum",
+    "impl",
+    "trait",
+    "type",
+    "match",
+    "if",
+    "else",
+    "for",
+    "loop",
+    "while",
+    "return",
+    "use",
+    "mod",
+    "crate",
+    "async",
+    "await",
+    "unsafe",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

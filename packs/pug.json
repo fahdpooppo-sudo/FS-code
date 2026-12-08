@@ -1,0 +1,24 @@
+{
+  "id": "pug",
+  "displayName": "Pug / Jade",
+  "extensions": [
+    "pug",
+    "jade"
+  ],
+  "keywords": [
+    "doctype",
+    "html",
+    "head",
+    "body",
+    "block",
+    "extends",
+    "include",
+    "mixin",
+    "each",
+    "if",
+    "else"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

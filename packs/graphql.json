@@ -1,0 +1,25 @@
+{
+  "id": "graphql",
+  "displayName": "GraphQL",
+  "extensions": [
+    "graphql",
+    "gql"
+  ],
+  "keywords": [
+    "type",
+    "query",
+    "mutation",
+    "subscription",
+    "input",
+    "enum",
+    "interface",
+    "union",
+    "fragment",
+    "schema",
+    "implements",
+    "scalar"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

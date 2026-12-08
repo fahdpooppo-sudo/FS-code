@@ -1,0 +1,29 @@
+{
+  "id": "r",
+  "displayName": "R",
+  "extensions": [
+    "r",
+    "R",
+    "rmd"
+  ],
+  "keywords": [
+    "function",
+    "if",
+    "else",
+    "for",
+    "while",
+    "repeat",
+    "in",
+    "return",
+    "library",
+    "require",
+    "TRUE",
+    "FALSE",
+    "NULL",
+    "NA",
+    "Inf"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

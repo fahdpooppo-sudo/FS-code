@@ -1,0 +1,33 @@
+{
+  "id": "scala",
+  "displayName": "Scala",
+  "extensions": [
+    "scala",
+    "sc"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "def",
+    "val",
+    "var",
+    "class",
+    "object",
+    "trait",
+    "case",
+    "match",
+    "if",
+    "else",
+    "for",
+    "yield",
+    "return",
+    "extends",
+    "with",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

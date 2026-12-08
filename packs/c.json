@@ -1,0 +1,39 @@
+{
+  "id": "c",
+  "displayName": "C",
+  "extensions": [
+    "c",
+    "h"
+  ],
+  "keywords": [
+    "int",
+    "char",
+    "float",
+    "double",
+    "void",
+    "struct",
+    "union",
+    "enum",
+    "typedef",
+    "sizeof",
+    "static",
+    "const",
+    "volatile",
+    "extern",
+    "if",
+    "else",
+    "for",
+    "while",
+    "do",
+    "switch",
+    "case",
+    "return",
+    "break",
+    "continue",
+    "include",
+    "define"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

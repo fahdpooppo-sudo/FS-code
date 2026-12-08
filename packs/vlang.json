@@ -1,0 +1,29 @@
+{
+  "id": "vlang",
+  "displayName": "V",
+  "extensions": [
+    "v"
+  ],
+  "keywords": [
+    "fn",
+    "mut",
+    "pub",
+    "struct",
+    "enum",
+    "interface",
+    "type",
+    "if",
+    "else",
+    "for",
+    "match",
+    "return",
+    "defer",
+    "import",
+    "module",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

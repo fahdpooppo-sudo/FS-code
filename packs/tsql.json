@@ -1,0 +1,27 @@
+{
+  "id": "tsql",
+  "displayName": "T-SQL (SQL Server)",
+  "extensions": [
+    "tsql"
+  ],
+  "keywords": [
+    "DECLARE",
+    "SET",
+    "BEGIN",
+    "END",
+    "TRY",
+    "CATCH",
+    "SELECT",
+    "TOP",
+    "FROM",
+    "WHERE",
+    "GO",
+    "EXEC",
+    "PROCEDURE",
+    "CREATE",
+    "TABLE"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

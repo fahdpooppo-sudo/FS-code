@@ -1,0 +1,27 @@
+{
+  "id": "cairo",
+  "displayName": "Cairo",
+  "extensions": [
+    "cairo"
+  ],
+  "keywords": [
+    "mod",
+    "use",
+    "fn",
+    "let",
+    "mut",
+    "struct",
+    "enum",
+    "impl",
+    "trait",
+    "if",
+    "else",
+    "match",
+    "return",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

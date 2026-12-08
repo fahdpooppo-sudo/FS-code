@@ -1,0 +1,18 @@
+{
+  "id": "org",
+  "displayName": "Org-mode",
+  "extensions": [
+    "org"
+  ],
+  "keywords": [
+    "TODO",
+    "DONE",
+    "BEGIN_SRC",
+    "END_SRC",
+    "TITLE",
+    "AUTHOR"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

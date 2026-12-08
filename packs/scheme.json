@@ -1,0 +1,28 @@
+{
+  "id": "scheme",
+  "displayName": "Scheme / Racket",
+  "extensions": [
+    "scm",
+    "ss",
+    "rkt"
+  ],
+  "keywords": [
+    "define",
+    "lambda",
+    "let",
+    "letrec",
+    "if",
+    "cond",
+    "case",
+    "begin",
+    "car",
+    "cdr",
+    "cons",
+    "list",
+    "require",
+    "provide"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": "#|",
+  "blockCommentEnd": "|#"
+}

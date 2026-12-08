@@ -1,0 +1,29 @@
+{
+  "id": "groovy",
+  "displayName": "Groovy",
+  "extensions": [
+    "groovy",
+    "gvy"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "def",
+    "class",
+    "interface",
+    "if",
+    "else",
+    "for",
+    "while",
+    "switch",
+    "case",
+    "return",
+    "new",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

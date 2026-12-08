@@ -1,0 +1,32 @@
+{
+  "id": "clojure",
+  "displayName": "Clojure",
+  "extensions": [
+    "clj",
+    "cljs",
+    "cljc",
+    "edn"
+  ],
+  "keywords": [
+    "defn",
+    "def",
+    "defmacro",
+    "let",
+    "fn",
+    "if",
+    "when",
+    "cond",
+    "do",
+    "ns",
+    "require",
+    "import",
+    "loop",
+    "recur",
+    "true",
+    "false",
+    "nil"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

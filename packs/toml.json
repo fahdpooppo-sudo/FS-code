@@ -1,0 +1,14 @@
+{
+  "id": "toml",
+  "displayName": "TOML",
+  "extensions": [
+    "toml"
+  ],
+  "keywords": [
+    "true",
+    "false"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

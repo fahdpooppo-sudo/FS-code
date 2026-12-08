@@ -1,0 +1,36 @@
+{
+  "id": "ruby",
+  "displayName": "Ruby",
+  "extensions": [
+    "rb",
+    "rake",
+    "gemspec"
+  ],
+  "keywords": [
+    "def",
+    "end",
+    "class",
+    "module",
+    "if",
+    "elsif",
+    "else",
+    "unless",
+    "case",
+    "when",
+    "while",
+    "until",
+    "for",
+    "do",
+    "yield",
+    "return",
+    "require",
+    "include",
+    "true",
+    "false",
+    "nil",
+    "puts"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": "=begin",
+  "blockCommentEnd": "=end"
+}

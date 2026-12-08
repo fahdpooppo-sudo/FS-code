@@ -1,0 +1,34 @@
+{
+  "id": "fortran",
+  "displayName": "Fortran",
+  "extensions": [
+    "f90",
+    "f95",
+    "f03",
+    "f08",
+    "f"
+  ],
+  "keywords": [
+    "program",
+    "end",
+    "subroutine",
+    "function",
+    "module",
+    "use",
+    "implicit",
+    "none",
+    "integer",
+    "real",
+    "double",
+    "character",
+    "logical",
+    "if",
+    "then",
+    "else",
+    "do",
+    "return"
+  ],
+  "lineComment": "!",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

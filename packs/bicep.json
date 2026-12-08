@@ -1,0 +1,24 @@
+{
+  "id": "bicep",
+  "displayName": "Azure Bicep",
+  "extensions": [
+    "bicep"
+  ],
+  "keywords": [
+    "param",
+    "var",
+    "resource",
+    "module",
+    "output",
+    "targetScope",
+    "existing",
+    "if",
+    "for",
+    "in",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

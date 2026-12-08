@@ -1,0 +1,17 @@
+{
+  "id": "json",
+  "displayName": "JSON / JSON5 / JSONC",
+  "extensions": [
+    "json",
+    "json5",
+    "jsonc"
+  ],
+  "keywords": [
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

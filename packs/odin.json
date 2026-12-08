@@ -1,0 +1,29 @@
+{
+  "id": "odin",
+  "displayName": "Odin",
+  "extensions": [
+    "odin"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "proc",
+    "struct",
+    "enum",
+    "union",
+    "if",
+    "else",
+    "for",
+    "switch",
+    "case",
+    "defer",
+    "return",
+    "using",
+    "true",
+    "false",
+    "nil"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}

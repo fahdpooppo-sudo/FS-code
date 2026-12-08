@@ -1,0 +1,30 @@
+{
+  "id": "perl",
+  "displayName": "Perl",
+  "extensions": [
+    "pl",
+    "pm",
+    "t"
+  ],
+  "keywords": [
+    "my",
+    "our",
+    "local",
+    "sub",
+    "use",
+    "package",
+    "if",
+    "elsif",
+    "else",
+    "unless",
+    "foreach",
+    "while",
+    "return",
+    "print",
+    "say",
+    "undef"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

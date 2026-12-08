@@ -1,0 +1,38 @@
+{
+  "id": "python",
+  "displayName": "Python",
+  "extensions": [
+    "py",
+    "pyw",
+    "pyi"
+  ],
+  "keywords": [
+    "def",
+    "class",
+    "import",
+    "from",
+    "as",
+    "if",
+    "elif",
+    "else",
+    "for",
+    "while",
+    "return",
+    "try",
+    "except",
+    "finally",
+    "with",
+    "lambda",
+    "pass",
+    "yield",
+    "async",
+    "await",
+    "True",
+    "False",
+    "None",
+    "print"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null
+}

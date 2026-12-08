@@ -1,0 +1,32 @@
+{
+  "id": "apex",
+  "displayName": "Salesforce Apex",
+  "extensions": [
+    "cls",
+    "trigger"
+  ],
+  "keywords": [
+    "public",
+    "private",
+    "global",
+    "class",
+    "interface",
+    "trigger",
+    "on",
+    "before",
+    "after",
+    "insert",
+    "update",
+    "delete",
+    "SELECT",
+    "FROM",
+    "WHERE",
+    "if",
+    "else",
+    "for",
+    "return"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/"
+}
