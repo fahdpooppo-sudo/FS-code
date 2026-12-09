@@ -40,5 +40,30 @@
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
-  "blockCommentEnd": "*/"
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "main()",
+      "code": "#include <iostream>\nint main() {\n  std::cout << \"Hello FS Code\\n\";\n  return 0;\n}"
+    },
+    {
+      "label": "cout",
+      "code": "std::cout <<  << std::endl;"
+    }
+  ],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "wandbox",
+    "compilerKey": "c++"
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Diagnostics",
+    "Execution"
+  ]
 }

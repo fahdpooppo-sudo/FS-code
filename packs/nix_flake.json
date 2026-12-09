@@ -1,0 +1,33 @@
+{
+  "id": "nix_flake",
+  "displayName": "Nix Flake",
+  "extensions": [
+    "flake"
+  ],
+  "keywords": [
+    "inputs",
+    "outputs",
+    "nixpkgs",
+    "pkgs",
+    "mkShell",
+    "let",
+    "in"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments"
+  ]
+}

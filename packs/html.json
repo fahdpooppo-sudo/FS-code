@@ -26,5 +26,25 @@
   ],
   "lineComment": null,
   "blockCommentStart": "<!--",
-  "blockCommentEnd": "-->"
+  "blockCommentEnd": "-->",
+  "snippets": [
+    {
+      "label": "html5",
+      "code": "<!DOCTYPE html>\n<html>\n<head><title>App</title></head>\n<body>\n  <h1>Hello</h1>\n</body>\n</html>"
+    }
+  ],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "local_webview",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Execution"
+  ]
 }

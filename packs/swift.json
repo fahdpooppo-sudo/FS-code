@@ -32,5 +32,21 @@
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
-  "blockCommentEnd": "*/"
+  "blockCommentEnd": "*/",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "wandbox",
+    "compilerKey": "swift"
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Diagnostics",
+    "Execution"
+  ]
 }

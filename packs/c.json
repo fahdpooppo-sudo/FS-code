@@ -35,5 +35,26 @@
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
-  "blockCommentEnd": "*/"
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "main()",
+      "code": "#include <stdio.h>\nint main() {\n  printf(\"Hello FS Code\\n\");\n  return 0;\n}"
+    }
+  ],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "wandbox",
+    "compilerKey": "c"
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Diagnostics",
+    "Execution"
+  ]
 }

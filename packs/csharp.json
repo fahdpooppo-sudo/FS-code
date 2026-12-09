@@ -38,5 +38,30 @@
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
-  "blockCommentEnd": "*/"
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "Main()",
+      "code": "using System;\nclass Program {\n  static void Main() {\n    Console.WriteLine(\"Hello FS Code\");\n  }\n}"
+    },
+    {
+      "label": "cw",
+      "code": "Console.WriteLine();"
+    }
+  ],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "wandbox",
+    "compilerKey": "c#"
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Diagnostics",
+    "Execution"
+  ]
 }

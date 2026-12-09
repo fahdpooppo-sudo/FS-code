@@ -1,0 +1,39 @@
+{
+  "id": "pony",
+  "displayName": "Pony",
+  "extensions": [
+    "pony"
+  ],
+  "keywords": [
+    "actor",
+    "class",
+    "trait",
+    "interface",
+    "fun",
+    "be",
+    "let",
+    "var",
+    "if",
+    "then",
+    "else",
+    "end"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Diagnostics"
+  ]
+}

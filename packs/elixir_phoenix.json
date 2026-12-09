@@ -1,0 +1,32 @@
+{
+  "id": "elixir_phoenix",
+  "displayName": "Phoenix HEEx",
+  "extensions": [
+    "heex"
+  ],
+  "keywords": [
+    "if",
+    "for",
+    "render",
+    "live_component",
+    "form",
+    "input"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "<!--",
+  "blockCommentEnd": "-->",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments"
+  ]
+}

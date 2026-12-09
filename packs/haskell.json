@@ -29,5 +29,20 @@
   ],
   "lineComment": "--",
   "blockCommentStart": "{-",
-  "blockCommentEnd": "-}"
+  "blockCommentEnd": "-}",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "wandbox",
+    "compilerKey": "haskell"
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Execution"
+  ]
 }

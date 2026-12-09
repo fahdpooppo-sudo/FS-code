@@ -19,11 +19,23 @@
     "IF",
     "ELSE",
     "ENDIF",
-    "WRITE",
-    "CLASS",
-    "METHOD"
+    "WRITE"
   ],
   "lineComment": "*",
   "blockCommentStart": null,
-  "blockCommentEnd": null
+  "blockCommentEnd": null,
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments"
+  ]
 }

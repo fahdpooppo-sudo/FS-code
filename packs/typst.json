@@ -1,0 +1,38 @@
+{
+  "id": "typst",
+  "displayName": "Typst",
+  "extensions": [
+    "typ"
+  ],
+  "keywords": [
+    "let",
+    "set",
+    "show",
+    "import",
+    "include",
+    "if",
+    "else",
+    "for",
+    "in",
+    "heading",
+    "text"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Diagnostics"
+  ]
+}

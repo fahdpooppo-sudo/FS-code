@@ -33,5 +33,26 @@
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
-  "blockCommentEnd": "*/"
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "psvm",
+      "code": "public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello FS Code\");\n  }\n}"
+    }
+  ],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "wandbox",
+    "compilerKey": "java"
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Diagnostics",
+    "Execution"
+  ]
 }

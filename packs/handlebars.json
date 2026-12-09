@@ -1,6 +1,6 @@
 {
   "id": "handlebars",
-  "displayName": "Handlebars / Mustache",
+  "displayName": "Handlebars",
   "extensions": [
     "hbs",
     "handlebars",
@@ -15,5 +15,19 @@
   ],
   "lineComment": null,
   "blockCommentStart": "{{!--",
-  "blockCommentEnd": "--}}"
+  "blockCommentEnd": "--}}",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments"
+  ]
 }

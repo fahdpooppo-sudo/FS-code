@@ -1,0 +1,36 @@
+{
+  "id": "carbon_lang",
+  "displayName": "Carbon",
+  "extensions": [
+    "carbon"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "fn",
+    "var",
+    "let",
+    "class",
+    "interface",
+    "if",
+    "else",
+    "return"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments"
+  ]
+}

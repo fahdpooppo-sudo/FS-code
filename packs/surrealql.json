@@ -1,0 +1,39 @@
+{
+  "id": "surrealql",
+  "displayName": "SurrealQL",
+  "extensions": [
+    "surql"
+  ],
+  "keywords": [
+    "SELECT",
+    "FROM",
+    "WHERE",
+    "CREATE",
+    "UPDATE",
+    "DELETE",
+    "RELATE",
+    "DEFINE",
+    "TABLE",
+    "FIELD",
+    "LET",
+    "RETURN"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Diagnostics"
+  ]
+}

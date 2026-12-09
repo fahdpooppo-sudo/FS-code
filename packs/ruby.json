@@ -32,5 +32,20 @@
   ],
   "lineComment": "#",
   "blockCommentStart": "=begin",
-  "blockCommentEnd": "=end"
+  "blockCommentEnd": "=end",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "wandbox",
+    "compilerKey": "ruby"
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Execution"
+  ]
 }

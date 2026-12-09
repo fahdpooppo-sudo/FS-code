@@ -17,5 +17,19 @@
   ],
   "lineComment": "//",
   "blockCommentStart": "////",
-  "blockCommentEnd": "////"
+  "blockCommentEnd": "////",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments"
+  ]
 }

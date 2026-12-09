@@ -26,5 +26,20 @@
   ],
   "lineComment": "#",
   "blockCommentStart": null,
-  "blockCommentEnd": null
+  "blockCommentEnd": null,
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "wandbox",
+    "compilerKey": "perl"
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Execution"
+  ]
 }

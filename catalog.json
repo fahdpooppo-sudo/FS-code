@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "count": 128,
+  "version": 4,
+  "count": 135,
   "languages": [
     {
       "id": "python",
@@ -12,7 +12,13 @@
         "pyi"
       ],
       "file": "packs/python.json",
-      "size": "498 B"
+      "size": "929 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "java",
@@ -23,7 +29,14 @@
         "jsp"
       ],
       "file": "packs/java.json",
-      "size": "513 B"
+      "size": "954 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "kotlin",
@@ -34,7 +47,14 @@
         "kts"
       ],
       "file": "packs/kotlin.json",
-      "size": "465 B"
+      "size": "842 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "javascript",
@@ -46,7 +66,14 @@
         "cjs"
       ],
       "file": "packs/javascript.json",
-      "size": "458 B"
+      "size": "731 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "typescript",
@@ -58,7 +85,14 @@
         "cts"
       ],
       "file": "packs/typescript.json",
-      "size": "452 B"
+      "size": "729 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "html",
@@ -69,7 +103,13 @@
         "htm"
       ],
       "file": "packs/html.json",
-      "size": "410 B"
+      "size": "820 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "css",
@@ -79,7 +119,14 @@
         "css"
       ],
       "file": "packs/css.json",
-      "size": "359 B"
+      "size": "632 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "json",
@@ -91,7 +138,14 @@
         "jsonc"
       ],
       "file": "packs/json.json",
-      "size": "255 B"
+      "size": "530 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "markdown",
@@ -103,7 +157,11 @@
         "markdown"
       ],
       "file": "packs/markdown.json",
-      "size": "213 B"
+      "size": "425 B",
+      "tiers": [
+        "Syntax",
+        "Snippets"
+      ]
     },
     {
       "id": "xml",
@@ -115,7 +173,14 @@
         "xsl"
       ],
       "file": "packs/xml.json",
-      "size": "248 B"
+      "size": "523 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "arduino",
@@ -125,7 +190,13 @@
         "ino"
       ],
       "file": "packs/arduino.json",
-      "size": "438 B"
+      "size": "666 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "processing",
@@ -135,7 +206,13 @@
         "pde"
       ],
       "file": "packs/processing.json",
-      "size": "376 B"
+      "size": "623 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "coffeescript",
@@ -145,7 +222,12 @@
         "coffee"
       ],
       "file": "packs/coffeescript.json",
-      "size": "379 B"
+      "size": "607 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "pug",
@@ -156,11 +238,16 @@
         "jade"
       ],
       "file": "packs/pug.json",
-      "size": "333 B"
+      "size": "561 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "handlebars",
-      "name": "Handlebars / Mustache",
+      "name": "Handlebars",
       "category": "Web & Frontend",
       "extensions": [
         "hbs",
@@ -168,7 +255,12 @@
         "mustache"
       ],
       "file": "packs/handlebars.json",
-      "size": "297 B"
+      "size": "514 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "ejs",
@@ -178,7 +270,12 @@
         "ejs"
       ],
       "file": "packs/ejs.json",
-      "size": "271 B"
+      "size": "499 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "jinja",
@@ -191,7 +288,12 @@
         "twig"
       ],
       "file": "packs/jinja.json",
-      "size": "353 B"
+      "size": "581 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "abap",
@@ -201,7 +303,12 @@
         "abap"
       ],
       "file": "packs/abap.json",
-      "size": "394 B"
+      "size": "595 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "apex",
@@ -212,7 +319,13 @@
         "trigger"
       ],
       "file": "packs/apex.json",
-      "size": "454 B"
+      "size": "632 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "sas",
@@ -222,11 +335,17 @@
         "sas"
       ],
       "file": "packs/sas.json",
-      "size": "332 B"
+      "size": "558 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "wolfram",
-      "name": "Wolfram / Mathematica",
+      "name": "Wolfram",
       "category": "Scientific & Hardware",
       "extensions": [
         "wl",
@@ -234,7 +353,12 @@
         "nb"
       ],
       "file": "packs/wolfram.json",
-      "size": "378 B"
+      "size": "592 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "hack",
@@ -245,7 +369,13 @@
         "hhi"
       ],
       "file": "packs/hack.json",
-      "size": "398 B"
+      "size": "631 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "actionscript",
@@ -255,7 +385,13 @@
         "as"
       ],
       "file": "packs/actionscript.json",
-      "size": "417 B"
+      "size": "614 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "coldfusion",
@@ -266,7 +402,12 @@
         "cfc"
       ],
       "file": "packs/coldfusion.json",
-      "size": "370 B"
+      "size": "598 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "smalltalk",
@@ -276,7 +417,12 @@
         "st"
       ],
       "file": "packs/smalltalk.json",
-      "size": "264 B"
+      "size": "473 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "autohotkey",
@@ -286,7 +432,13 @@
         "ahk"
       ],
       "file": "packs/autohotkey.json",
-      "size": "313 B"
+      "size": "560 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "applescript",
@@ -297,7 +449,12 @@
         "scpt"
       ],
       "file": "packs/applescript.json",
-      "size": "371 B"
+      "size": "587 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "vala",
@@ -308,7 +465,13 @@
         "vapi"
       ],
       "file": "packs/vala.json",
-      "size": "411 B"
+      "size": "634 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "bicep",
@@ -318,7 +481,121 @@
         "bicep"
       ],
       "file": "packs/bicep.json",
-      "size": "344 B"
+      "size": "591 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "elixir_phoenix",
+      "name": "Phoenix HEEx",
+      "category": "Web & Frontend",
+      "extensions": [
+        "heex"
+      ],
+      "file": "packs/elixir_phoenix.json",
+      "size": "507 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
+    },
+    {
+      "id": "nix_flake",
+      "name": "Nix Flake",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "flake"
+      ],
+      "file": "packs/nix_flake.json",
+      "size": "506 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
+    },
+    {
+      "id": "nushell",
+      "name": "Nushell",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "nu"
+      ],
+      "file": "packs/nushell.json",
+      "size": "548 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
+    },
+    {
+      "id": "typst",
+      "name": "Typst",
+      "category": "Docs & Markup",
+      "extensions": [
+        "typ"
+      ],
+      "file": "packs/typst.json",
+      "size": "557 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "surrealql",
+      "name": "SurrealQL",
+      "category": "Database & Query",
+      "extensions": [
+        "surql"
+      ],
+      "file": "packs/surrealql.json",
+      "size": "594 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "carbon_lang",
+      "name": "Carbon",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "carbon"
+      ],
+      "file": "packs/carbon_lang.json",
+      "size": "542 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
+    },
+    {
+      "id": "pony",
+      "name": "Pony",
+      "category": "Systems & Low-Level",
+      "extensions": [
+        "pony"
+      ],
+      "file": "packs/pony.json",
+      "size": "567 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "c",
@@ -329,7 +606,14 @@
         "h"
       ],
       "file": "packs/c.json",
-      "size": "517 B"
+      "size": "923 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "cpp",
@@ -343,7 +627,14 @@
         "hh"
       ],
       "file": "packs/cpp.json",
-      "size": "600 B"
+      "size": "1094 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "rust",
@@ -353,7 +644,14 @@
         "rs"
       ],
       "file": "packs/rust.json",
-      "size": "492 B"
+      "size": "943 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "go",
@@ -363,7 +661,14 @@
         "go"
       ],
       "file": "packs/go.json",
-      "size": "460 B"
+      "size": "869 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "zig",
@@ -373,7 +678,13 @@
         "zig"
       ],
       "file": "packs/zig.json",
-      "size": "464 B"
+      "size": "715 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "vlang",
@@ -383,7 +694,13 @@
         "v"
       ],
       "file": "packs/vlang.json",
-      "size": "384 B"
+      "size": "631 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "nim",
@@ -393,7 +710,13 @@
         "nim"
       ],
       "file": "packs/nim.json",
-      "size": "439 B"
+      "size": "690 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "dlang",
@@ -403,7 +726,13 @@
         "d"
       ],
       "file": "packs/dlang.json",
-      "size": "446 B"
+      "size": "693 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "odin",
@@ -413,7 +742,13 @@
         "odin"
       ],
       "file": "packs/odin.json",
-      "size": "391 B"
+      "size": "638 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "carbon",
@@ -423,7 +758,12 @@
         "carbon"
       ],
       "file": "packs/carbon.json",
-      "size": "372 B"
+      "size": "600 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "assembly",
@@ -436,7 +776,12 @@
         "nasm"
       ],
       "file": "packs/assembly.json",
-      "size": "481 B"
+      "size": "709 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "wat",
@@ -447,7 +792,12 @@
         "wast"
       ],
       "file": "packs/wat.json",
-      "size": "403 B"
+      "size": "631 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "scss",
@@ -457,7 +807,13 @@
         "scss"
       ],
       "file": "packs/scss.json",
-      "size": "429 B"
+      "size": "676 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "sass",
@@ -467,7 +823,12 @@
         "sass"
       ],
       "file": "packs/sass.json",
-      "size": "330 B"
+      "size": "558 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "less",
@@ -477,7 +838,13 @@
         "less"
       ],
       "file": "packs/less.json",
-      "size": "303 B"
+      "size": "550 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "jsx",
@@ -487,7 +854,13 @@
         "jsx"
       ],
       "file": "packs/jsx.json",
-      "size": "379 B"
+      "size": "626 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "tsx",
@@ -497,7 +870,13 @@
         "tsx"
       ],
       "file": "packs/tsx.json",
-      "size": "397 B"
+      "size": "644 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "vue",
@@ -507,7 +886,12 @@
         "vue"
       ],
       "file": "packs/vue.json",
-      "size": "364 B"
+      "size": "592 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "svelte",
@@ -517,7 +901,12 @@
         "svelte"
       ],
       "file": "packs/svelte.json",
-      "size": "336 B"
+      "size": "564 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "astro",
@@ -527,7 +916,12 @@
         "astro"
       ],
       "file": "packs/astro.json",
-      "size": "272 B"
+      "size": "500 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "php",
@@ -538,7 +932,14 @@
         "phtml"
       ],
       "file": "packs/php.json",
-      "size": "514 B"
+      "size": "784 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "wasm",
@@ -548,7 +949,12 @@
         "wasm"
       ],
       "file": "packs/wasm.json",
-      "size": "250 B"
+      "size": "478 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "svg",
@@ -558,7 +964,12 @@
         "svg"
       ],
       "file": "packs/svg.json",
-      "size": "358 B"
+      "size": "586 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "csharp",
@@ -569,7 +980,14 @@
         "csx"
       ],
       "file": "packs/csharp.json",
-      "size": "573 B"
+      "size": "1075 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "ruby",
@@ -581,7 +999,13 @@
         "gemspec"
       ],
       "file": "packs/ruby.json",
-      "size": "480 B"
+      "size": "732 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "perl",
@@ -593,7 +1017,13 @@
         "t"
       ],
       "file": "packs/perl.json",
-      "size": "391 B"
+      "size": "643 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "lua",
@@ -603,7 +1033,13 @@
         "lua"
       ],
       "file": "packs/lua.json",
-      "size": "419 B"
+      "size": "670 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "crystal",
@@ -613,7 +1049,13 @@
         "cr"
       ],
       "file": "packs/crystal.json",
-      "size": "417 B"
+      "size": "672 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "scala",
@@ -624,7 +1066,14 @@
         "sc"
       ],
       "file": "packs/scala.json",
-      "size": "440 B"
+      "size": "712 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "groovy",
@@ -635,7 +1084,13 @@
         "gvy"
       ],
       "file": "packs/groovy.json",
-      "size": "397 B"
+      "size": "644 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "vb",
@@ -646,7 +1101,12 @@
         "vbs"
       ],
       "file": "packs/vb.json",
-      "size": "437 B"
+      "size": "665 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "pascal",
@@ -658,7 +1118,13 @@
         "dpr"
       ],
       "file": "packs/pascal.json",
-      "size": "481 B"
+      "size": "735 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "ada",
@@ -669,7 +1135,12 @@
         "ads"
       ],
       "file": "packs/ada.json",
-      "size": "425 B"
+      "size": "653 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "fortran",
@@ -683,7 +1154,12 @@
         "f"
       ],
       "file": "packs/fortran.json",
-      "size": "466 B"
+      "size": "694 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "cobol",
@@ -695,7 +1171,12 @@
         "cpy"
       ],
       "file": "packs/cobol.json",
-      "size": "467 B"
+      "size": "695 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "tcl",
@@ -705,7 +1186,12 @@
         "tcl"
       ],
       "file": "packs/tcl.json",
-      "size": "337 B"
+      "size": "565 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "awk",
@@ -715,7 +1201,12 @@
         "awk"
       ],
       "file": "packs/awk.json",
-      "size": "338 B"
+      "size": "566 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "swift",
@@ -725,7 +1216,14 @@
         "swift"
       ],
       "file": "packs/swift.json",
-      "size": "485 B"
+      "size": "757 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "dart",
@@ -735,7 +1233,14 @@
         "dart"
       ],
       "file": "packs/dart.json",
-      "size": "512 B"
+      "size": "783 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "objc",
@@ -746,7 +1251,13 @@
         "mm"
       ],
       "file": "packs/objc.json",
-      "size": "421 B"
+      "size": "668 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "qml",
@@ -756,7 +1267,13 @@
         "qml"
       ],
       "file": "packs/qml.json",
-      "size": "356 B"
+      "size": "603 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "haskell",
@@ -767,7 +1284,13 @@
         "lhs"
       ],
       "file": "packs/haskell.json",
-      "size": "444 B"
+      "size": "699 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "elixir",
@@ -778,7 +1301,13 @@
         "exs"
       ],
       "file": "packs/elixir.json",
-      "size": "437 B"
+      "size": "691 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "erlang",
@@ -789,7 +1318,12 @@
         "hrl"
       ],
       "file": "packs/erlang.json",
-      "size": "378 B"
+      "size": "606 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "fsharp",
@@ -801,7 +1335,12 @@
         "fsi"
       ],
       "file": "packs/fsharp.json",
-      "size": "428 B"
+      "size": "656 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "ocaml",
@@ -812,7 +1351,12 @@
         "mli"
       ],
       "file": "packs/ocaml.json",
-      "size": "393 B"
+      "size": "621 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "clojure",
@@ -825,7 +1369,12 @@
         "edn"
       ],
       "file": "packs/clojure.json",
-      "size": "419 B"
+      "size": "647 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "lisp",
@@ -837,7 +1386,12 @@
         "cl"
       ],
       "file": "packs/lisp.json",
-      "size": "401 B"
+      "size": "629 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "scheme",
@@ -849,7 +1403,12 @@
         "rkt"
       ],
       "file": "packs/scheme.json",
-      "size": "384 B"
+      "size": "612 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "elm",
@@ -859,7 +1418,12 @@
         "elm"
       ],
       "file": "packs/elm.json",
-      "size": "329 B"
+      "size": "557 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "purescript",
@@ -869,7 +1433,12 @@
         "purs"
       ],
       "file": "packs/purescript.json",
-      "size": "384 B"
+      "size": "612 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "prolog",
@@ -881,7 +1450,13 @@
         "P"
       ],
       "file": "packs/prolog.json",
-      "size": "321 B"
+      "size": "568 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "reason",
@@ -894,7 +1469,13 @@
         "resi"
       ],
       "file": "packs/reason.json",
-      "size": "346 B"
+      "size": "593 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "bash",
@@ -906,7 +1487,13 @@
         "zsh"
       ],
       "file": "packs/bash.json",
-      "size": "441 B"
+      "size": "693 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "fish",
@@ -916,7 +1503,12 @@
         "fish"
       ],
       "file": "packs/fish.json",
-      "size": "329 B"
+      "size": "557 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "powershell",
@@ -928,7 +1520,12 @@
         "psd1"
       ],
       "file": "packs/powershell.json",
-      "size": "399 B"
+      "size": "627 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "batch",
@@ -939,7 +1536,12 @@
         "cmd"
       ],
       "file": "packs/batch.json",
-      "size": "352 B"
+      "size": "580 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "dockerfile",
@@ -949,7 +1551,12 @@
         "dockerfile"
       ],
       "file": "packs/dockerfile.json",
-      "size": "358 B"
+      "size": "586 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "makefile",
@@ -960,7 +1567,12 @@
         "mak"
       ],
       "file": "packs/makefile.json",
-      "size": "319 B"
+      "size": "547 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "cmake",
@@ -970,7 +1582,12 @@
         "cmake"
       ],
       "file": "packs/cmake.json",
-      "size": "375 B"
+      "size": "603 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "gradle",
@@ -980,7 +1597,13 @@
         "gradle"
       ],
       "file": "packs/gradle.json",
-      "size": "343 B"
+      "size": "590 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "bazel",
@@ -991,7 +1614,12 @@
         "bazel"
       ],
       "file": "packs/bazel.json",
-      "size": "357 B"
+      "size": "585 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "nginx",
@@ -1002,7 +1630,12 @@
         "conf"
       ],
       "file": "packs/nginx.json",
-      "size": "345 B"
+      "size": "573 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "sql",
@@ -1012,7 +1645,14 @@
         "sql"
       ],
       "file": "packs/sql.json",
-      "size": "559 B"
+      "size": "924 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
     },
     {
       "id": "plsql",
@@ -1024,7 +1664,13 @@
         "pck"
       ],
       "file": "packs/plsql.json",
-      "size": "433 B"
+      "size": "680 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "tsql",
@@ -1034,7 +1680,13 @@
         "tsql"
       ],
       "file": "packs/tsql.json",
-      "size": "380 B"
+      "size": "627 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "graphql",
@@ -1045,7 +1697,12 @@
         "gql"
       ],
       "file": "packs/graphql.json",
-      "size": "373 B"
+      "size": "601 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "prisma",
@@ -1055,7 +1712,12 @@
         "prisma"
       ],
       "file": "packs/prisma.json",
-      "size": "342 B"
+      "size": "570 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "sparql",
@@ -1066,7 +1728,12 @@
         "sparql"
       ],
       "file": "packs/sparql.json",
-      "size": "339 B"
+      "size": "567 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "cypher",
@@ -1077,7 +1744,13 @@
         "cypher"
       ],
       "file": "packs/cypher.json",
-      "size": "357 B"
+      "size": "604 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "yaml",
@@ -1088,7 +1761,12 @@
         "yaml"
       ],
       "file": "packs/yaml.json",
-      "size": "265 B"
+      "size": "493 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "toml",
@@ -1098,7 +1776,12 @@
         "toml"
       ],
       "file": "packs/toml.json",
-      "size": "200 B"
+      "size": "428 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "ini",
@@ -1111,7 +1794,12 @@
         "env"
       ],
       "file": "packs/ini.json",
-      "size": "256 B"
+      "size": "484 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "csv",
@@ -1122,7 +1810,11 @@
         "tsv"
       ],
       "file": "packs/csv.json",
-      "size": "188 B"
+      "size": "400 B",
+      "tiers": [
+        "Syntax",
+        "Snippets"
+      ]
     },
     {
       "id": "proto",
@@ -1132,7 +1824,13 @@
         "proto"
       ],
       "file": "packs/proto.json",
-      "size": "440 B"
+      "size": "687 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "hcl",
@@ -1144,7 +1842,13 @@
         "tfvars"
       ],
       "file": "packs/hcl.json",
-      "size": "364 B"
+      "size": "611 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "nix",
@@ -1154,7 +1858,13 @@
         "nix"
       ],
       "file": "packs/nix.json",
-      "size": "332 B"
+      "size": "579 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "cue",
@@ -1164,7 +1874,12 @@
         "cue"
       ],
       "file": "packs/cue.json",
-      "size": "318 B"
+      "size": "546 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "rst",
@@ -1174,7 +1889,12 @@
         "rst"
       ],
       "file": "packs/rst.json",
-      "size": "273 B"
+      "size": "501 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "latex",
@@ -1187,7 +1907,12 @@
         "bib"
       ],
       "file": "packs/latex.json",
-      "size": "399 B"
+      "size": "627 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "asciidoc",
@@ -1198,7 +1923,12 @@
         "asciidoc"
       ],
       "file": "packs/asciidoc.json",
-      "size": "311 B"
+      "size": "539 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "org",
@@ -1208,7 +1938,12 @@
         "org"
       ],
       "file": "packs/org.json",
-      "size": "260 B"
+      "size": "488 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "gdscript",
@@ -1218,7 +1953,12 @@
         "gd"
       ],
       "file": "packs/gdscript.json",
-      "size": "448 B"
+      "size": "676 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "gml",
@@ -1228,7 +1968,13 @@
         "gml"
       ],
       "file": "packs/gml.json",
-      "size": "366 B"
+      "size": "613 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "glsl",
@@ -1242,7 +1988,13 @@
         "geom"
       ],
       "file": "packs/glsl.json",
-      "size": "469 B"
+      "size": "716 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "hlsl",
@@ -1254,7 +2006,13 @@
         "fxh"
       ],
       "file": "packs/hlsl.json",
-      "size": "411 B"
+      "size": "658 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "wgsl",
@@ -1264,7 +2022,13 @@
         "wgsl"
       ],
       "file": "packs/wgsl.json",
-      "size": "374 B"
+      "size": "621 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "shaderlab",
@@ -1275,7 +2039,13 @@
         "cginc"
       ],
       "file": "packs/shaderlab.json",
-      "size": "384 B"
+      "size": "631 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "r",
@@ -1287,7 +2057,13 @@
         "rmd"
       ],
       "file": "packs/r.json",
-      "size": "374 B"
+      "size": "623 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "julia",
@@ -1297,7 +2073,13 @@
         "jl"
       ],
       "file": "packs/julia.json",
-      "size": "400 B"
+      "size": "653 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Execution"
+      ]
     },
     {
       "id": "matlab",
@@ -1308,7 +2090,12 @@
         "mlx"
       ],
       "file": "packs/matlab.json",
-      "size": "362 B"
+      "size": "590 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "verilog",
@@ -1320,7 +2107,13 @@
         "svh"
       ],
       "file": "packs/verilog.json",
-      "size": "445 B"
+      "size": "692 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "vhdl",
@@ -1331,7 +2124,12 @@
         "vhdl"
       ],
       "file": "packs/vhdl.json",
-      "size": "395 B"
+      "size": "623 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "solidity",
@@ -1341,7 +2139,13 @@
         "sol"
       ],
       "file": "packs/solidity.json",
-      "size": "560 B"
+      "size": "807 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "move",
@@ -1351,7 +2155,13 @@
         "move"
       ],
       "file": "packs/move.json",
-      "size": "408 B"
+      "size": "655 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments",
+        "Diagnostics"
+      ]
     },
     {
       "id": "cairo",
@@ -1361,7 +2171,12 @@
         "cairo"
       ],
       "file": "packs/cairo.json",
-      "size": "358 B"
+      "size": "586 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "vyper",
@@ -1371,7 +2186,12 @@
         "vy"
       ],
       "file": "packs/vyper.json",
-      "size": "403 B"
+      "size": "631 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "gleam",
@@ -1381,7 +2201,12 @@
         "gleam"
       ],
       "file": "packs/gleam.json",
-      "size": "322 B"
+      "size": "550 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     },
     {
       "id": "mojo",
@@ -1392,7 +2217,12 @@
         "🔥"
       ],
       "file": "packs/mojo.json",
-      "size": "380 B"
+      "size": "608 B",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Comments"
+      ]
     }
   ]
 }

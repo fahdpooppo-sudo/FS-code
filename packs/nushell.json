@@ -1,0 +1,38 @@
+{
+  "id": "nushell",
+  "displayName": "Nushell",
+  "extensions": [
+    "nu"
+  ],
+  "keywords": [
+    "def",
+    "let",
+    "mut",
+    "const",
+    "if",
+    "else",
+    "for",
+    "in",
+    "where",
+    "select",
+    "open",
+    "print"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments"
+  ]
+}

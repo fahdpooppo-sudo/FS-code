@@ -13,5 +13,21 @@
   ],
   "lineComment": null,
   "blockCommentStart": "<!--",
-  "blockCommentEnd": "-->"
+  "blockCommentEnd": "-->",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "local_validator",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Diagnostics",
+    "Execution"
+  ]
 }

@@ -13,11 +13,6 @@
     "interface",
     "trigger",
     "on",
-    "before",
-    "after",
-    "insert",
-    "update",
-    "delete",
     "SELECT",
     "FROM",
     "WHERE",
@@ -28,5 +23,20 @@
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
-  "blockCommentEnd": "*/"
+  "blockCommentEnd": "*/",
+  "snippets": [],
+  "diagnostics": {
+    "checkBrackets": true,
+    "checkStrings": true
+  },
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  },
+  "supportTiers": [
+    "Syntax",
+    "Snippets",
+    "Comments",
+    "Diagnostics"
+  ]
 }
