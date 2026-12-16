@@ -2,13 +2,13 @@
   "id": "applescript",
   "displayName": "AppleScript",
   "extensions": [
-    "applescript",
-    "scpt"
+    "scpt",
+    "applescript"
   ],
   "keywords": [
     "tell",
-    "end",
     "application",
+    "end",
     "set",
     "to",
     "if",
@@ -16,24 +16,20 @@
     "else",
     "repeat",
     "return",
-    "true",
-    "false"
+    "display",
+    "dialog"
   ],
   "lineComment": "--",
   "blockCommentStart": "(*",
   "blockCommentEnd": "*)",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "display dialog \"Hello, FS Code!\""
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

@@ -6,41 +6,34 @@
   ],
   "keywords": [
     "module",
-    "struct",
-    "fun",
-    "public",
-    "entry",
     "use",
-    "let",
-    "mut",
+    "struct",
     "has",
     "key",
     "store",
     "copy",
     "drop",
+    "public",
+    "fun",
+    "entry",
+    "let",
+    "mut",
     "if",
     "else",
-    "while",
-    "return",
-    "true",
-    "false"
+    "abort",
+    "return"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "module 0x1::hello {\n    public fun greet(): u64 { 42 }\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

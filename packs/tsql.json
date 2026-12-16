@@ -1,42 +1,37 @@
 {
   "id": "tsql",
-  "displayName": "T-SQL (SQL Server)",
+  "displayName": "T-SQL",
   "extensions": [
     "tsql"
   ],
   "keywords": [
     "DECLARE",
     "SET",
-    "BEGIN",
-    "END",
-    "TRY",
-    "CATCH",
     "SELECT",
-    "TOP",
     "FROM",
     "WHERE",
-    "GO",
-    "EXEC",
-    "PROCEDURE",
+    "BEGIN",
+    "END",
+    "IF",
+    "ELSE",
+    "WHILE",
     "CREATE",
-    "TABLE"
+    "PROCEDURE",
+    "EXEC",
+    "PRINT",
+    "GO"
   ],
   "lineComment": "--",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "PRINT 'Hello, FS Code!';\nGO"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

@@ -1,0 +1,43 @@
+{
+  "id": "objectivec",
+  "displayName": "Objective-C",
+  "extensions": [
+    "m",
+    "mm"
+  ],
+  "keywords": [
+    "import",
+    "interface",
+    "implementation",
+    "end",
+    "property",
+    "synthesize",
+    "protocol",
+    "selector",
+    "id",
+    "BOOL",
+    "YES",
+    "NO",
+    "nil",
+    "self",
+    "super",
+    "NSString",
+    "NSLog",
+    "if",
+    "else",
+    "return"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "#import <Foundation/Foundation.h>\nint main() {\n    NSLog(@\"Hello, FS Code!\");\n    return 0;\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

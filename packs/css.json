@@ -10,32 +10,40 @@
     "display",
     "flex",
     "grid",
+    "position",
     "margin",
     "padding",
-    "font-size",
     "border",
+    "border-radius",
     "width",
     "height",
-    "position",
-    "media"
+    "font-size",
+    "font-family",
+    "font-weight",
+    "align-items",
+    "justify-content",
+    "gap",
+    "transition",
+    "transform",
+    "opacity",
+    "z-index",
+    "overflow",
+    "box-shadow",
+    "media",
+    "import",
+    "keyframes"
   ],
   "lineComment": null,
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "body {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n  background: #0f1115;\n  color: #e6eaf0;\n}"
+    }
+  ],
   "execution": {
-    "mode": "local_webview",
-    "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+    "mode": "webview",
+    "compilerKey": "css"
+  }
 }

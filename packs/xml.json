@@ -1,33 +1,30 @@
 {
   "id": "xml",
-  "displayName": "XML / XSD",
+  "displayName": "XML",
   "extensions": [
     "xml",
     "xsd",
-    "xsl"
+    "xsl",
+    "xslt"
   ],
   "keywords": [
     "version",
     "encoding",
-    "xmlns"
+    "xmlns",
+    "xsi",
+    "schemaLocation"
   ],
   "lineComment": null,
   "blockCommentStart": "<!--",
   "blockCommentEnd": "-->",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<app name=\"FS Code\" version=\"1.4.0\" />"
+    }
+  ],
   "execution": {
-    "mode": "local_validator",
-    "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+    "mode": "local",
+    "compilerKey": "xml"
+  }
 }

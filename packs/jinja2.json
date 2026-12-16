@@ -1,0 +1,38 @@
+{
+  "id": "jinja2",
+  "displayName": "Jinja2",
+  "extensions": [
+    "j2",
+    "jinja",
+    "jinja2"
+  ],
+  "keywords": [
+    "block",
+    "endblock",
+    "extends",
+    "include",
+    "if",
+    "elif",
+    "else",
+    "endif",
+    "for",
+    "endfor",
+    "in",
+    "macro",
+    "endmacro",
+    "set"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "{#",
+  "blockCommentEnd": "#}",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "{% block content %}\n<h1>Hello {{ name }}</h1>\n{% endblock %}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

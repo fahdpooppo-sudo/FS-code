@@ -1,25 +1,27 @@
 {
   "id": "csv",
-  "displayName": "CSV / TSV",
+  "displayName": "CSV",
   "extensions": [
     "csv",
     "tsv"
   ],
-  "keywords": [],
+  "keywords": [
+    "id",
+    "name",
+    "value",
+    "date"
+  ],
   "lineComment": null,
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "id,name,version\n1,FS Code,1.4.0"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets"
-  ]
+  }
 }

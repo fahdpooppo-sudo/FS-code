@@ -1,0 +1,41 @@
+{
+  "id": "c3",
+  "displayName": "C3",
+  "extensions": [
+    "c3",
+    "c3i"
+  ],
+  "keywords": [
+    "module",
+    "import",
+    "fn",
+    "struct",
+    "enum",
+    "union",
+    "interface",
+    "macro",
+    "const",
+    "var",
+    "defer",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "void",
+    "int"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "module hello;\nimport std::io;\nfn void main() {\n    io::printn(\"Hello, FS Code!\");\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

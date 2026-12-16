@@ -1,0 +1,39 @@
+{
+  "id": "terraform",
+  "displayName": "Terraform HCL",
+  "extensions": [
+    "tf",
+    "tfvars",
+    "hcl"
+  ],
+  "keywords": [
+    "resource",
+    "data",
+    "variable",
+    "output",
+    "locals",
+    "module",
+    "provider",
+    "terraform",
+    "backend",
+    "for_each",
+    "count",
+    "depends_on",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "variable \"app_name\" {\n  default = \"fs-code\"\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

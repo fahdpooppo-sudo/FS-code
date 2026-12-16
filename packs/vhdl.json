@@ -21,23 +21,20 @@
     "if",
     "then",
     "else",
-    "elsif"
+    "std_logic",
+    "std_logic_vector"
   ],
   "lineComment": "--",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "library IEEE;\nuse IEEE.STD_LOGIC_1164.ALL;\nentity top is end top;"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

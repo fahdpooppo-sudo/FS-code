@@ -1,0 +1,34 @@
+{
+  "id": "unison",
+  "displayName": "Unison",
+  "extensions": [
+    "u"
+  ],
+  "keywords": [
+    "use",
+    "type",
+    "ability",
+    "let",
+    "if",
+    "then",
+    "else",
+    "match",
+    "with",
+    "cases",
+    "handle",
+    "do"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "{-",
+  "blockCommentEnd": "-}",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "main : '{IO, Exception} ()\nmain = do printLine \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

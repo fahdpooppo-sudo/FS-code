@@ -1,0 +1,36 @@
+{
+  "id": "fortran77",
+  "displayName": "Fortran 77",
+  "extensions": [
+    "f77",
+    "for"
+  ],
+  "keywords": [
+    "PROGRAM",
+    "INTEGER",
+    "REAL",
+    "CHARACTER",
+    "DO",
+    "CONTINUE",
+    "IF",
+    "THEN",
+    "ELSE",
+    "ENDIF",
+    "PRINT",
+    "STOP",
+    "END"
+  ],
+  "lineComment": "C",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "      PROGRAM HELLO\n      PRINT *, \"Hello, FS Code!\"\n      END"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

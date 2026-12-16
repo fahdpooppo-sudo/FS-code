@@ -1,0 +1,38 @@
+{
+  "id": "wren",
+  "displayName": "Wren",
+  "extensions": [
+    "wren"
+  ],
+  "keywords": [
+    "class",
+    "construct",
+    "foreign",
+    "import",
+    "var",
+    "if",
+    "else",
+    "for",
+    "in",
+    "while",
+    "return",
+    "System",
+    "print",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "System.print(\"Hello, FS Code!\")"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

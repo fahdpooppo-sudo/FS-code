@@ -2,38 +2,34 @@
   "id": "prolog",
   "displayName": "Prolog",
   "extensions": [
-    "pro",
-    "plg",
-    "P"
+    "pl",
+    "pro"
   ],
   "keywords": [
     "is",
     "not",
-    "true",
     "fail",
-    "cut",
+    "true",
+    "false",
     "write",
     "nl",
     "assert",
     "retract",
-    "findall"
+    "findall",
+    "member",
+    "append"
   ],
   "lineComment": "%",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "main :- write('Hello, FS Code!'), nl."
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

@@ -17,26 +17,25 @@
     "title",
     "author",
     "maketitle",
-    "item",
-    "frac",
     "textbf",
-    "emph"
+    "textit",
+    "frac",
+    "sum",
+    "int",
+    "label",
+    "ref"
   ],
   "lineComment": "%",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "\\documentclass{article}\n\\begin{document}\nHello, FS Code!\n\\end{document}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

@@ -11,33 +11,32 @@
     "param",
     "result",
     "local",
-    "global",
-    "memory",
-    "table",
     "export",
     "import",
+    "memory",
+    "table",
     "i32",
     "i64",
     "f32",
     "f64",
     "call",
-    "return"
+    "return",
+    "if",
+    "else",
+    "loop",
+    "block"
   ],
   "lineComment": ";;",
   "blockCommentStart": "(;",
   "blockCommentEnd": ";)",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "(module\n  (func (export \"add\") (param i32 i32) (result i32)\n    local.get 0\n    local.get 1\n    i32.add)\n)"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

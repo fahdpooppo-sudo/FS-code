@@ -11,34 +11,40 @@
     "if",
     "else",
     "for",
+    "in",
     "while",
     "repeat",
-    "in",
+    "next",
+    "break",
     "return",
-    "library",
-    "require",
     "TRUE",
     "FALSE",
     "NULL",
     "NA",
-    "Inf"
+    "NaN",
+    "Inf",
+    "library",
+    "require",
+    "print",
+    "cat",
+    "c",
+    "list",
+    "data.frame",
+    "matrix",
+    "summary",
+    "plot"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "greet <- function(name) {\n  cat(\"Hello,\", name, \"\\n\")\n}\ngreet(\"FS Code\")"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "r"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

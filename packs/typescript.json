@@ -3,6 +3,7 @@
   "displayName": "TypeScript",
   "extensions": [
     "ts",
+    "tsx",
     "mts",
     "cts"
   ],
@@ -14,35 +15,41 @@
     "interface",
     "type",
     "enum",
+    "class",
+    "implements",
+    "extends",
+    "public",
+    "private",
+    "protected",
+    "readonly",
     "return",
     "if",
     "else",
+    "for",
+    "while",
     "import",
     "export",
     "async",
     "await",
-    "class",
-    "implements",
-    "extends",
-    "readonly"
+    "as",
+    "keyof",
+    "typeof",
+    "never",
+    "unknown",
+    "any",
+    "void"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "interface User { name: string; }\nconst user: User = { name: \"FS Code\" };\nconsole.log(user.name);"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "typescript"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+  }
 }

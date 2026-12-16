@@ -2,7 +2,9 @@
   "id": "sql",
   "displayName": "SQL",
   "extensions": [
-    "sql"
+    "sql",
+    "ddl",
+    "dml"
   ],
   "keywords": [
     "SELECT",
@@ -18,7 +20,6 @@
     "TABLE",
     "ALTER",
     "DROP",
-    "INDEX",
     "JOIN",
     "INNER",
     "LEFT",
@@ -28,37 +29,26 @@
     "BY",
     "HAVING",
     "ORDER",
+    "ASC",
+    "DESC",
     "LIMIT",
     "AS",
     "AND",
     "OR",
     "NOT",
-    "NULL",
-    "PRIMARY",
-    "KEY"
+    "NULL"
   ],
   "lineComment": "--",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
   "snippets": [
     {
-      "label": "SELECT",
-      "code": "SELECT * FROM table_name WHERE 1=1;"
+      "label": "hello",
+      "code": "SELECT id, name\nFROM users\nWHERE active = 1\nORDER BY name ASC;"
     }
   ],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
   "execution": {
     "mode": "wandbox",
-    "compilerKey": "sqlite"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+    "compilerKey": "sql"
+  }
 }

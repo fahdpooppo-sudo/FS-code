@@ -1,0 +1,37 @@
+{
+  "id": "hy",
+  "displayName": "Hy",
+  "extensions": [
+    "hy"
+  ],
+  "keywords": [
+    "defn",
+    "defmacro",
+    "setv",
+    "let",
+    "if",
+    "cond",
+    "when",
+    "for",
+    "while",
+    "import",
+    "require",
+    "print",
+    "True",
+    "False",
+    "None"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "(defn main []\n  (print \"Hello, FS Code!\"))\n(main)"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

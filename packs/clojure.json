@@ -8,39 +8,37 @@
     "edn"
   ],
   "keywords": [
-    "defn",
+    "ns",
     "def",
+    "defn",
     "defmacro",
     "let",
     "fn",
     "if",
     "when",
     "cond",
-    "do",
-    "ns",
-    "require",
-    "import",
+    "case",
     "loop",
     "recur",
+    "do",
+    "require",
+    "import",
     "true",
     "false",
-    "nil"
+    "nil",
+    "println"
   ],
   "lineComment": ";",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "(ns hello.core)\n(defn -main []\n  (println \"Hello, FS Code!\"))"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

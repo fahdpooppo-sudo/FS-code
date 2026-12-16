@@ -5,28 +5,23 @@
     "rst"
   ],
   "keywords": [
-    "toctree",
+    "code-block",
     "note",
     "warning",
-    "code-block",
-    "image",
-    "figure"
+    "toctree",
+    "image"
   ],
   "lineComment": "..",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "FS Code\n=======\n\nDocumentation."
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

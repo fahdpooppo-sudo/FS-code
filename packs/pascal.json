@@ -1,24 +1,25 @@
 {
   "id": "pascal",
-  "displayName": "Pascal / Delphi",
+  "displayName": "Pascal",
   "extensions": [
     "pas",
     "pp",
-    "dpr"
+    "lpr"
   ],
   "keywords": [
     "program",
     "unit",
-    "uses",
     "interface",
     "implementation",
-    "begin",
-    "end",
+    "uses",
     "var",
     "const",
     "type",
+    "record",
     "procedure",
     "function",
+    "begin",
+    "end",
     "if",
     "then",
     "else",
@@ -26,25 +27,21 @@
     "to",
     "while",
     "do",
-    "true",
-    "false"
+    "repeat",
+    "until",
+    "writeln"
   ],
   "lineComment": "//",
   "blockCommentStart": "{",
   "blockCommentEnd": "}",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "program Hello;\nbegin\n  writeln('Hello, FS Code!');\nend."
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "pascal"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

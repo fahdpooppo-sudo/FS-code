@@ -3,31 +3,29 @@
   "displayName": "Handlebars",
   "extensions": [
     "hbs",
-    "handlebars",
-    "mustache"
+    "handlebars"
   ],
   "keywords": [
     "if",
     "else",
+    "unless",
     "each",
     "with",
-    "unless"
+    "lookup",
+    "log",
+    "partial"
   ],
   "lineComment": null,
-  "blockCommentStart": "{{!--",
-  "blockCommentEnd": "--}}",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": "{{!",
+  "blockCommentEnd": "}}",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "<h1>Hello {{name}}</h1>"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

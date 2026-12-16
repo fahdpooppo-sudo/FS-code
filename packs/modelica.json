@@ -1,0 +1,36 @@
+{
+  "id": "modelica",
+  "displayName": "Modelica",
+  "extensions": [
+    "mo"
+  ],
+  "keywords": [
+    "model",
+    "package",
+    "function",
+    "parameter",
+    "Real",
+    "Integer",
+    "Boolean",
+    "equation",
+    "algorithm",
+    "connect",
+    "if",
+    "then",
+    "else",
+    "end"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "model Hello\n  Real x(start=1);\nequation\n  der(x) = -x;\nend Hello;"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

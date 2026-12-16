@@ -9,29 +9,24 @@
     "include",
     "extend",
     "import",
-    "use",
+    "if",
+    "else",
+    "for",
+    "each",
     "color",
-    "background",
-    "display",
-    "flex",
-    "margin",
-    "padding"
+    "display"
   ],
   "lineComment": "//",
-  "blockCommentStart": null,
-  "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "$accent: #5b8def\n.btn\n  color: $accent"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

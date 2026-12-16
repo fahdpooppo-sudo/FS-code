@@ -1,0 +1,37 @@
+{
+  "id": "autoit",
+  "displayName": "AutoIt",
+  "extensions": [
+    "au3"
+  ],
+  "keywords": [
+    "Local",
+    "Global",
+    "Const",
+    "Func",
+    "EndFunc",
+    "If",
+    "Then",
+    "Else",
+    "EndIf",
+    "For",
+    "To",
+    "Next",
+    "While",
+    "WEnd",
+    "MsgBox"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "MsgBox(0, \"FS Code\", \"Hello!\")"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "stylus",
+  "displayName": "Stylus",
+  "extensions": [
+    "styl"
+  ],
+  "keywords": [
+    "if",
+    "else",
+    "for",
+    "in",
+    "mixin",
+    "color",
+    "display",
+    "margin",
+    "padding"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "accent = #5b8def\nbody\n  color accent"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

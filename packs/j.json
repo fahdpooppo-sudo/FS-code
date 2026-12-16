@@ -1,0 +1,31 @@
+{
+  "id": "j",
+  "displayName": "J",
+  "extensions": [
+    "ijs"
+  ],
+  "keywords": [
+    "NB.",
+    "echo",
+    "smoutput",
+    "if.",
+    "do.",
+    "else.",
+    "end.",
+    "for.",
+    "while."
+  ],
+  "lineComment": "NB.",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "echo 'Hello, FS Code!'"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

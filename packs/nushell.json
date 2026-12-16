@@ -15,24 +15,21 @@
     "in",
     "where",
     "select",
-    "open",
-    "print"
+    "each",
+    "print",
+    "use"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "def main [] {\n  print \"Hello, FS Code!\"\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

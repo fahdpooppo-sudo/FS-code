@@ -1,0 +1,42 @@
+{
+  "id": "raku",
+  "displayName": "Raku",
+  "extensions": [
+    "raku",
+    "rakumod",
+    "p6"
+  ],
+  "keywords": [
+    "my",
+    "our",
+    "sub",
+    "method",
+    "class",
+    "role",
+    "module",
+    "use",
+    "if",
+    "elsif",
+    "else",
+    "unless",
+    "for",
+    "given",
+    "when",
+    "say",
+    "print",
+    "return"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": "#`(",
+  "blockCommentEnd": ")",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "say \"Hello, FS Code!\";"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

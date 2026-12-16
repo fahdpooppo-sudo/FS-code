@@ -1,40 +1,34 @@
 {
   "id": "reason",
-  "displayName": "ReasonML / ReScript",
+  "displayName": "ReasonML",
   "extensions": [
     "re",
-    "rei",
-    "res",
-    "resi"
+    "rei"
   ],
   "keywords": [
     "let",
-    "rec",
     "type",
     "module",
     "open",
     "switch",
     "if",
     "else",
+    "fun",
+    "rec",
     "true",
     "false"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "Js.log(\"Hello, FS Code!\");"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

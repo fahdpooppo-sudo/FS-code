@@ -14,26 +14,28 @@
     "enum",
     "interface",
     "union",
+    "scalar",
     "fragment",
-    "schema",
+    "on",
     "implements",
-    "scalar"
+    "schema",
+    "String",
+    "Int",
+    "Float",
+    "Boolean",
+    "ID"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "type Query {\n  hello: String!\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

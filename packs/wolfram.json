@@ -1,6 +1,6 @@
 {
   "id": "wolfram",
-  "displayName": "Wolfram",
+  "displayName": "Wolfram Language",
   "extensions": [
     "wl",
     "wls",
@@ -10,12 +10,12 @@
     "Module",
     "Block",
     "With",
-    "Function",
-    "If",
-    "For",
-    "While",
     "Table",
     "Map",
+    "Select",
+    "If",
+    "Do",
+    "While",
     "Plot",
     "Print",
     "True",
@@ -24,18 +24,14 @@
   "lineComment": null,
   "blockCommentStart": "(*",
   "blockCommentEnd": "*)",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "Print[\"Hello, FS Code!\"]"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

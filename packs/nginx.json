@@ -10,28 +10,26 @@
     "location",
     "listen",
     "server_name",
-    "proxy_pass",
     "root",
     "index",
-    "upstream",
+    "proxy_pass",
+    "return",
+    "rewrite",
+    "ssl_certificate",
     "http",
     "events"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "server {\n    listen 80;\n    location / { return 200 \"OK\"; }\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

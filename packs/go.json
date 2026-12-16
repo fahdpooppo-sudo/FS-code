@@ -20,37 +20,32 @@
     "select",
     "if",
     "else",
-    "for",
-    "range",
     "switch",
     "case",
+    "for",
+    "range",
+    "break",
+    "continue",
     "return",
+    "nil",
     "true",
     "false",
-    "nil"
+    "make",
+    "new",
+    "len",
+    "append"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
   "snippets": [
     {
-      "label": "func main",
-      "code": "package main\nimport \"fmt\"\nfunc main() {\n  fmt.Println(\"Hello FS Code\")\n}"
+      "label": "hello",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(\"Hello, FS Code!\")\n}"
     }
   ],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
   "execution": {
     "mode": "wandbox",
     "compilerKey": "go"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+  }
 }

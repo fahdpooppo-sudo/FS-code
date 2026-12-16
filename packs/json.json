@@ -1,33 +1,27 @@
 {
   "id": "json",
-  "displayName": "JSON / JSON5 / JSONC",
+  "displayName": "JSON",
   "extensions": [
     "json",
-    "json5",
-    "jsonc"
+    "jsonc",
+    "json5"
   ],
   "keywords": [
     "true",
     "false",
     "null"
   ],
-  "lineComment": "//",
-  "blockCommentStart": "/*",
-  "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "lineComment": null,
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "{\n  \"name\": \"fs-code\",\n  \"version\": \"1.4.0\"\n}"
+    }
+  ],
   "execution": {
-    "mode": "local_validator",
-    "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+    "mode": "local",
+    "compilerKey": "json"
+  }
 }

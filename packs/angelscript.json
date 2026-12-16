@@ -1,0 +1,36 @@
+{
+  "id": "angelscript",
+  "displayName": "AngelScript",
+  "extensions": [
+    "as",
+    "angelscript"
+  ],
+  "keywords": [
+    "void",
+    "int",
+    "float",
+    "string",
+    "bool",
+    "class",
+    "interface",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "import"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "void main() {\n    print(\"Hello, FS Code!\\n\");\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

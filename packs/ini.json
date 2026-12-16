@@ -1,31 +1,28 @@
 {
   "id": "ini",
-  "displayName": "INI / Properties / Env",
+  "displayName": "INI",
   "extensions": [
     "ini",
     "cfg",
-    "properties",
-    "env"
+    "conf"
   ],
   "keywords": [
     "true",
-    "false"
+    "false",
+    "section",
+    "default"
   ],
-  "lineComment": "#",
+  "lineComment": ";",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "[settings]\ntheme = dark\nfont_size = 14"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

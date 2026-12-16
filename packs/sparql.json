@@ -7,7 +7,6 @@
   ],
   "keywords": [
     "PREFIX",
-    "BASE",
     "SELECT",
     "DISTINCT",
     "WHERE",
@@ -16,23 +15,21 @@
     "UNION",
     "ORDER",
     "BY",
-    "LIMIT"
+    "LIMIT",
+    "ASK",
+    "CONSTRUCT"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "SELECT ?s ?p ?o WHERE { ?s ?p ?o } LIMIT 10"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

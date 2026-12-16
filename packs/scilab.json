@@ -1,0 +1,34 @@
+{
+  "id": "scilab",
+  "displayName": "Scilab",
+  "extensions": [
+    "sce",
+    "sci"
+  ],
+  "keywords": [
+    "function",
+    "endfunction",
+    "if",
+    "then",
+    "else",
+    "end",
+    "for",
+    "while",
+    "disp",
+    "mprintf",
+    "plot"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "disp(\"Hello, FS Code!\")"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

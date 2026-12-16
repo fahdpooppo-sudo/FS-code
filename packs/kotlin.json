@@ -15,41 +15,38 @@
     "object",
     "interface",
     "data",
-    "enum",
     "sealed",
-    "when",
+    "enum",
     "if",
     "else",
+    "when",
     "for",
     "while",
     "return",
+    "try",
+    "catch",
     "private",
     "public",
+    "internal",
     "override",
-    "suspend"
+    "suspend",
+    "inline",
+    "companion",
+    "true",
+    "false",
+    "null"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
   "snippets": [
     {
-      "label": "fun main",
-      "code": "fun main() {\n  println(\"Hello FS Code\")\n}"
+      "label": "hello",
+      "code": "fun main() {\n    println(\"Hello, FS Code!\")\n}"
     }
   ],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
   "execution": {
     "mode": "wandbox",
     "compilerKey": "kotlin"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+  }
 }

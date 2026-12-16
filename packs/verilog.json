@@ -1,10 +1,9 @@
 {
   "id": "verilog",
-  "displayName": "Verilog / SystemVerilog",
+  "displayName": "Verilog",
   "extensions": [
     "v",
-    "sv",
-    "svh"
+    "vh"
   ],
   "keywords": [
     "module",
@@ -14,33 +13,29 @@
     "inout",
     "wire",
     "reg",
-    "logic",
     "always",
-    "always_ff",
-    "always_comb",
+    "initial",
     "begin",
     "end",
     "if",
     "else",
     "case",
-    "assign"
+    "endcase",
+    "assign",
+    "posedge",
+    "negedge"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "module top;\n  initial $display(\"Hello, FS Code!\");\nendmodule"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

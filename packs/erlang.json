@@ -9,34 +9,32 @@
     "module",
     "export",
     "import",
+    "compile",
     "record",
+    "if",
     "case",
     "of",
     "end",
-    "fun",
-    "when",
     "receive",
     "after",
     "try",
     "catch",
+    "fun",
+    "when",
     "true",
     "false"
   ],
   "lineComment": "%",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "-module(hello).\n-export([start/0]).\nstart() -> io:fwrite(\"Hello, FS Code!~n\")."
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

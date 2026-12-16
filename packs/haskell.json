@@ -8,8 +8,6 @@
   "keywords": [
     "module",
     "import",
-    "qualified",
-    "as",
     "where",
     "let",
     "in",
@@ -19,30 +17,35 @@
     "class",
     "instance",
     "deriving",
-    "case",
-    "of",
     "if",
     "then",
     "else",
+    "case",
+    "of",
     "do",
-    "return"
+    "return",
+    "main",
+    "IO",
+    "Int",
+    "String",
+    "Bool",
+    "True",
+    "False",
+    "Maybe",
+    "Just",
+    "Nothing"
   ],
   "lineComment": "--",
   "blockCommentStart": "{-",
   "blockCommentEnd": "-}",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "main :: IO ()\nmain = putStrLn \"Hello, FS Code!\""
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "haskell"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

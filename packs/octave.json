@@ -1,0 +1,35 @@
+{
+  "id": "octave",
+  "displayName": "GNU Octave",
+  "extensions": [
+    "oct"
+  ],
+  "keywords": [
+    "function",
+    "endfunction",
+    "if",
+    "elseif",
+    "else",
+    "endif",
+    "for",
+    "endfor",
+    "while",
+    "endwhile",
+    "disp",
+    "printf",
+    "plot"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "printf(\"Hello, FS Code!\\n\");"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

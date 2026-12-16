@@ -1,0 +1,36 @@
+{
+  "id": "minizinc",
+  "displayName": "MiniZinc",
+  "extensions": [
+    "mzn",
+    "dzn"
+  ],
+  "keywords": [
+    "var",
+    "int",
+    "bool",
+    "float",
+    "array",
+    "of",
+    "constraint",
+    "solve",
+    "satisfy",
+    "minimize",
+    "maximize",
+    "output",
+    "forall"
+  ],
+  "lineComment": "%",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "var 1..10: x;\nsolve satisfy;\noutput [show(x)];"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

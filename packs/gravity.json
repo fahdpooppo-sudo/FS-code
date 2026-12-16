@@ -1,0 +1,32 @@
+{
+  "id": "gravity",
+  "displayName": "Gravity",
+  "extensions": [
+    "gravity"
+  ],
+  "keywords": [
+    "class",
+    "func",
+    "var",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "System",
+    "print"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "func main() {\n    System.print(\"Hello, FS Code!\");\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

@@ -1,9 +1,9 @@
 {
   "id": "plsql",
-  "displayName": "Oracle PL/SQL",
+  "displayName": "PL/SQL",
   "extensions": [
     "pls",
-    "plb",
+    "plsql",
     "pck"
   ],
   "keywords": [
@@ -14,33 +14,27 @@
     "WHEN",
     "PROCEDURE",
     "FUNCTION",
-    "PACKAGE",
-    "SELECT",
-    "INTO",
-    "FROM",
-    "WHERE",
+    "RETURN",
     "IF",
     "THEN",
-    "ELSIF",
     "ELSE",
-    "LOOP"
+    "LOOP",
+    "FOR",
+    "SELECT",
+    "INTO",
+    "FROM"
   ],
   "lineComment": "--",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "BEGIN\n  DBMS_OUTPUT.PUT_LINE('Hello, FS Code!');\nEND;"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

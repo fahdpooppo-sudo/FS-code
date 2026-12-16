@@ -1,0 +1,35 @@
+{
+  "id": "k",
+  "displayName": "K / Q (kdb+)",
+  "extensions": [
+    "q",
+    "k"
+  ],
+  "keywords": [
+    "select",
+    "from",
+    "where",
+    "by",
+    "update",
+    "delete",
+    "exec",
+    "if",
+    "while",
+    "do",
+    "show",
+    "count"
+  ],
+  "lineComment": "/",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "show \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

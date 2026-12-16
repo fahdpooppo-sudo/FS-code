@@ -1,0 +1,32 @@
+{
+  "id": "kubernetes",
+  "displayName": "Kubernetes YAML",
+  "extensions": [
+    "k8s"
+  ],
+  "keywords": [
+    "apiVersion",
+    "kind",
+    "metadata",
+    "spec",
+    "containers",
+    "image",
+    "ports",
+    "env",
+    "replicas",
+    "selector"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "apiVersion: v1\nkind: Pod\nmetadata:\n  name: fs-code"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

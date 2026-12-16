@@ -1,0 +1,36 @@
+{
+  "id": "ceylon",
+  "displayName": "Ceylon",
+  "extensions": [
+    "ceylon"
+  ],
+  "keywords": [
+    "shared",
+    "void",
+    "value",
+    "function",
+    "class",
+    "interface",
+    "object",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "import",
+    "print"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "shared void run() {\n    print(\"Hello, FS Code!\");\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

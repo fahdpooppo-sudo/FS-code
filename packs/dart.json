@@ -1,53 +1,51 @@
 {
   "id": "dart",
-  "displayName": "Dart / Flutter",
+  "displayName": "Dart",
   "extensions": [
     "dart"
   ],
   "keywords": [
     "import",
-    "part",
     "library",
+    "part",
+    "class",
+    "mixin",
+    "enum",
+    "extension",
     "void",
     "var",
     "final",
     "const",
-    "class",
-    "extends",
-    "implements",
-    "with",
-    "mixin",
-    "async",
-    "await",
+    "late",
+    "dynamic",
     "Future",
     "Stream",
-    "Widget",
-    "build",
+    "async",
+    "await",
     "if",
     "else",
+    "switch",
     "for",
+    "while",
     "return",
+    "try",
+    "catch",
+    "throw",
+    "null",
     "true",
-    "false",
-    "null"
+    "false"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "void main() {\n  print(\"Hello, FS Code!\");\n}"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "dart"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+  }
 }

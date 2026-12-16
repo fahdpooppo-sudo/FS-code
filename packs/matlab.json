@@ -1,9 +1,9 @@
 {
   "id": "matlab",
-  "displayName": "MATLAB / Octave",
+  "displayName": "MATLAB",
   "extensions": [
-    "mat",
-    "mlx"
+    "m",
+    "mat"
   ],
   "keywords": [
     "function",
@@ -15,26 +15,26 @@
     "while",
     "switch",
     "case",
+    "try",
+    "catch",
     "return",
     "disp",
-    "true",
-    "false"
+    "fprintf",
+    "zeros",
+    "ones",
+    "plot"
   ],
   "lineComment": "%",
   "blockCommentStart": "%{",
   "blockCommentEnd": "%}",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "disp(\"Hello, FS Code!\")"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

@@ -22,23 +22,21 @@
     "then",
     "else",
     "true",
-    "false"
+    "false",
+    "begin",
+    "end"
   ],
   "lineComment": null,
   "blockCommentStart": "(*",
   "blockCommentEnd": "*)",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "let () = print_endline \"Hello, FS Code!\""
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

@@ -1,0 +1,34 @@
+{
+  "id": "razor",
+  "displayName": "ASP.NET Razor",
+  "extensions": [
+    "cshtml",
+    "razor"
+  ],
+  "keywords": [
+    "page",
+    "model",
+    "using",
+    "inject",
+    "code",
+    "if",
+    "else",
+    "foreach",
+    "for",
+    "Html",
+    "RenderBody"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "@*",
+  "blockCommentEnd": "*@",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "@page\n<h1>Hello, FS Code!</h1>"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

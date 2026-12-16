@@ -1,0 +1,36 @@
+{
+  "id": "agda",
+  "displayName": "Agda",
+  "extensions": [
+    "agda",
+    "lagda"
+  ],
+  "keywords": [
+    "module",
+    "open",
+    "import",
+    "data",
+    "record",
+    "where",
+    "let",
+    "in",
+    "with",
+    "rewrite",
+    "Set",
+    "Prop",
+    "forall"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "{-",
+  "blockCommentEnd": "-}",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "module Hello where\nopen import IO\nmain = run (putStrLn \"Hello\")"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

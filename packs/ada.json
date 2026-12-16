@@ -6,6 +6,8 @@
     "ads"
   ],
   "keywords": [
+    "with",
+    "use",
     "procedure",
     "function",
     "package",
@@ -15,32 +17,28 @@
     "end",
     "if",
     "then",
-    "else",
     "elsif",
-    "for",
+    "else",
     "loop",
+    "for",
     "while",
     "return",
-    "with",
-    "use",
     "type",
-    "subtype"
+    "record",
+    "array",
+    "constant"
   ],
   "lineComment": "--",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "with Ada.Text_IO;\nprocedure Main is\nbegin\n   Ada.Text_IO.Put_Line(\"Hello, FS Code!\");\nend Main;"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

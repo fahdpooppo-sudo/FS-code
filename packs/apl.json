@@ -1,0 +1,32 @@
+{
+  "id": "apl",
+  "displayName": "APL",
+  "extensions": [
+    "apl",
+    "dyalog"
+  ],
+  "keywords": [
+    "⎕",
+    "←",
+    "→",
+    "∇",
+    "⍳",
+    "⍴",
+    "⌿",
+    "¨",
+    "∘"
+  ],
+  "lineComment": "⍝",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "⎕←\"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

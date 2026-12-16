@@ -1,0 +1,34 @@
+{
+  "id": "liquid",
+  "displayName": "Liquid",
+  "extensions": [
+    "liquid"
+  ],
+  "keywords": [
+    "if",
+    "elsif",
+    "else",
+    "endif",
+    "for",
+    "endfor",
+    "assign",
+    "capture",
+    "include",
+    "render",
+    "case",
+    "when"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "{% comment %}",
+  "blockCommentEnd": "{% endcomment %}",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "{{ \"Hello, FS Code!\" }}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

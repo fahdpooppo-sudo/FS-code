@@ -1,0 +1,33 @@
+{
+  "id": "boo",
+  "displayName": "Boo",
+  "extensions": [
+    "boo"
+  ],
+  "keywords": [
+    "import",
+    "namespace",
+    "class",
+    "def",
+    "if",
+    "elif",
+    "else",
+    "for",
+    "while",
+    "return",
+    "print"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "print \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

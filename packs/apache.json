@@ -1,0 +1,30 @@
+{
+  "id": "apache",
+  "displayName": "Apache Config",
+  "extensions": [
+    "htaccess"
+  ],
+  "keywords": [
+    "VirtualHost",
+    "ServerName",
+    "DocumentRoot",
+    "Directory",
+    "RewriteEngine",
+    "RewriteRule",
+    "Require",
+    "AllowOverride"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "RewriteEngine On\nRewriteRule ^index\\.html$ - [L]"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

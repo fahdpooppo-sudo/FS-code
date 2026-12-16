@@ -5,39 +5,33 @@
     "vy"
   ],
   "keywords": [
-    "def",
-    "struct",
-    "event",
-    "interface",
-    "implements",
     "external",
     "internal",
     "view",
     "pure",
     "payable",
-    "if",
-    "elif",
-    "else",
-    "for",
-    "return",
-    "True",
-    "False"
+    "public",
+    "immutable",
+    "constant",
+    "event",
+    "def",
+    "struct",
+    "HashMap",
+    "uint256",
+    "address",
+    "bool"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "# @version ^0.3.10\n@external\n@pure\ndef hello() -> String[10]:\n    return \"FS Code\""
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

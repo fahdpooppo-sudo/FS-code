@@ -15,25 +15,26 @@
     "enum",
     "public",
     "private",
-    "protected",
     "internal",
     "static",
+    "readonly",
+    "async",
+    "await",
+    "var",
     "void",
     "int",
     "string",
     "bool",
-    "var",
-    "async",
-    "await",
-    "new",
-    "override",
     "if",
     "else",
+    "switch",
     "for",
     "foreach",
+    "while",
     "return",
-    "true",
-    "false",
+    "try",
+    "catch",
+    "new",
     "null"
   ],
   "lineComment": "//",
@@ -41,27 +42,12 @@
   "blockCommentEnd": "*/",
   "snippets": [
     {
-      "label": "Main()",
-      "code": "using System;\nclass Program {\n  static void Main() {\n    Console.WriteLine(\"Hello FS Code\");\n  }\n}"
-    },
-    {
-      "label": "cw",
-      "code": "Console.WriteLine();"
+      "label": "hello",
+      "code": "using System;\n\nclass Program {\n    static void Main() {\n        Console.WriteLine(\"Hello, FS Code!\");\n    }\n}"
     }
   ],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
   "execution": {
     "mode": "wandbox",
-    "compilerKey": "c#"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+    "compilerKey": "csharp"
+  }
 }

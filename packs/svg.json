@@ -1,39 +1,36 @@
 {
   "id": "svg",
-  "displayName": "SVG Vector",
+  "displayName": "SVG",
   "extensions": [
     "svg"
   ],
   "keywords": [
     "svg",
     "path",
-    "rect",
     "circle",
-    "ellipse",
+    "rect",
     "line",
     "polygon",
     "g",
     "defs",
     "linearGradient",
-    "viewBox",
+    "stop",
     "fill",
-    "stroke"
+    "stroke",
+    "viewBox",
+    "xmlns"
   ],
   "lineComment": null,
   "blockCommentStart": "<!--",
   "blockCommentEnd": "-->",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"#5b8def\" />\n</svg>"
+    }
+  ],
   "execution": {
-    "mode": "none",
-    "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+    "mode": "webview",
+    "compilerKey": "html"
+  }
 }

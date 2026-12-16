@@ -1,0 +1,37 @@
+{
+  "id": "coq",
+  "displayName": "Coq / Rocq",
+  "extensions": [
+    "v",
+    "coq"
+  ],
+  "keywords": [
+    "Require",
+    "Import",
+    "Definition",
+    "Fixpoint",
+    "Inductive",
+    "Theorem",
+    "Lemma",
+    "Proof",
+    "Qed",
+    "match",
+    "with",
+    "end",
+    "fun",
+    "forall"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "(*",
+  "blockCommentEnd": "*)",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "Theorem id : forall A : Prop, A -> A.\nProof. intros A H. exact H. Qed."
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

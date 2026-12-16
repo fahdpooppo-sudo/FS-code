@@ -1,0 +1,33 @@
+{
+  "id": "mercury",
+  "displayName": "Mercury",
+  "extensions": [
+    "m"
+  ],
+  "keywords": [
+    "module",
+    "interface",
+    "implementation",
+    "import_module",
+    "pred",
+    "func",
+    "mode",
+    "det",
+    "semidet",
+    "io",
+    "write_string"
+  ],
+  "lineComment": "%",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "main(!IO) :- io.write_string(\"Hello, FS Code!\\n\", !IO)."
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

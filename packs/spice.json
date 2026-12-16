@@ -1,0 +1,32 @@
+{
+  "id": "spice",
+  "displayName": "SPICE Netlist",
+  "extensions": [
+    "sp",
+    "cir",
+    "net"
+  ],
+  "keywords": [
+    ".model",
+    ".subckt",
+    ".ends",
+    ".tran",
+    ".ac",
+    ".dc",
+    ".param",
+    ".end"
+  ],
+  "lineComment": "*",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "* RC Circuit\nR1 1 2 1k\nC1 2 0 1u\n.end"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

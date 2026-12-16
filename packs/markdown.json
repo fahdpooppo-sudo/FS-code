@@ -1,26 +1,28 @@
 {
   "id": "markdown",
-  "displayName": "Markdown / MDX",
+  "displayName": "Markdown",
   "extensions": [
     "md",
-    "mdx",
-    "markdown"
+    "markdown",
+    "mdx"
   ],
-  "keywords": [],
+  "keywords": [
+    "TODO",
+    "NOTE",
+    "WARNING",
+    "TIP"
+  ],
   "lineComment": null,
-  "blockCommentStart": null,
-  "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": "<!--",
+  "blockCommentEnd": "-->",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "# FS Code\n\nWrite code anywhere on Android."
+    }
+  ],
   "execution": {
-    "mode": "none",
-    "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets"
-  ]
+    "mode": "webview",
+    "compilerKey": "markdown"
+  }
 }

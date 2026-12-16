@@ -1,0 +1,24 @@
+{
+  "id": "properties",
+  "displayName": "Properties",
+  "extensions": [
+    "properties"
+  ],
+  "keywords": [
+    "true",
+    "false"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "app.name=FS Code\napp.version=1.4.0"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

@@ -1,8 +1,9 @@
 {
   "id": "arduino",
-  "displayName": "Arduino (C/C++)",
+  "displayName": "Arduino (INO)",
   "extensions": [
-    "ino"
+    "ino",
+    "pde"
   ],
   "keywords": [
     "setup",
@@ -11,6 +12,7 @@
     "digitalWrite",
     "digitalRead",
     "analogRead",
+    "analogWrite",
     "Serial",
     "delay",
     "HIGH",
@@ -18,27 +20,19 @@
     "INPUT",
     "OUTPUT",
     "int",
-    "void",
-    "if",
-    "else",
-    "for"
+    "void"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "void setup() {\n  Serial.begin(9600);\n}\nvoid loop() {\n  Serial.println(\"FS Code\");\n  delay(1000);\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

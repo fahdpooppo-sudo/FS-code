@@ -9,35 +9,34 @@
     "using",
     "namespace",
     "class",
-    "interface",
     "struct",
+    "interface",
     "enum",
     "public",
     "private",
     "void",
     "int",
     "string",
-    "var",
+    "bool",
     "if",
     "else",
-    "return"
+    "for",
+    "while",
+    "return",
+    "var",
+    "null"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "void main() {\n    print(\"Hello, FS Code!\\n\");\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

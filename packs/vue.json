@@ -7,33 +7,31 @@
   "keywords": [
     "template",
     "script",
-    "style",
     "setup",
+    "style",
+    "scoped",
     "ref",
     "reactive",
     "computed",
     "watch",
     "onMounted",
-    "import",
-    "export",
-    "const",
-    "return"
+    "defineProps",
+    "defineEmits",
+    "v-if",
+    "v-for",
+    "v-model"
   ],
-  "lineComment": "//",
+  "lineComment": null,
   "blockCommentStart": "<!--",
   "blockCommentEnd": "-->",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "<template>\n  <h1>{{ msg }}</h1>\n</template>\n<script setup>\nconst msg = \"Hello, FS Code!\";\n</script>"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

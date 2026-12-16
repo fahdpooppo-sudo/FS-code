@@ -4,49 +4,43 @@
   "extensions": [
     "asm",
     "s",
-    "S",
-    "nasm"
+    "S"
   ],
   "keywords": [
+    "section",
+    "global",
+    "extern",
     "mov",
     "add",
     "sub",
     "mul",
     "div",
+    "cmp",
     "jmp",
     "je",
     "jne",
-    "jg",
-    "jl",
-    "cmp",
     "call",
     "ret",
     "push",
     "pop",
-    "ldr",
-    "str",
-    "section",
-    "global",
-    "extern",
+    "int",
+    "syscall",
     "db",
     "dw",
-    "dd"
+    "dd",
+    "dq"
   ],
   "lineComment": ";",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "section .text\n    global _start\n_start:\n    ret"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

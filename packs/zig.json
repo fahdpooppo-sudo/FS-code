@@ -13,38 +13,34 @@
     "enum",
     "union",
     "error",
-    "if",
-    "else",
-    "for",
-    "while",
-    "switch",
-    "return",
-    "defer",
-    "errdefer",
     "try",
     "catch",
+    "defer",
+    "errdefer",
+    "if",
+    "else",
+    "switch",
+    "while",
+    "for",
+    "return",
     "comptime",
     "inline",
     "true",
     "false",
-    "null"
+    "null",
+    "undefined"
   ],
   "lineComment": "//",
-  "blockCommentStart": null,
-  "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "const std = @import(\"std\");\npub fn main() void {\n    std.debug.print(\"Hello, FS Code!\\n\", .{});\n}"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "zig"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

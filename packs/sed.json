@@ -1,0 +1,32 @@
+{
+  "id": "sed",
+  "displayName": "Sed",
+  "extensions": [
+    "sed"
+  ],
+  "keywords": [
+    "s",
+    "g",
+    "d",
+    "p",
+    "n",
+    "y",
+    "a",
+    "i",
+    "c",
+    "q"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "s/old/new/g"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

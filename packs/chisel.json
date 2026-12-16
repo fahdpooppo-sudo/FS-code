@@ -1,0 +1,34 @@
+{
+  "id": "chisel",
+  "displayName": "Chisel (Scala HDL)",
+  "extensions": [
+    "chisel"
+  ],
+  "keywords": [
+    "import",
+    "chisel3",
+    "class",
+    "extends",
+    "Module",
+    "IO",
+    "Bundle",
+    "Input",
+    "Output",
+    "UInt",
+    "RegInit",
+    "when"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "class Blink extends Module {\n  val io = IO(new Bundle {})\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

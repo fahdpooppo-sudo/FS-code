@@ -17,46 +17,38 @@
     "else",
     "for",
     "while",
+    "break",
+    "continue",
     "return",
+    "yield",
     "try",
     "except",
     "finally",
     "with",
     "lambda",
-    "pass",
-    "yield",
     "async",
     "await",
+    "pass",
     "True",
     "False",
     "None",
-    "print"
+    "and",
+    "or",
+    "not",
+    "in",
+    "is"
   ],
   "lineComment": "#",
-  "blockCommentStart": null,
-  "blockCommentEnd": null,
+  "blockCommentStart": "\"\"\"",
+  "blockCommentEnd": "\"\"\"",
   "snippets": [
     {
-      "label": "ifmain",
-      "code": "if __name__ == \"__main__\":\n  print(\"Hello\")"
-    },
-    {
-      "label": "def",
-      "code": "def solve():\n  pass"
+      "label": "hello",
+      "code": "def main():\n    print(\"Hello, FS Code!\")\n\nif __name__ == \"__main__\":\n    main()"
     }
   ],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
   "execution": {
     "mode": "wandbox",
     "compilerKey": "python"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

@@ -1,0 +1,37 @@
+{
+  "id": "maple",
+  "displayName": "Maple",
+  "extensions": [
+    "mpl",
+    "mw"
+  ],
+  "keywords": [
+    "proc",
+    "local",
+    "if",
+    "then",
+    "elif",
+    "else",
+    "fi",
+    "for",
+    "from",
+    "to",
+    "do",
+    "od",
+    "return",
+    "print"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "print(\"Hello, FS Code!\");"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "twig",
+  "displayName": "Twig",
+  "extensions": [
+    "twig"
+  ],
+  "keywords": [
+    "block",
+    "endblock",
+    "extends",
+    "include",
+    "if",
+    "else",
+    "endif",
+    "for",
+    "endfor",
+    "set",
+    "macro"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "{#",
+  "blockCommentEnd": "#}",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "<h1>Hello {{ name }}</h1>"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

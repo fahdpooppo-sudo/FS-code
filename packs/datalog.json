@@ -1,0 +1,29 @@
+{
+  "id": "datalog",
+  "displayName": "Datalog",
+  "extensions": [
+    "dl",
+    "datalog"
+  ],
+  "keywords": [
+    "decl",
+    "input",
+    "output",
+    "not",
+    "true",
+    "false"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": ".decl edge(x: number, y: number)\n.output edge"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gosu",
+  "displayName": "Gosu",
+  "extensions": [
+    "gs",
+    "gsp"
+  ],
+  "keywords": [
+    "uses",
+    "class",
+    "interface",
+    "function",
+    "var",
+    "property",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "print"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "print(\"Hello, FS Code!\")"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

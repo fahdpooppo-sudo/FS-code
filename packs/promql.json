@@ -1,0 +1,34 @@
+{
+  "id": "promql",
+  "displayName": "PromQL",
+  "extensions": [
+    "promql"
+  ],
+  "keywords": [
+    "sum",
+    "avg",
+    "min",
+    "max",
+    "rate",
+    "irate",
+    "increase",
+    "histogram_quantile",
+    "by",
+    "without",
+    "on",
+    "ignoring"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "rate(http_requests_total[5m])"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

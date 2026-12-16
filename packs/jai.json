@@ -1,0 +1,38 @@
+{
+  "id": "jai",
+  "displayName": "Jai",
+  "extensions": [
+    "jai"
+  ],
+  "keywords": [
+    "import",
+    "load",
+    "struct",
+    "enum",
+    "using",
+    "defer",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "cast",
+    "inline",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "#import \"Basic\";\nmain :: () {\n    print(\"Hello, FS Code!\\n\");\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

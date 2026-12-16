@@ -3,48 +3,50 @@
   "displayName": "HTML",
   "extensions": [
     "html",
-    "htm"
+    "htm",
+    "xhtml"
   ],
   "keywords": [
     "DOCTYPE",
     "html",
     "head",
-    "body",
-    "div",
-    "span",
-    "script",
-    "style",
-    "link",
     "meta",
     "title",
-    "button",
-    "input",
+    "link",
+    "style",
+    "script",
+    "body",
+    "header",
+    "nav",
     "main",
     "section",
-    "header",
-    "footer"
+    "article",
+    "footer",
+    "div",
+    "span",
+    "h1",
+    "h2",
+    "p",
+    "a",
+    "img",
+    "button",
+    "input",
+    "form",
+    "ul",
+    "li",
+    "table"
   ],
   "lineComment": null,
   "blockCommentStart": "<!--",
   "blockCommentEnd": "-->",
   "snippets": [
     {
-      "label": "html5",
-      "code": "<!DOCTYPE html>\n<html>\n<head><title>App</title></head>\n<body>\n  <h1>Hello</h1>\n</body>\n</html>"
+      "label": "hello",
+      "code": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"UTF-8\"><title>App</title></head>\n<body>\n  <h1>Hello FS Code</h1>\n</body>\n</html>"
     }
   ],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
   "execution": {
-    "mode": "local_webview",
-    "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+    "mode": "webview",
+    "compilerKey": "html"
+  }
 }

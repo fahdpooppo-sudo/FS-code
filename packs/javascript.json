@@ -4,7 +4,8 @@
   "extensions": [
     "js",
     "mjs",
-    "cjs"
+    "cjs",
+    "jsx"
   ],
   "keywords": [
     "const",
@@ -14,16 +15,26 @@
     "return",
     "if",
     "else",
+    "switch",
+    "case",
     "for",
     "while",
-    "import",
-    "export",
-    "async",
-    "await",
-    "class",
-    "new",
+    "do",
+    "break",
+    "continue",
     "try",
     "catch",
+    "finally",
+    "throw",
+    "import",
+    "export",
+    "default",
+    "class",
+    "extends",
+    "new",
+    "this",
+    "async",
+    "await",
     "true",
     "false",
     "null"
@@ -31,20 +42,14 @@
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "function greet(name) {\n  console.log(`Hello, ${name}!`);\n}\ngreet(\"FS Code\");"
+    }
+  ],
   "execution": {
-    "mode": "local_webview",
-    "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+    "mode": "webview",
+    "compilerKey": "javascript"
+  }
 }

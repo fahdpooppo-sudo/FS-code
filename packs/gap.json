@@ -1,0 +1,36 @@
+{
+  "id": "gap",
+  "displayName": "GAP",
+  "extensions": [
+    "g",
+    "gap"
+  ],
+  "keywords": [
+    "local",
+    "function",
+    "return",
+    "end",
+    "if",
+    "then",
+    "else",
+    "fi",
+    "for",
+    "in",
+    "do",
+    "od",
+    "Print"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "Print(\"Hello, FS Code!\\n\");"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

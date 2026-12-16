@@ -1,41 +1,36 @@
 {
   "id": "cairo",
-  "displayName": "Cairo",
+  "displayName": "Cairo (Starknet)",
   "extensions": [
     "cairo"
   ],
   "keywords": [
     "mod",
     "use",
+    "struct",
+    "enum",
+    "trait",
+    "impl",
     "fn",
     "let",
     "mut",
-    "struct",
-    "enum",
-    "impl",
-    "trait",
     "if",
     "else",
     "match",
     "return",
-    "true",
-    "false"
+    "felt252"
   ],
   "lineComment": "//",
-  "blockCommentStart": null,
-  "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "fn main() -> felt252 {\n    42\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

@@ -1,0 +1,37 @@
+{
+  "id": "nasm",
+  "displayName": "NASM Assembly",
+  "extensions": [
+    "nasm"
+  ],
+  "keywords": [
+    "bits",
+    "section",
+    "global",
+    "extern",
+    "mov",
+    "lea",
+    "xor",
+    "push",
+    "pop",
+    "call",
+    "ret",
+    "syscall",
+    "equ",
+    "resb",
+    "db"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "global main\nsection .text\nmain:\n    xor eax, eax\n    ret"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

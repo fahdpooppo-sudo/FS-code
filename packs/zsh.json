@@ -1,0 +1,36 @@
+{
+  "id": "zsh",
+  "displayName": "Zsh",
+  "extensions": [
+    "zsh"
+  ],
+  "keywords": [
+    "if",
+    "then",
+    "else",
+    "fi",
+    "for",
+    "in",
+    "do",
+    "done",
+    "while",
+    "function",
+    "local",
+    "export",
+    "autoload",
+    "echo"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "#!/usr/bin/env zsh\necho \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

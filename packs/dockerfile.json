@@ -8,32 +8,29 @@
     "FROM",
     "RUN",
     "CMD",
-    "ENTRYPOINT",
-    "COPY",
-    "ADD",
-    "WORKDIR",
-    "ENV",
+    "LABEL",
     "EXPOSE",
-    "ARG",
+    "ENV",
+    "ADD",
+    "COPY",
+    "ENTRYPOINT",
     "VOLUME",
     "USER",
-    "LABEL"
+    "WORKDIR",
+    "ARG",
+    "AS"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "FROM alpine:3.20\nWORKDIR /app\nCOPY . .\nCMD [\"sh\"]"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

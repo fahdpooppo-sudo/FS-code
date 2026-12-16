@@ -1,0 +1,34 @@
+{
+  "id": "roc",
+  "displayName": "Roc",
+  "extensions": [
+    "roc"
+  ],
+  "keywords": [
+    "app",
+    "packages",
+    "imports",
+    "provides",
+    "exposes",
+    "when",
+    "is",
+    "if",
+    "then",
+    "else",
+    "expect",
+    "dbg"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "app [main] { pf: platform \"...\" }\nmain = Stdout.line! \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

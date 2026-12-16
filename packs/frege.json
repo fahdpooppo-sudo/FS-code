@@ -1,0 +1,35 @@
+{
+  "id": "frege",
+  "displayName": "Frege",
+  "extensions": [
+    "fr"
+  ],
+  "keywords": [
+    "module",
+    "import",
+    "where",
+    "data",
+    "type",
+    "class",
+    "instance",
+    "let",
+    "in",
+    "case",
+    "of",
+    "main",
+    "println"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "{-",
+  "blockCommentEnd": "-}",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "module Hello where\nmain _ = println \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

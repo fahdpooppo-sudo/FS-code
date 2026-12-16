@@ -14,34 +14,37 @@
     "else",
     "for",
     "in",
+    "do",
     "while",
     "repeat",
     "until",
-    "return",
     "break",
+    "return",
     "and",
     "or",
     "not",
     "true",
     "false",
-    "nil"
+    "nil",
+    "require",
+    "print",
+    "pairs",
+    "ipairs",
+    "table",
+    "string",
+    "math"
   ],
   "lineComment": "--",
   "blockCommentStart": "--[[",
   "blockCommentEnd": "]]",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "local function greet(name)\n  print(\"Hello, \" .. name)\nend\ngreet(\"FS Code\")"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "lua"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

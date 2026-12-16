@@ -12,32 +12,29 @@
     "var",
     "let",
     "alias",
-    "import",
     "from",
+    "import",
     "if",
-    "elif",
     "else",
     "for",
     "while",
     "return",
-    "True",
-    "False"
+    "owned",
+    "borrowed",
+    "inout",
+    "print"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "fn main():\n    print(\"Hello, FS Code!\")"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

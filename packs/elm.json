@@ -8,7 +8,6 @@
     "module",
     "exposing",
     "import",
-    "as",
     "type",
     "alias",
     "let",
@@ -17,23 +16,21 @@
     "of",
     "if",
     "then",
-    "else"
+    "else",
+    "Html",
+    "text"
   ],
   "lineComment": "--",
   "blockCommentStart": "{-",
   "blockCommentEnd": "-}",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "module Main exposing (main)\nimport Html exposing (text)\nmain = text \"Hello, FS Code!\""
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

@@ -1,42 +1,38 @@
 {
   "id": "scheme",
-  "displayName": "Scheme / Racket",
+  "displayName": "Scheme",
   "extensions": [
     "scm",
-    "ss",
-    "rkt"
+    "ss"
   ],
   "keywords": [
     "define",
     "lambda",
     "let",
-    "letrec",
+    "let*",
     "if",
     "cond",
     "case",
     "begin",
+    "display",
+    "newline",
     "car",
     "cdr",
     "cons",
     "list",
-    "require",
-    "provide"
+    "quote"
   ],
   "lineComment": ";",
   "blockCommentStart": "#|",
   "blockCommentEnd": "|#",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "(define (main)\n  (display \"Hello, FS Code!\")\n  (newline))"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

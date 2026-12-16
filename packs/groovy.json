@@ -11,14 +11,17 @@
     "def",
     "class",
     "interface",
+    "trait",
     "if",
     "else",
-    "for",
-    "while",
     "switch",
-    "case",
+    "for",
+    "in",
+    "while",
     "return",
-    "new",
+    "try",
+    "catch",
+    "println",
     "true",
     "false",
     "null"
@@ -26,19 +29,14 @@
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "println \"Hello, FS Code!\""
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

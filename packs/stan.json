@@ -1,0 +1,36 @@
+{
+  "id": "stan",
+  "displayName": "Stan",
+  "extensions": [
+    "stan"
+  ],
+  "keywords": [
+    "data",
+    "transformed",
+    "parameters",
+    "model",
+    "generated",
+    "quantities",
+    "real",
+    "int",
+    "vector",
+    "matrix",
+    "for",
+    "in",
+    "normal",
+    "target"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "parameters {\n  real mu;\n}\nmodel {\n  mu ~ normal(0, 1);\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

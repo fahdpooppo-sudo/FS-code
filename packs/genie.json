@@ -1,0 +1,34 @@
+{
+  "id": "genie",
+  "displayName": "Genie",
+  "extensions": [
+    "gs"
+  ],
+  "keywords": [
+    "init",
+    "def",
+    "class",
+    "struct",
+    "var",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "print",
+    "uses"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "init\n    print \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

@@ -9,29 +9,26 @@
     "generator",
     "model",
     "enum",
-    "type",
+    "id",
+    "default",
+    "unique",
+    "relation",
     "String",
     "Int",
-    "Float",
     "Boolean",
-    "DateTime",
-    "Json"
+    "DateTime"
   ],
   "lineComment": "//",
-  "blockCommentStart": null,
-  "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "model User {\n  id Int @id @default(autoincrement())\n  name String\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

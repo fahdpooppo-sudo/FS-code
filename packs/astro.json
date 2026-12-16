@@ -6,28 +6,26 @@
   ],
   "keywords": [
     "import",
-    "export",
     "const",
     "let",
     "Astro",
     "props",
-    "slot"
+    "slot",
+    "html",
+    "head",
+    "body"
   ],
   "lineComment": "//",
-  "blockCommentStart": "<!--",
-  "blockCommentEnd": "-->",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "---\nconst title = \"FS Code\";\n---\n<h1>{title}</h1>"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

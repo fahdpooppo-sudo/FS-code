@@ -12,30 +12,26 @@
     "let",
     "class",
     "interface",
-    "struct",
+    "impl",
     "if",
     "else",
     "for",
     "while",
     "return",
-    "true",
-    "false"
+    "i32",
+    "auto"
   ],
   "lineComment": "//",
-  "blockCommentStart": null,
-  "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "package ExplorerTest api;\nfn Main() -> i32 {\n  return 0;\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

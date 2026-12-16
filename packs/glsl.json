@@ -1,50 +1,41 @@
 {
   "id": "glsl",
-  "displayName": "GLSL Shader",
+  "displayName": "GLSL",
   "extensions": [
     "glsl",
     "vert",
     "frag",
-    "comp",
-    "geom"
+    "comp"
   ],
   "keywords": [
-    "void",
-    "float",
-    "int",
-    "bool",
-    "vec2",
-    "vec3",
-    "vec4",
-    "mat3",
-    "mat4",
-    "sampler2D",
+    "version",
     "uniform",
     "in",
     "out",
     "layout",
     "location",
-    "if",
-    "else",
-    "for",
-    "return"
+    "vec2",
+    "vec3",
+    "vec4",
+    "mat4",
+    "float",
+    "int",
+    "void",
+    "main",
+    "gl_Position",
+    "texture"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "#version 330 core\nout vec4 FragColor;\nvoid main() {\n  FragColor = vec4(0.35, 0.55, 0.93, 1.0);\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

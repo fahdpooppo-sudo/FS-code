@@ -2,38 +2,38 @@
   "id": "tcl",
   "displayName": "Tcl",
   "extensions": [
-    "tcl"
+    "tcl",
+    "tk"
   ],
   "keywords": [
     "proc",
     "set",
     "puts",
     "if",
-    "else",
     "elseif",
+    "else",
     "for",
     "foreach",
     "while",
+    "switch",
     "return",
     "expr",
+    "list",
+    "dict",
     "package",
-    "source"
+    "require"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "puts \"Hello, FS Code!\""
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

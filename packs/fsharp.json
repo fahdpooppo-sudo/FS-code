@@ -9,39 +9,36 @@
   "keywords": [
     "let",
     "rec",
-    "mutable",
     "in",
     "fun",
-    "function",
     "match",
     "with",
     "type",
     "module",
     "open",
+    "namespace",
     "if",
-    "then",
     "elif",
     "else",
     "for",
     "while",
+    "async",
+    "task",
     "true",
-    "false"
+    "false",
+    "null"
   ],
   "lineComment": "//",
   "blockCommentStart": "(*",
   "blockCommentEnd": "*)",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "printfn \"Hello, FS Code!\""
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

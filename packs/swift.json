@@ -15,38 +15,38 @@
     "protocol",
     "extension",
     "guard",
-    "defer",
     "if",
     "else",
     "switch",
     "case",
     "for",
+    "in",
     "while",
     "return",
+    "try",
+    "catch",
+    "throw",
     "async",
     "await",
-    "nil",
+    "public",
+    "private",
+    "internal",
     "self",
+    "nil",
     "true",
     "false"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "import Foundation\nprint(\"Hello, FS Code!\")"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "swift"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+  }
 }

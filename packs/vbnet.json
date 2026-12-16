@@ -1,0 +1,41 @@
+{
+  "id": "vbnet",
+  "displayName": "Visual Basic .NET",
+  "extensions": [
+    "vb"
+  ],
+  "keywords": [
+    "Imports",
+    "Module",
+    "Class",
+    "Structure",
+    "Interface",
+    "Sub",
+    "Function",
+    "Dim",
+    "As",
+    "If",
+    "Then",
+    "Else",
+    "End",
+    "For",
+    "Next",
+    "While",
+    "Return",
+    "True",
+    "False"
+  ],
+  "lineComment": "'",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "Module Program\n    Sub Main()\n        Console.WriteLine(\"Hello, FS Code!\")\n    End Sub\nEnd Module"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

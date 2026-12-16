@@ -1,43 +1,38 @@
 {
   "id": "wgsl",
-  "displayName": "WebGPU (WGSL)",
+  "displayName": "WGSL (WebGPU)",
   "extensions": [
     "wgsl"
   ],
   "keywords": [
+    "struct",
     "fn",
     "var",
     "let",
     "const",
-    "struct",
-    "vec2",
-    "vec3",
-    "vec4",
-    "mat4x4",
+    "vec2f",
+    "vec3f",
+    "vec4f",
+    "mat4x4f",
     "f32",
-    "i32",
     "u32",
-    "if",
-    "else",
-    "for",
+    "i32",
+    "vertex",
+    "fragment",
+    "compute",
     "return"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "@fragment\nfn main() -> @location(0) vec4f {\n  return vec4f(0.35, 0.55, 0.93, 1.0);\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

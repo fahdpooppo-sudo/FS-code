@@ -1,40 +1,38 @@
 {
   "id": "actionscript",
-  "displayName": "ActionScript 3",
+  "displayName": "ActionScript",
   "extensions": [
     "as"
   ],
   "keywords": [
     "package",
     "import",
-    "public",
-    "private",
     "class",
     "interface",
+    "public",
+    "private",
     "function",
     "var",
     "const",
     "if",
     "else",
     "for",
-    "return"
+    "while",
+    "return",
+    "trace",
+    "void"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "trace(\"Hello, FS Code!\");"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

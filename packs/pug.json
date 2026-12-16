@@ -1,6 +1,6 @@
 {
   "id": "pug",
-  "displayName": "Pug / Jade",
+  "displayName": "Pug",
   "extensions": [
     "pug",
     "jade"
@@ -10,29 +10,28 @@
     "html",
     "head",
     "body",
+    "div",
+    "span",
+    "if",
+    "else",
+    "each",
+    "in",
     "block",
     "extends",
     "include",
-    "mixin",
-    "each",
-    "if",
-    "else"
+    "mixin"
   ],
   "lineComment": "//",
-  "blockCommentStart": null,
-  "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "doctype html\nhtml\n  body\n    h1 Hello FS Code"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

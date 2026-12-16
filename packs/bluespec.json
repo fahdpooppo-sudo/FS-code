@@ -1,0 +1,33 @@
+{
+  "id": "bluespec",
+  "displayName": "Bluespec (BSV)",
+  "extensions": [
+    "bsv"
+  ],
+  "keywords": [
+    "package",
+    "endpackage",
+    "import",
+    "module",
+    "endmodule",
+    "rule",
+    "endrule",
+    "method",
+    "endmethod",
+    "Action",
+    "Bit"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "package Hello;\nendpackage"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "postcss",
+  "displayName": "PostCSS",
+  "extensions": [
+    "pcss",
+    "postcss"
+  ],
+  "keywords": [
+    "import",
+    "custom-media",
+    "apply",
+    "layer",
+    "tailwind",
+    "color",
+    "display"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "@layer components {\n  .card { padding: 1rem; }\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

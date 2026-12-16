@@ -6,32 +6,29 @@
     "mak"
   ],
   "keywords": [
-    "PHONY",
     "all",
     "clean",
     "install",
+    "build",
     "test",
+    "PHONY",
     "ifeq",
-    "ifneq",
-    "ifdef",
     "else",
-    "endif"
+    "endif",
+    "export",
+    "include"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": ".PHONY: build\nbuild:\n\t@echo \"Building...\""
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

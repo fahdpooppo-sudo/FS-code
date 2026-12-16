@@ -1,0 +1,37 @@
+{
+  "id": "squirrel",
+  "displayName": "Squirrel",
+  "extensions": [
+    "nut"
+  ],
+  "keywords": [
+    "local",
+    "function",
+    "class",
+    "extends",
+    "if",
+    "else",
+    "for",
+    "foreach",
+    "while",
+    "switch",
+    "return",
+    "print",
+    "true",
+    "false",
+    "null"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "print(\"Hello, FS Code!\\n\");"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

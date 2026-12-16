@@ -13,26 +13,24 @@
     "opaque",
     "case",
     "if",
-    "else",
     "todo",
+    "panic",
+    "use",
+    "assert",
     "True",
     "False"
   ],
   "lineComment": "//",
-  "blockCommentStart": null,
-  "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "import gleam/io\npub fn main() {\n  io.println(\"Hello, FS Code!\")\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

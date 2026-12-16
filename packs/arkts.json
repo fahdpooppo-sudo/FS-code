@@ -1,0 +1,37 @@
+{
+  "id": "arkts",
+  "displayName": "ArkTS",
+  "extensions": [
+    "ets"
+  ],
+  "keywords": [
+    "import",
+    "export",
+    "struct",
+    "Component",
+    "Entry",
+    "State",
+    "Prop",
+    "Link",
+    "build",
+    "Column",
+    "Row",
+    "Text",
+    "Button",
+    "let",
+    "const"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "@Entry\n@Component\nstruct Index {\n  build() { Text(\"Hello, FS Code!\") }\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

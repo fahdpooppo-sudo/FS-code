@@ -14,7 +14,8 @@
     "then",
     "else",
     "import",
-    "builtins",
+    "pkgs",
+    "mkDerivation",
     "true",
     "false",
     "null"
@@ -22,19 +23,14 @@
   "lineComment": "#",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "{ pkgs ? import <nixpkgs> {} }:\npkgs.hello"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

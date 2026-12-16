@@ -11,20 +11,26 @@
     "end",
     "class",
     "module",
+    "include",
+    "extend",
+    "require",
     "if",
     "elsif",
     "else",
     "unless",
     "case",
     "when",
+    "for",
     "while",
     "until",
-    "for",
     "do",
-    "yield",
+    "begin",
+    "rescue",
+    "ensure",
     "return",
-    "require",
-    "include",
+    "yield",
+    "self",
+    "super",
     "true",
     "false",
     "nil",
@@ -33,19 +39,14 @@
   "lineComment": "#",
   "blockCommentStart": "=begin",
   "blockCommentEnd": "=end",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "def greet(name)\n  puts \"Hello, #{name}!\"\nend\ngreet(\"FS Code\")"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "ruby"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

@@ -6,7 +6,6 @@
   ],
   "keywords": [
     "if",
-    "then",
     "else",
     "unless",
     "for",
@@ -16,26 +15,24 @@
     "until",
     "class",
     "extends",
+    "switch",
+    "when",
     "return",
-    "true",
-    "false",
-    "null"
+    "try",
+    "catch",
+    "console"
   ],
   "lineComment": "#",
   "blockCommentStart": "###",
   "blockCommentEnd": "###",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "greet = (name) -> console.log \"Hello, #{name}!\"\ngreet \"FS Code\""
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

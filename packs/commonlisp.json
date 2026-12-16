@@ -1,0 +1,39 @@
+{
+  "id": "commonlisp",
+  "displayName": "Common Lisp",
+  "extensions": [
+    "lisp",
+    "lsp",
+    "cl"
+  ],
+  "keywords": [
+    "defun",
+    "defvar",
+    "defparameter",
+    "defmacro",
+    "let",
+    "lambda",
+    "if",
+    "cond",
+    "when",
+    "unless",
+    "loop",
+    "progn",
+    "format",
+    "t",
+    "nil"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": "#|",
+  "blockCommentEnd": "|#",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "(defun main ()\n  (format t \"Hello, FS Code!~%\"))"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

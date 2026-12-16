@@ -1,0 +1,35 @@
+{
+  "id": "fennel",
+  "displayName": "Fennel",
+  "extensions": [
+    "fnl"
+  ],
+  "keywords": [
+    "local",
+    "var",
+    "fn",
+    "lambda",
+    "let",
+    "if",
+    "when",
+    "match",
+    "each",
+    "for",
+    "while",
+    "macro",
+    "print"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "(fn greet [name]\n  (print (.. \"Hello, \" name)))\n(greet \"FS Code\")"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

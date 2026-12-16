@@ -1,0 +1,38 @@
+{
+  "id": "idris",
+  "displayName": "Idris",
+  "extensions": [
+    "idr",
+    "lidr"
+  ],
+  "keywords": [
+    "module",
+    "import",
+    "data",
+    "record",
+    "interface",
+    "implementation",
+    "where",
+    "let",
+    "in",
+    "case",
+    "of",
+    "do",
+    "main",
+    "IO",
+    "putStrLn"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "{-",
+  "blockCommentEnd": "-}",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "module Main\nmain : IO ()\nmain = putStrLn \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

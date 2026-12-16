@@ -1,0 +1,35 @@
+{
+  "id": "nemerle",
+  "displayName": "Nemerle",
+  "extensions": [
+    "n"
+  ],
+  "keywords": [
+    "using",
+    "namespace",
+    "module",
+    "class",
+    "def",
+    "mutable",
+    "if",
+    "else",
+    "match",
+    "for",
+    "foreach",
+    "while",
+    "WriteLine"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "System.Console.WriteLine(\"Hello, FS Code!\");"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

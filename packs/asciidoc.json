@@ -6,30 +6,25 @@
     "asciidoc"
   ],
   "keywords": [
+    "NOTE",
+    "TIP",
+    "IMPORTANT",
+    "WARNING",
     "include",
     "ifdef",
-    "ifndef",
-    "endif",
-    "source",
-    "note",
-    "tip",
-    "warning"
+    "endif"
   ],
   "lineComment": "//",
   "blockCommentStart": "////",
   "blockCommentEnd": "////",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "= FS Code\n\nOffline Android IDE."
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

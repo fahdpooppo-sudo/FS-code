@@ -1,0 +1,36 @@
+{
+  "id": "fantom",
+  "displayName": "Fantom",
+  "extensions": [
+    "fan"
+  ],
+  "keywords": [
+    "using",
+    "class",
+    "mixin",
+    "enum",
+    "Void",
+    "Int",
+    "Str",
+    "Bool",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "echo"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "class Hello {\n  static Void main() { echo(\"Hello, FS Code!\") }\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

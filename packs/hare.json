@@ -1,0 +1,41 @@
+{
+  "id": "hare",
+  "displayName": "Hare",
+  "extensions": [
+    "ha"
+  ],
+  "keywords": [
+    "use",
+    "fn",
+    "export",
+    "let",
+    "const",
+    "type",
+    "struct",
+    "enum",
+    "union",
+    "if",
+    "else",
+    "switch",
+    "match",
+    "for",
+    "return",
+    "defer",
+    "void",
+    "int",
+    "str"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "use fmt;\nexport fn main() void = {\n\tfmt::println(\"Hello, FS Code!\")!;\n};"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

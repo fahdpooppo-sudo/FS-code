@@ -1,0 +1,43 @@
+{
+  "id": "haxe",
+  "displayName": "Haxe",
+  "extensions": [
+    "hx",
+    "hxml"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "class",
+    "interface",
+    "enum",
+    "typedef",
+    "abstract",
+    "function",
+    "var",
+    "final",
+    "static",
+    "public",
+    "private",
+    "if",
+    "else",
+    "switch",
+    "for",
+    "while",
+    "return",
+    "trace"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "class Main {\n  static function main() {\n    trace(\"Hello, FS Code!\");\n  }\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

@@ -6,43 +6,44 @@
     "exs"
   ],
   "keywords": [
+    "defmodule",
     "def",
     "defp",
-    "defmodule",
     "defstruct",
     "do",
     "end",
     "if",
-    "unless",
     "else",
+    "unless",
     "case",
     "cond",
     "with",
+    "for",
     "fn",
     "alias",
     "import",
-    "use",
     "require",
+    "use",
+    "raise",
+    "try",
+    "rescue",
+    "after",
     "true",
     "false",
-    "nil"
+    "nil",
+    "IO"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "defmodule Main do\n  def run do\n    IO.puts(\"Hello, FS Code!\")\n  end\nend\nMain.run()"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "elixir"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

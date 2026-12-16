@@ -8,21 +8,30 @@
   "keywords": [
     "package",
     "import",
+    "object",
+    "class",
+    "trait",
+    "case",
     "def",
     "val",
     "var",
-    "class",
-    "object",
-    "trait",
-    "case",
-    "match",
     "if",
     "else",
+    "match",
     "for",
     "yield",
+    "while",
     "return",
+    "try",
+    "catch",
+    "finally",
     "extends",
     "with",
+    "override",
+    "sealed",
+    "implicit",
+    "given",
+    "using",
     "true",
     "false",
     "null"
@@ -30,20 +39,14 @@
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "object Main extends App {\n  println(\"Hello, FS Code!\")\n}"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "scala"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+  }
 }

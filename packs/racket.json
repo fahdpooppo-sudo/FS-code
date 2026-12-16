@@ -1,0 +1,35 @@
+{
+  "id": "racket",
+  "displayName": "Racket",
+  "extensions": [
+    "rkt"
+  ],
+  "keywords": [
+    "define",
+    "lambda",
+    "let",
+    "struct",
+    "match",
+    "cond",
+    "if",
+    "require",
+    "provide",
+    "displayln",
+    "module",
+    "for",
+    "in"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": "#|",
+  "blockCommentEnd": "|#",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "#lang racket\n(displayln \"Hello, FS Code!\")"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

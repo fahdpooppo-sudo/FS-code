@@ -13,26 +13,22 @@
     "switch",
     "case",
     "for",
+    "in",
     "while",
-    "echo",
     "return",
-    "exit"
+    "echo"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "function greet\n    echo \"Hello, FS Code!\"\nend"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

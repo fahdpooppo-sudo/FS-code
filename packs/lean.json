@@ -1,0 +1,39 @@
+{
+  "id": "lean",
+  "displayName": "Lean 4",
+  "extensions": [
+    "lean"
+  ],
+  "keywords": [
+    "import",
+    "namespace",
+    "def",
+    "theorem",
+    "lemma",
+    "structure",
+    "inductive",
+    "match",
+    "with",
+    "if",
+    "then",
+    "else",
+    "let",
+    "in",
+    "do",
+    "IO",
+    "println"
+  ],
+  "lineComment": "--",
+  "blockCommentStart": "/-",
+  "blockCommentEnd": "-/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "def main : IO Unit :=\n  IO.println \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

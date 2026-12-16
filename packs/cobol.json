@@ -10,37 +10,32 @@
     "IDENTIFICATION",
     "DIVISION",
     "PROGRAM-ID",
-    "ENVIRONMENT",
     "DATA",
     "WORKING-STORAGE",
     "SECTION",
     "PROCEDURE",
     "DISPLAY",
-    "ACCEPT",
+    "STOP",
+    "RUN",
     "MOVE",
     "ADD",
-    "PERFORM",
     "IF",
     "ELSE",
     "END-IF",
-    "STOP",
-    "RUN"
+    "PERFORM",
+    "VARYING"
   ],
-  "lineComment": "*>",
+  "lineComment": "*",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "IDENTIFICATION DIVISION.\nPROGRAM-ID. HELLO.\nPROCEDURE DIVISION.\n    DISPLAY \"Hello, FS Code!\".\n    STOP RUN."
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

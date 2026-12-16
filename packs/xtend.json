@@ -1,0 +1,36 @@
+{
+  "id": "xtend",
+  "displayName": "Xtend",
+  "extensions": [
+    "xtend"
+  ],
+  "keywords": [
+    "package",
+    "import",
+    "class",
+    "interface",
+    "def",
+    "override",
+    "val",
+    "var",
+    "if",
+    "else",
+    "for",
+    "switch",
+    "return",
+    "println"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "class Hello {\n  def static void main(String[] args) {\n    println(\"Hello, FS Code!\")\n  }\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

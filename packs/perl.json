@@ -7,39 +7,44 @@
     "t"
   ],
   "keywords": [
+    "use",
+    "strict",
+    "warnings",
     "my",
     "our",
     "local",
     "sub",
-    "use",
-    "package",
     "if",
     "elsif",
     "else",
     "unless",
+    "for",
     "foreach",
     "while",
+    "until",
     "return",
     "print",
     "say",
-    "undef"
+    "die",
+    "warn",
+    "package",
+    "require",
+    "defined",
+    "undef",
+    "scalar",
+    "shift"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "use strict;\nuse warnings;\nprint \"Hello, FS Code!\\n\";"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "perl"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

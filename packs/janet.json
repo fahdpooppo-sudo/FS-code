@@ -1,0 +1,39 @@
+{
+  "id": "janet",
+  "displayName": "Janet",
+  "extensions": [
+    "janet"
+  ],
+  "keywords": [
+    "def",
+    "var",
+    "defn",
+    "varfn",
+    "fn",
+    "let",
+    "if",
+    "cond",
+    "when",
+    "match",
+    "loop",
+    "each",
+    "while",
+    "print",
+    "true",
+    "false",
+    "nil"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "(defn main [&] (print \"Hello, FS Code!\"))"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

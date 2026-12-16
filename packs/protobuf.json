@@ -1,0 +1,40 @@
+{
+  "id": "protobuf",
+  "displayName": "Protocol Buffers",
+  "extensions": [
+    "proto"
+  ],
+  "keywords": [
+    "syntax",
+    "package",
+    "import",
+    "option",
+    "message",
+    "enum",
+    "service",
+    "rpc",
+    "returns",
+    "repeated",
+    "optional",
+    "oneof",
+    "map",
+    "string",
+    "int32",
+    "int64",
+    "bool",
+    "bytes"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "syntax = \"proto3\";\nmessage User {\n  string name = 1;\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

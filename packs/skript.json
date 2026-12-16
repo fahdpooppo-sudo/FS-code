@@ -1,0 +1,32 @@
+{
+  "id": "skript",
+  "displayName": "Skript",
+  "extensions": [
+    "sk"
+  ],
+  "keywords": [
+    "command",
+    "trigger",
+    "on",
+    "if",
+    "else",
+    "loop",
+    "send",
+    "set",
+    "wait",
+    "stop"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "command /hello:\n    trigger:\n        send \"Hello, FS Code!\" to player"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

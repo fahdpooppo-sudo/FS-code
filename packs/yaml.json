@@ -2,8 +2,8 @@
   "id": "yaml",
   "displayName": "YAML",
   "extensions": [
-    "yml",
-    "yaml"
+    "yaml",
+    "yml"
   ],
   "keywords": [
     "true",
@@ -17,18 +17,14 @@
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "name: fs-code\nversion: 1.4.0\nfeatures:\n  - offline\n  - themes"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

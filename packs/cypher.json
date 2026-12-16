@@ -2,12 +2,11 @@
   "id": "cypher",
   "displayName": "Cypher (Neo4j)",
   "extensions": [
-    "cyp",
-    "cypher"
+    "cypher",
+    "cql"
   ],
   "keywords": [
     "MATCH",
-    "OPTIONAL",
     "WHERE",
     "RETURN",
     "CREATE",
@@ -17,24 +16,21 @@
     "WITH",
     "ORDER",
     "BY",
-    "LIMIT"
+    "LIMIT",
+    "UNWIND",
+    "AS"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "MATCH (u:User)\nRETURN u.name LIMIT 10;"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

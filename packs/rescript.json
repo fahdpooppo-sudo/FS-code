@@ -1,0 +1,38 @@
+{
+  "id": "rescript",
+  "displayName": "ReScript",
+  "extensions": [
+    "res",
+    "resi"
+  ],
+  "keywords": [
+    "let",
+    "type",
+    "module",
+    "open",
+    "include",
+    "switch",
+    "if",
+    "else",
+    "for",
+    "to",
+    "while",
+    "async",
+    "await",
+    "Js",
+    "Console"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "Console.log(\"Hello, FS Code!\")"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

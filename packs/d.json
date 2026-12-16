@@ -1,0 +1,45 @@
+{
+  "id": "d",
+  "displayName": "D",
+  "extensions": [
+    "d",
+    "di"
+  ],
+  "keywords": [
+    "import",
+    "module",
+    "void",
+    "int",
+    "string",
+    "auto",
+    "const",
+    "immutable",
+    "struct",
+    "class",
+    "interface",
+    "enum",
+    "if",
+    "else",
+    "switch",
+    "for",
+    "foreach",
+    "while",
+    "return",
+    "try",
+    "catch",
+    "writeln"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "import std.stdio;\nvoid main() {\n    writeln(\"Hello, FS Code!\");\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

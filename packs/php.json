@@ -6,27 +6,31 @@
     "phtml"
   ],
   "keywords": [
+    "php",
     "echo",
     "print",
     "function",
     "class",
     "interface",
     "trait",
+    "namespace",
+    "use",
     "public",
     "private",
     "protected",
     "static",
-    "namespace",
-    "use",
-    "require",
-    "include",
     "if",
-    "else",
     "elseif",
+    "else",
+    "switch",
+    "for",
     "foreach",
     "while",
     "return",
+    "try",
+    "catch",
     "new",
+    "array",
     "true",
     "false",
     "null"
@@ -34,20 +38,14 @@
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "<?php\necho \"Hello, FS Code!\\n\";\n?>"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "php"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+  }
 }

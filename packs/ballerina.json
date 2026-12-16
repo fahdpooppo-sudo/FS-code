@@ -1,0 +1,37 @@
+{
+  "id": "ballerina",
+  "displayName": "Ballerina",
+  "extensions": [
+    "bal"
+  ],
+  "keywords": [
+    "import",
+    "function",
+    "public",
+    "service",
+    "resource",
+    "record",
+    "type",
+    "if",
+    "else",
+    "foreach",
+    "while",
+    "return",
+    "check",
+    "error",
+    "io"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "import ballerina/io;\npublic function main() {\n    io:println(\"Hello, FS Code!\");\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

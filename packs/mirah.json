@@ -1,0 +1,30 @@
+{
+  "id": "mirah",
+  "displayName": "Mirah",
+  "extensions": [
+    "mirah"
+  ],
+  "keywords": [
+    "import",
+    "class",
+    "def",
+    "if",
+    "else",
+    "while",
+    "return",
+    "puts"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "puts \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

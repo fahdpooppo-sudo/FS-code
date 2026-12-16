@@ -1,0 +1,29 @@
+{
+  "id": "nativescript",
+  "displayName": "NativeScript XML",
+  "extensions": [
+    "ns"
+  ],
+  "keywords": [
+    "Page",
+    "ActionBar",
+    "StackLayout",
+    "Label",
+    "Button",
+    "TextField",
+    "xmlns"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "<!--",
+  "blockCommentEnd": "-->",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "<Page><Label text=\"Hello, FS Code!\" /></Page>"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

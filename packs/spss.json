@@ -1,0 +1,33 @@
+{
+  "id": "spss",
+  "displayName": "SPSS Syntax",
+  "extensions": [
+    "sps"
+  ],
+  "keywords": [
+    "GET",
+    "FILE",
+    "COMPUTE",
+    "IF",
+    "EXECUTE",
+    "FREQUENCIES",
+    "DESCRIPTIVES",
+    "REGRESSION",
+    "SORT",
+    "CASES",
+    "BY"
+  ],
+  "lineComment": "*",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "PRINT /\"Hello, FS Code!\".\nEXECUTE."
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

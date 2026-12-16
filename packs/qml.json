@@ -1,40 +1,37 @@
 {
   "id": "qml",
-  "displayName": "Qt QML",
+  "displayName": "QML",
   "extensions": [
     "qml"
   ],
   "keywords": [
     "import",
-    "property",
-    "signal",
-    "function",
-    "readonly",
-    "alias",
     "Item",
     "Rectangle",
     "Text",
     "Column",
     "Row",
-    "true",
-    "false"
+    "Button",
+    "property",
+    "signal",
+    "function",
+    "id",
+    "anchors",
+    "width",
+    "height",
+    "color"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "import QtQuick 2.15\nText { text: \"Hello, FS Code!\" }"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

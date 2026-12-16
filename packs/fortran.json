@@ -5,16 +5,11 @@
     "f90",
     "f95",
     "f03",
-    "f08",
     "f"
   ],
   "keywords": [
     "program",
     "end",
-    "subroutine",
-    "function",
-    "module",
-    "use",
     "implicit",
     "none",
     "integer",
@@ -22,27 +17,29 @@
     "double",
     "character",
     "logical",
+    "subroutine",
+    "function",
+    "module",
+    "use",
     "if",
     "then",
     "else",
     "do",
-    "return"
+    "call",
+    "print",
+    "write"
   ],
   "lineComment": "!",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "program hello\n  implicit none\n  print *, \"Hello, FS Code!\"\nend program hello"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

@@ -1,0 +1,36 @@
+{
+  "id": "maxima",
+  "displayName": "Maxima",
+  "extensions": [
+    "mac",
+    "wxm"
+  ],
+  "keywords": [
+    "block",
+    "if",
+    "then",
+    "else",
+    "for",
+    "thru",
+    "do",
+    "while",
+    "integrate",
+    "diff",
+    "solve",
+    "plot2d",
+    "print"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "print(\"Hello, FS Code!\");"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

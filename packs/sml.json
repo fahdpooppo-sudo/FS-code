@@ -1,0 +1,39 @@
+{
+  "id": "sml",
+  "displayName": "Standard ML",
+  "extensions": [
+    "sml",
+    "sig"
+  ],
+  "keywords": [
+    "fun",
+    "val",
+    "let",
+    "in",
+    "end",
+    "datatype",
+    "type",
+    "structure",
+    "signature",
+    "open",
+    "case",
+    "of",
+    "if",
+    "then",
+    "else",
+    "fn"
+  ],
+  "lineComment": null,
+  "blockCommentStart": "(*",
+  "blockCommentEnd": "*)",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "val () = print \"Hello, FS Code!\\n\";"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

@@ -10,25 +10,29 @@
     "mut",
     "const",
     "static",
-    "pub",
     "struct",
     "enum",
     "impl",
     "trait",
-    "type",
-    "match",
+    "for",
+    "in",
+    "while",
+    "loop",
     "if",
     "else",
-    "for",
-    "loop",
-    "while",
+    "match",
     "return",
-    "use",
+    "pub",
     "mod",
+    "use",
     "crate",
+    "self",
+    "super",
     "async",
     "await",
-    "unsafe",
+    "move",
+    "ref",
+    "where",
     "true",
     "false"
   ],
@@ -37,27 +41,12 @@
   "blockCommentEnd": "*/",
   "snippets": [
     {
-      "label": "fn main",
-      "code": "fn main() {\n  println!(\"Hello FS Code\");\n}"
-    },
-    {
-      "label": "println!",
-      "code": "println!(\"{}\", );"
+      "label": "hello",
+      "code": "fn main() {\n    println!(\"Hello, FS Code!\");\n}"
     }
   ],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
   "execution": {
     "mode": "wandbox",
     "compilerKey": "rust"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+  }
 }

@@ -7,33 +7,32 @@
   "keywords": [
     "DATA",
     "SET",
-    "MERGE",
     "PROC",
     "RUN",
     "QUIT",
-    "WHERE",
     "IF",
     "THEN",
     "ELSE",
     "DO",
-    "END"
+    "END",
+    "WHERE",
+    "BY",
+    "VAR",
+    "PRINT",
+    "SORT",
+    "SQL"
   ],
   "lineComment": "*",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "data _null_;\n  put \"Hello, FS Code!\";\nrun;"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

@@ -1,0 +1,39 @@
+{
+  "id": "systemverilog",
+  "displayName": "SystemVerilog",
+  "extensions": [
+    "sv",
+    "svh"
+  ],
+  "keywords": [
+    "module",
+    "endmodule",
+    "interface",
+    "class",
+    "package",
+    "logic",
+    "bit",
+    "byte",
+    "always_ff",
+    "always_comb",
+    "begin",
+    "end",
+    "if",
+    "else",
+    "typedef",
+    "enum"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "module top;\n  initial $display(\"Hello, SystemVerilog!\");\nendmodule"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

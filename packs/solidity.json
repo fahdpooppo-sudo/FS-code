@@ -12,42 +12,32 @@
     "library",
     "struct",
     "enum",
-    "function",
-    "modifier",
-    "event",
-    "emit",
     "mapping",
     "address",
     "uint256",
-    "bytes32",
     "bool",
+    "string",
+    "function",
     "public",
     "external",
-    "internal",
-    "private",
     "view",
     "pure",
     "payable",
-    "returns",
-    "require",
-    "revert"
+    "event",
+    "emit",
+    "require"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\ncontract Hello {\n    string public msg = \"FS Code\";\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

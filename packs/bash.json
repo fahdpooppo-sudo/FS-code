@@ -1,6 +1,6 @@
 {
   "id": "bash",
-  "displayName": "Bash / Shell / Zsh",
+  "displayName": "Bash",
   "extensions": [
     "sh",
     "bash",
@@ -9,40 +9,46 @@
   "keywords": [
     "if",
     "then",
-    "else",
     "elif",
+    "else",
     "fi",
     "for",
     "in",
-    "while",
     "do",
     "done",
+    "while",
+    "until",
     "case",
     "esac",
     "function",
-    "echo",
-    "export",
-    "local",
     "return",
     "exit",
-    "source"
+    "export",
+    "local",
+    "readonly",
+    "echo",
+    "printf",
+    "read",
+    "cd",
+    "pwd",
+    "ls",
+    "grep",
+    "awk",
+    "sed",
+    "true",
+    "false"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "#!/usr/bin/env bash\nset -euo pipefail\necho \"Hello, FS Code!\""
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "bash"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

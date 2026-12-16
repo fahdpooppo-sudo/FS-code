@@ -17,28 +17,26 @@
     "elseif",
     "else",
     "for",
+    "in",
     "while",
     "return",
+    "try",
+    "catch",
+    "println",
     "true",
-    "false",
-    "nothing"
+    "false"
   ],
   "lineComment": "#",
   "blockCommentStart": "#=",
   "blockCommentEnd": "=#",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "function greet(name)\n    println(\"Hello, $name!\")\nend\ngreet(\"FS Code\")"
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "julia"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

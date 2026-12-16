@@ -1,42 +1,38 @@
 {
   "id": "hack",
-  "displayName": "Hack (HHVM)",
+  "displayName": "Hack",
   "extensions": [
     "hack",
-    "hhi"
+    "hh"
   ],
   "keywords": [
+    "namespace",
+    "use",
     "function",
     "class",
     "interface",
     "trait",
     "async",
     "await",
-    "public",
-    "private",
-    "protected",
     "vec",
     "dict",
+    "keyset",
     "if",
     "else",
-    "return"
+    "return",
+    "echo"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "<<__EntryPoint>>\nfunction main(): void {\n  echo \"Hello, FS Code!\\n\";\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

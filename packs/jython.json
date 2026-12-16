@@ -1,0 +1,32 @@
+{
+  "id": "jython",
+  "displayName": "Jython",
+  "extensions": [
+    "jy"
+  ],
+  "keywords": [
+    "from",
+    "import",
+    "def",
+    "class",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "print"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "from java.lang import System\nSystem.out.println(\"Hello, FS Code!\")"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

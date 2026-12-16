@@ -1,0 +1,33 @@
+{
+  "id": "cobra",
+  "displayName": "Cobra",
+  "extensions": [
+    "cobra"
+  ],
+  "keywords": [
+    "use",
+    "namespace",
+    "class",
+    "def",
+    "var",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "print"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "class Program\n    def main\n        print \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

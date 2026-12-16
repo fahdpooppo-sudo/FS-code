@@ -1,0 +1,42 @@
+{
+  "id": "llvm",
+  "displayName": "LLVM IR",
+  "extensions": [
+    "ll"
+  ],
+  "keywords": [
+    "define",
+    "declare",
+    "ret",
+    "br",
+    "call",
+    "load",
+    "store",
+    "alloca",
+    "getelementptr",
+    "icmp",
+    "add",
+    "sub",
+    "mul",
+    "i32",
+    "i64",
+    "i8",
+    "ptr",
+    "void",
+    "global",
+    "constant"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "define i32 @main() {\n  ret i32 0\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

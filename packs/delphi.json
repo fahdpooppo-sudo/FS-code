@@ -1,0 +1,42 @@
+{
+  "id": "delphi",
+  "displayName": "Delphi / Object Pascal",
+  "extensions": [
+    "dpr",
+    "dfm"
+  ],
+  "keywords": [
+    "unit",
+    "interface",
+    "implementation",
+    "uses",
+    "class",
+    "private",
+    "public",
+    "published",
+    "property",
+    "procedure",
+    "function",
+    "begin",
+    "end",
+    "try",
+    "except",
+    "finally",
+    "if",
+    "then",
+    "else"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "{",
+  "blockCommentEnd": "}",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "program App;\nbegin\n  WriteLn('Hello, FS Code!');\nend."
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

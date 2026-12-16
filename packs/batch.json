@@ -7,9 +7,8 @@
   ],
   "keywords": [
     "echo",
+    "off",
     "set",
-    "setlocal",
-    "endlocal",
     "if",
     "else",
     "for",
@@ -18,23 +17,20 @@
     "goto",
     "call",
     "exit",
-    "off"
+    "rem",
+    "pause"
   ],
-  "lineComment": "REM",
+  "lineComment": "REM ",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "@echo off\necho Hello, FS Code!"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

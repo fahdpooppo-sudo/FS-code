@@ -1,0 +1,35 @@
+{
+  "id": "pawn",
+  "displayName": "Pawn",
+  "extensions": [
+    "pwn",
+    "inc"
+  ],
+  "keywords": [
+    "public",
+    "stock",
+    "forward",
+    "native",
+    "new",
+    "enum",
+    "if",
+    "else",
+    "for",
+    "while",
+    "return",
+    "printf"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "main() {\n    printf(\"Hello, FS Code!\\n\");\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

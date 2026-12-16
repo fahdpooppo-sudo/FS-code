@@ -1,0 +1,31 @@
+{
+  "id": "ink",
+  "displayName": "ink! (Rust)",
+  "extensions": [
+    "ink"
+  ],
+  "keywords": [
+    "ink",
+    "contract",
+    "storage",
+    "constructor",
+    "message",
+    "pub",
+    "fn",
+    "self",
+    "Self"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "#[ink::contract]\nmod hello {}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

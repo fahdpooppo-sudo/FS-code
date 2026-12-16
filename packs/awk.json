@@ -2,7 +2,8 @@
   "id": "awk",
   "displayName": "AWK",
   "extensions": [
-    "awk"
+    "awk",
+    "gawk"
   ],
   "keywords": [
     "BEGIN",
@@ -10,30 +11,28 @@
     "if",
     "else",
     "for",
+    "in",
     "while",
     "do",
     "break",
     "continue",
     "return",
-    "function",
     "print",
-    "printf"
+    "printf",
+    "gsub",
+    "split"
   ],
   "lineComment": "#",
   "blockCommentStart": null,
   "blockCommentEnd": null,
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "BEGIN { print \"Hello, FS Code!\" }"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

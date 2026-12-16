@@ -7,32 +7,27 @@
   "keywords": [
     "script",
     "style",
-    "each",
+    "let",
+    "export",
     "if",
-    "else",
+    "each",
     "await",
     "then",
     "catch",
-    "let",
-    "const",
-    "export",
-    "import"
+    "onMount",
+    "derived"
   ],
-  "lineComment": "//",
+  "lineComment": null,
   "blockCommentStart": "<!--",
   "blockCommentEnd": "-->",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "<script>\n  let name = \"FS Code\";\n</script>\n<h1>Hello {name}!</h1>"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

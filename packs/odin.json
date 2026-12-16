@@ -11,14 +11,17 @@
     "struct",
     "enum",
     "union",
+    "bit_set",
+    "defer",
+    "when",
     "if",
     "else",
-    "for",
     "switch",
-    "case",
-    "defer",
+    "for",
+    "in",
     "return",
     "using",
+    "context",
     "true",
     "false",
     "nil"
@@ -26,19 +29,14 @@
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "package main\nimport \"core:fmt\"\nmain :: proc() {\n    fmt.println(\"Hello, FS Code!\")\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

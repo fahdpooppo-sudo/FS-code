@@ -1,0 +1,33 @@
+{
+  "id": "ansible",
+  "displayName": "Ansible Playbook",
+  "extensions": [
+    "ansible"
+  ],
+  "keywords": [
+    "hosts",
+    "tasks",
+    "name",
+    "vars",
+    "become",
+    "roles",
+    "handlers",
+    "notify",
+    "when",
+    "loop",
+    "register"
+  ],
+  "lineComment": "#",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "- hosts: all\n  tasks:\n    - debug:\n        msg: \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

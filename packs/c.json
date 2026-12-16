@@ -6,55 +6,48 @@
     "h"
   ],
   "keywords": [
+    "include",
+    "define",
+    "ifdef",
+    "endif",
     "int",
     "char",
     "float",
     "double",
     "void",
+    "long",
+    "short",
+    "unsigned",
     "struct",
     "union",
     "enum",
     "typedef",
-    "sizeof",
-    "static",
     "const",
-    "volatile",
+    "static",
     "extern",
     "if",
     "else",
+    "switch",
+    "case",
     "for",
     "while",
     "do",
-    "switch",
-    "case",
-    "return",
     "break",
     "continue",
-    "include",
-    "define"
+    "return",
+    "sizeof"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
   "snippets": [
     {
-      "label": "main()",
-      "code": "#include <stdio.h>\nint main() {\n  printf(\"Hello FS Code\\n\");\n  return 0;\n}"
+      "label": "hello",
+      "code": "#include <stdio.h>\n\nint main(void) {\n    printf(\"Hello, FS Code!\\n\");\n    return 0;\n}"
     }
   ],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
   "execution": {
     "mode": "wandbox",
     "compilerKey": "c"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+  }
 }

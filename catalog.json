@@ -1,57 +1,21 @@
 {
-  "version": 4,
-  "count": 135,
+  "version": "2.0.0",
+  "count": 200,
   "languages": [
     {
       "id": "python",
       "name": "Python",
-      "category": "Backend & General",
+      "category": "Scripting",
       "extensions": [
         "py",
         "pyw",
         "pyi"
       ],
       "file": "packs/python.json",
-      "size": "929 B",
+      "size": "0.8 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
-        "Execution"
-      ]
-    },
-    {
-      "id": "java",
-      "name": "Java",
-      "category": "Backend & General",
-      "extensions": [
-        "java",
-        "jsp"
-      ],
-      "file": "packs/java.json",
-      "size": "954 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics",
-        "Execution"
-      ]
-    },
-    {
-      "id": "kotlin",
-      "name": "Kotlin",
-      "category": "Mobile & UI",
-      "extensions": [
-        "kt",
-        "kts"
-      ],
-      "file": "packs/kotlin.json",
-      "size": "842 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
@@ -59,18 +23,18 @@
     {
       "id": "javascript",
       "name": "JavaScript",
-      "category": "Web & Frontend",
+      "category": "Web",
       "extensions": [
         "js",
         "mjs",
-        "cjs"
+        "cjs",
+        "jsx"
       ],
       "file": "packs/javascript.json",
-      "size": "731 B",
+      "size": "0.8 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
@@ -78,18 +42,18 @@
     {
       "id": "typescript",
       "name": "TypeScript",
-      "category": "Web & Frontend",
+      "category": "Web",
       "extensions": [
         "ts",
+        "tsx",
         "mts",
         "cts"
       ],
       "file": "packs/typescript.json",
-      "size": "729 B",
+      "size": "0.9 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
@@ -97,520 +61,83 @@
     {
       "id": "html",
       "name": "HTML",
-      "category": "Web & Frontend",
+      "category": "Web",
       "extensions": [
         "html",
-        "htm"
+        "htm",
+        "xhtml"
       ],
       "file": "packs/html.json",
-      "size": "820 B",
+      "size": "0.8 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
+        "Diagnostics",
         "Execution"
       ]
     },
     {
       "id": "css",
       "name": "CSS",
-      "category": "Web & Frontend",
+      "category": "Web",
       "extensions": [
         "css"
       ],
       "file": "packs/css.json",
-      "size": "632 B",
+      "size": "0.8 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
     },
     {
-      "id": "json",
-      "name": "JSON / JSON5 / JSONC",
-      "category": "Config & Data",
+      "id": "java",
+      "name": "Java",
+      "category": "JVM & .NET",
       "extensions": [
-        "json",
-        "json5",
-        "jsonc"
+        "java"
       ],
-      "file": "packs/json.json",
-      "size": "530 B",
+      "file": "packs/java.json",
+      "size": "0.8 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
     },
     {
-      "id": "markdown",
-      "name": "Markdown / MDX",
-      "category": "Docs & Markup",
+      "id": "kotlin",
+      "name": "Kotlin",
+      "category": "JVM & .NET",
       "extensions": [
-        "md",
-        "mdx",
-        "markdown"
+        "kt",
+        "kts"
       ],
-      "file": "packs/markdown.json",
-      "size": "425 B",
-      "tiers": [
-        "Syntax",
-        "Snippets"
-      ]
-    },
-    {
-      "id": "xml",
-      "name": "XML / XSD",
-      "category": "Config & Data",
-      "extensions": [
-        "xml",
-        "xsd",
-        "xsl"
-      ],
-      "file": "packs/xml.json",
-      "size": "523 B",
+      "file": "packs/kotlin.json",
+      "size": "0.8 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
-      ]
-    },
-    {
-      "id": "arduino",
-      "name": "Arduino (C/C++)",
-      "category": "Scientific & Hardware",
-      "extensions": [
-        "ino"
-      ],
-      "file": "packs/arduino.json",
-      "size": "666 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "processing",
-      "name": "Processing",
-      "category": "Game Dev & Shaders",
-      "extensions": [
-        "pde"
-      ],
-      "file": "packs/processing.json",
-      "size": "623 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "coffeescript",
-      "name": "CoffeeScript",
-      "category": "Web & Frontend",
-      "extensions": [
-        "coffee"
-      ],
-      "file": "packs/coffeescript.json",
-      "size": "607 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "pug",
-      "name": "Pug / Jade",
-      "category": "Web & Frontend",
-      "extensions": [
-        "pug",
-        "jade"
-      ],
-      "file": "packs/pug.json",
-      "size": "561 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "handlebars",
-      "name": "Handlebars",
-      "category": "Web & Frontend",
-      "extensions": [
-        "hbs",
-        "handlebars",
-        "mustache"
-      ],
-      "file": "packs/handlebars.json",
-      "size": "514 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "ejs",
-      "name": "EJS Templates",
-      "category": "Web & Frontend",
-      "extensions": [
-        "ejs"
-      ],
-      "file": "packs/ejs.json",
-      "size": "499 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "jinja",
-      "name": "Jinja2 / Twig",
-      "category": "Web & Frontend",
-      "extensions": [
-        "j2",
-        "jinja",
-        "jinja2",
-        "twig"
-      ],
-      "file": "packs/jinja.json",
-      "size": "581 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "abap",
-      "name": "SAP ABAP",
-      "category": "Backend & General",
-      "extensions": [
-        "abap"
-      ],
-      "file": "packs/abap.json",
-      "size": "595 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "apex",
-      "name": "Salesforce Apex",
-      "category": "Backend & General",
-      "extensions": [
-        "cls",
-        "trigger"
-      ],
-      "file": "packs/apex.json",
-      "size": "632 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "sas",
-      "name": "SAS",
-      "category": "Scientific & Hardware",
-      "extensions": [
-        "sas"
-      ],
-      "file": "packs/sas.json",
-      "size": "558 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "wolfram",
-      "name": "Wolfram",
-      "category": "Scientific & Hardware",
-      "extensions": [
-        "wl",
-        "wls",
-        "nb"
-      ],
-      "file": "packs/wolfram.json",
-      "size": "592 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "hack",
-      "name": "Hack (HHVM)",
-      "category": "Web & Frontend",
-      "extensions": [
-        "hack",
-        "hhi"
-      ],
-      "file": "packs/hack.json",
-      "size": "631 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "actionscript",
-      "name": "ActionScript 3",
-      "category": "Web & Frontend",
-      "extensions": [
-        "as"
-      ],
-      "file": "packs/actionscript.json",
-      "size": "614 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "coldfusion",
-      "name": "ColdFusion (CFML)",
-      "category": "Web & Frontend",
-      "extensions": [
-        "cfm",
-        "cfc"
-      ],
-      "file": "packs/coldfusion.json",
-      "size": "598 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "smalltalk",
-      "name": "Smalltalk",
-      "category": "Functional & Logic",
-      "extensions": [
-        "st"
-      ],
-      "file": "packs/smalltalk.json",
-      "size": "473 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "autohotkey",
-      "name": "AutoHotkey",
-      "category": "Shell & DevOps",
-      "extensions": [
-        "ahk"
-      ],
-      "file": "packs/autohotkey.json",
-      "size": "560 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "applescript",
-      "name": "AppleScript",
-      "category": "Shell & DevOps",
-      "extensions": [
-        "applescript",
-        "scpt"
-      ],
-      "file": "packs/applescript.json",
-      "size": "587 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "vala",
-      "name": "Vala",
-      "category": "Systems & Low-Level",
-      "extensions": [
-        "vala",
-        "vapi"
-      ],
-      "file": "packs/vala.json",
-      "size": "634 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "bicep",
-      "name": "Azure Bicep",
-      "category": "Config & Data",
-      "extensions": [
-        "bicep"
-      ],
-      "file": "packs/bicep.json",
-      "size": "591 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "elixir_phoenix",
-      "name": "Phoenix HEEx",
-      "category": "Web & Frontend",
-      "extensions": [
-        "heex"
-      ],
-      "file": "packs/elixir_phoenix.json",
-      "size": "507 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "nix_flake",
-      "name": "Nix Flake",
-      "category": "Shell & DevOps",
-      "extensions": [
-        "flake"
-      ],
-      "file": "packs/nix_flake.json",
-      "size": "506 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "nushell",
-      "name": "Nushell",
-      "category": "Shell & DevOps",
-      "extensions": [
-        "nu"
-      ],
-      "file": "packs/nushell.json",
-      "size": "548 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "typst",
-      "name": "Typst",
-      "category": "Docs & Markup",
-      "extensions": [
-        "typ"
-      ],
-      "file": "packs/typst.json",
-      "size": "557 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "surrealql",
-      "name": "SurrealQL",
-      "category": "Database & Query",
-      "extensions": [
-        "surql"
-      ],
-      "file": "packs/surrealql.json",
-      "size": "594 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "carbon_lang",
-      "name": "Carbon",
-      "category": "Systems & Low-Level",
-      "extensions": [
-        "carbon"
-      ],
-      "file": "packs/carbon_lang.json",
-      "size": "542 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "pony",
-      "name": "Pony",
-      "category": "Systems & Low-Level",
-      "extensions": [
-        "pony"
-      ],
-      "file": "packs/pony.json",
-      "size": "567 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
       ]
     },
     {
       "id": "c",
       "name": "C",
-      "category": "Systems & Low-Level",
+      "category": "Systems",
       "extensions": [
         "c",
         "h"
       ],
       "file": "packs/c.json",
-      "size": "923 B",
+      "size": "0.8 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
@@ -618,37 +145,37 @@
     {
       "id": "cpp",
       "name": "C++",
-      "category": "Systems & Low-Level",
+      "category": "Systems",
       "extensions": [
         "cpp",
-        "hpp",
         "cc",
         "cxx",
-        "hh"
+        "hpp",
+        "hh",
+        "hxx"
       ],
       "file": "packs/cpp.json",
-      "size": "1094 B",
+      "size": "0.9 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
     },
     {
-      "id": "rust",
-      "name": "Rust",
-      "category": "Systems & Low-Level",
+      "id": "csharp",
+      "name": "C#",
+      "category": "JVM & .NET",
       "extensions": [
-        "rs"
+        "cs",
+        "csx"
       ],
-      "file": "packs/rust.json",
-      "size": "943 B",
+      "file": "packs/csharp.json",
+      "size": "0.8 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
@@ -656,335 +183,48 @@
     {
       "id": "go",
       "name": "Go",
-      "category": "Systems & Low-Level",
+      "category": "Systems",
       "extensions": [
         "go"
       ],
       "file": "packs/go.json",
-      "size": "869 B",
+      "size": "0.7 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
     },
     {
-      "id": "zig",
-      "name": "Zig",
-      "category": "Systems & Low-Level",
+      "id": "rust",
+      "name": "Rust",
+      "category": "Systems",
       "extensions": [
-        "zig"
+        "rs"
       ],
-      "file": "packs/zig.json",
-      "size": "715 B",
+      "file": "packs/rust.json",
+      "size": "0.7 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
+        "Diagnostics",
         "Execution"
-      ]
-    },
-    {
-      "id": "vlang",
-      "name": "V",
-      "category": "Systems & Low-Level",
-      "extensions": [
-        "v"
-      ],
-      "file": "packs/vlang.json",
-      "size": "631 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "nim",
-      "name": "Nim",
-      "category": "Systems & Low-Level",
-      "extensions": [
-        "nim"
-      ],
-      "file": "packs/nim.json",
-      "size": "690 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Execution"
-      ]
-    },
-    {
-      "id": "dlang",
-      "name": "D",
-      "category": "Systems & Low-Level",
-      "extensions": [
-        "d"
-      ],
-      "file": "packs/dlang.json",
-      "size": "693 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "odin",
-      "name": "Odin",
-      "category": "Systems & Low-Level",
-      "extensions": [
-        "odin"
-      ],
-      "file": "packs/odin.json",
-      "size": "638 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "carbon",
-      "name": "Carbon",
-      "category": "Systems & Low-Level",
-      "extensions": [
-        "carbon"
-      ],
-      "file": "packs/carbon.json",
-      "size": "600 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "assembly",
-      "name": "Assembly (x86/ARM)",
-      "category": "Systems & Low-Level",
-      "extensions": [
-        "asm",
-        "s",
-        "S",
-        "nasm"
-      ],
-      "file": "packs/assembly.json",
-      "size": "709 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "wat",
-      "name": "WebAssembly Text",
-      "category": "Systems & Low-Level",
-      "extensions": [
-        "wat",
-        "wast"
-      ],
-      "file": "packs/wat.json",
-      "size": "631 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "scss",
-      "name": "SCSS",
-      "category": "Web & Frontend",
-      "extensions": [
-        "scss"
-      ],
-      "file": "packs/scss.json",
-      "size": "676 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "sass",
-      "name": "Sass",
-      "category": "Web & Frontend",
-      "extensions": [
-        "sass"
-      ],
-      "file": "packs/sass.json",
-      "size": "558 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "less",
-      "name": "Less",
-      "category": "Web & Frontend",
-      "extensions": [
-        "less"
-      ],
-      "file": "packs/less.json",
-      "size": "550 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "jsx",
-      "name": "React JSX",
-      "category": "Web & Frontend",
-      "extensions": [
-        "jsx"
-      ],
-      "file": "packs/jsx.json",
-      "size": "626 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "tsx",
-      "name": "React TSX",
-      "category": "Web & Frontend",
-      "extensions": [
-        "tsx"
-      ],
-      "file": "packs/tsx.json",
-      "size": "644 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "vue",
-      "name": "Vue SFC",
-      "category": "Web & Frontend",
-      "extensions": [
-        "vue"
-      ],
-      "file": "packs/vue.json",
-      "size": "592 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "svelte",
-      "name": "Svelte",
-      "category": "Web & Frontend",
-      "extensions": [
-        "svelte"
-      ],
-      "file": "packs/svelte.json",
-      "size": "564 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "astro",
-      "name": "Astro",
-      "category": "Web & Frontend",
-      "extensions": [
-        "astro"
-      ],
-      "file": "packs/astro.json",
-      "size": "500 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
       ]
     },
     {
       "id": "php",
       "name": "PHP",
-      "category": "Web & Frontend",
+      "category": "Web",
       "extensions": [
         "php",
         "phtml"
       ],
       "file": "packs/php.json",
-      "size": "784 B",
+      "size": "0.7 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
-        "Diagnostics",
-        "Execution"
-      ]
-    },
-    {
-      "id": "wasm",
-      "name": "WASM / WAT",
-      "category": "Web & Frontend",
-      "extensions": [
-        "wasm"
-      ],
-      "file": "packs/wasm.json",
-      "size": "478 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "svg",
-      "name": "SVG Vector",
-      "category": "Web & Frontend",
-      "extensions": [
-        "svg"
-      ],
-      "file": "packs/svg.json",
-      "size": "586 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "csharp",
-      "name": "C#",
-      "category": "Backend & General",
-      "extensions": [
-        "cs",
-        "csx"
-      ],
-      "file": "packs/csharp.json",
-      "size": "1075 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
@@ -992,494 +232,74 @@
     {
       "id": "ruby",
       "name": "Ruby",
-      "category": "Backend & General",
+      "category": "Scripting",
       "extensions": [
         "rb",
         "rake",
         "gemspec"
       ],
       "file": "packs/ruby.json",
-      "size": "732 B",
+      "size": "0.8 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
-        "Execution"
-      ]
-    },
-    {
-      "id": "perl",
-      "name": "Perl",
-      "category": "Backend & General",
-      "extensions": [
-        "pl",
-        "pm",
-        "t"
-      ],
-      "file": "packs/perl.json",
-      "size": "643 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Execution"
-      ]
-    },
-    {
-      "id": "lua",
-      "name": "Lua",
-      "category": "Backend & General",
-      "extensions": [
-        "lua"
-      ],
-      "file": "packs/lua.json",
-      "size": "670 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Execution"
-      ]
-    },
-    {
-      "id": "crystal",
-      "name": "Crystal",
-      "category": "Backend & General",
-      "extensions": [
-        "cr"
-      ],
-      "file": "packs/crystal.json",
-      "size": "672 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Execution"
-      ]
-    },
-    {
-      "id": "scala",
-      "name": "Scala",
-      "category": "Backend & General",
-      "extensions": [
-        "scala",
-        "sc"
-      ],
-      "file": "packs/scala.json",
-      "size": "712 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
     },
     {
-      "id": "groovy",
-      "name": "Groovy",
-      "category": "Backend & General",
-      "extensions": [
-        "groovy",
-        "gvy"
-      ],
-      "file": "packs/groovy.json",
-      "size": "644 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "vb",
-      "name": "Visual Basic .NET",
-      "category": "Backend & General",
-      "extensions": [
-        "vb",
-        "vbs"
-      ],
-      "file": "packs/vb.json",
-      "size": "665 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "pascal",
-      "name": "Pascal / Delphi",
-      "category": "Backend & General",
-      "extensions": [
-        "pas",
-        "pp",
-        "dpr"
-      ],
-      "file": "packs/pascal.json",
-      "size": "735 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Execution"
-      ]
-    },
-    {
-      "id": "ada",
-      "name": "Ada",
-      "category": "Backend & General",
-      "extensions": [
-        "adb",
-        "ads"
-      ],
-      "file": "packs/ada.json",
-      "size": "653 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "fortran",
-      "name": "Fortran",
-      "category": "Backend & General",
-      "extensions": [
-        "f90",
-        "f95",
-        "f03",
-        "f08",
-        "f"
-      ],
-      "file": "packs/fortran.json",
-      "size": "694 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "cobol",
-      "name": "COBOL",
-      "category": "Backend & General",
-      "extensions": [
-        "cob",
-        "cbl",
-        "cpy"
-      ],
-      "file": "packs/cobol.json",
-      "size": "695 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "tcl",
-      "name": "Tcl",
-      "category": "Backend & General",
-      "extensions": [
-        "tcl"
-      ],
-      "file": "packs/tcl.json",
-      "size": "565 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "awk",
-      "name": "AWK",
-      "category": "Backend & General",
-      "extensions": [
-        "awk"
-      ],
-      "file": "packs/awk.json",
-      "size": "566 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
       "id": "swift",
       "name": "Swift",
-      "category": "Mobile & UI",
+      "category": "Mobile",
       "extensions": [
         "swift"
       ],
       "file": "packs/swift.json",
-      "size": "757 B",
+      "size": "0.7 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
     },
     {
       "id": "dart",
-      "name": "Dart / Flutter",
-      "category": "Mobile & UI",
+      "name": "Dart",
+      "category": "Mobile",
       "extensions": [
         "dart"
       ],
       "file": "packs/dart.json",
-      "size": "783 B",
+      "size": "0.7 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics",
         "Execution"
       ]
     },
     {
-      "id": "objc",
-      "name": "Objective-C",
-      "category": "Mobile & UI",
+      "id": "sql",
+      "name": "SQL",
+      "category": "Database & Query",
       "extensions": [
-        "m",
-        "mm"
+        "sql",
+        "ddl",
+        "dml"
       ],
-      "file": "packs/objc.json",
-      "size": "668 B",
+      "file": "packs/sql.json",
+      "size": "0.8 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "qml",
-      "name": "Qt QML",
-      "category": "Mobile & UI",
-      "extensions": [
-        "qml"
-      ],
-      "file": "packs/qml.json",
-      "size": "603 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "haskell",
-      "name": "Haskell",
-      "category": "Functional & Logic",
-      "extensions": [
-        "hs",
-        "lhs"
-      ],
-      "file": "packs/haskell.json",
-      "size": "699 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
+        "Diagnostics",
         "Execution"
-      ]
-    },
-    {
-      "id": "elixir",
-      "name": "Elixir",
-      "category": "Functional & Logic",
-      "extensions": [
-        "ex",
-        "exs"
-      ],
-      "file": "packs/elixir.json",
-      "size": "691 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Execution"
-      ]
-    },
-    {
-      "id": "erlang",
-      "name": "Erlang",
-      "category": "Functional & Logic",
-      "extensions": [
-        "erl",
-        "hrl"
-      ],
-      "file": "packs/erlang.json",
-      "size": "606 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "fsharp",
-      "name": "F#",
-      "category": "Functional & Logic",
-      "extensions": [
-        "fs",
-        "fsx",
-        "fsi"
-      ],
-      "file": "packs/fsharp.json",
-      "size": "656 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "ocaml",
-      "name": "OCaml",
-      "category": "Functional & Logic",
-      "extensions": [
-        "ml",
-        "mli"
-      ],
-      "file": "packs/ocaml.json",
-      "size": "621 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "clojure",
-      "name": "Clojure",
-      "category": "Functional & Logic",
-      "extensions": [
-        "clj",
-        "cljs",
-        "cljc",
-        "edn"
-      ],
-      "file": "packs/clojure.json",
-      "size": "647 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "lisp",
-      "name": "Common Lisp",
-      "category": "Functional & Logic",
-      "extensions": [
-        "lisp",
-        "lsp",
-        "cl"
-      ],
-      "file": "packs/lisp.json",
-      "size": "629 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "scheme",
-      "name": "Scheme / Racket",
-      "category": "Functional & Logic",
-      "extensions": [
-        "scm",
-        "ss",
-        "rkt"
-      ],
-      "file": "packs/scheme.json",
-      "size": "612 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "elm",
-      "name": "Elm",
-      "category": "Functional & Logic",
-      "extensions": [
-        "elm"
-      ],
-      "file": "packs/elm.json",
-      "size": "557 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "purescript",
-      "name": "PureScript",
-      "category": "Functional & Logic",
-      "extensions": [
-        "purs"
-      ],
-      "file": "packs/purescript.json",
-      "size": "612 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "prolog",
-      "name": "Prolog",
-      "category": "Functional & Logic",
-      "extensions": [
-        "pro",
-        "plg",
-        "P"
-      ],
-      "file": "packs/prolog.json",
-      "size": "568 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "reason",
-      "name": "ReasonML / ReScript",
-      "category": "Functional & Logic",
-      "extensions": [
-        "re",
-        "rei",
-        "res",
-        "resi"
-      ],
-      "file": "packs/reason.json",
-      "size": "593 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
       ]
     },
     {
       "id": "bash",
-      "name": "Bash / Shell / Zsh",
+      "name": "Bash",
       "category": "Shell & DevOps",
       "extensions": [
         "sh",
@@ -1487,27 +307,115 @@
         "zsh"
       ],
       "file": "packs/bash.json",
-      "size": "693 B",
+      "size": "0.7 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
+        "Diagnostics",
         "Execution"
       ]
     },
     {
-      "id": "fish",
-      "name": "Fish Shell",
-      "category": "Shell & DevOps",
+      "id": "lua",
+      "name": "Lua",
+      "category": "Scripting",
       "extensions": [
-        "fish"
+        "lua"
       ],
-      "file": "packs/fish.json",
-      "size": "557 B",
+      "file": "packs/lua.json",
+      "size": "0.7 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "category": "Scientific & Math",
+      "extensions": [
+        "r",
+        "R",
+        "rmd"
+      ],
+      "file": "packs/r.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "category": "Scripting",
+      "extensions": [
+        "pl",
+        "pm",
+        "t"
+      ],
+      "file": "packs/perl.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "scala",
+      "name": "Scala",
+      "category": "JVM & .NET",
+      "extensions": [
+        "scala",
+        "sc"
+      ],
+      "file": "packs/scala.json",
+      "size": "0.8 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "haskell",
+      "name": "Haskell",
+      "category": "Functional",
+      "extensions": [
+        "hs",
+        "lhs"
+      ],
+      "file": "packs/haskell.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "category": "Functional",
+      "extensions": [
+        "ex",
+        "exs"
+      ],
+      "file": "packs/elixir.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics",
+        "Execution"
       ]
     },
     {
@@ -1520,27 +428,176 @@
         "psd1"
       ],
       "file": "packs/powershell.json",
-      "size": "627 B",
+      "size": "0.7 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
       ]
     },
     {
-      "id": "batch",
-      "name": "Windows Batch",
-      "category": "Shell & DevOps",
+      "id": "json",
+      "name": "JSON",
+      "category": "Data & Config",
       "extensions": [
-        "bat",
-        "cmd"
+        "json",
+        "jsonc",
+        "json5"
       ],
-      "file": "packs/batch.json",
-      "size": "580 B",
+      "file": "packs/json.json",
+      "size": "0.4 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "yaml",
+      "name": "YAML",
+      "category": "Data & Config",
+      "extensions": [
+        "yaml",
+        "yml"
+      ],
+      "file": "packs/yaml.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "toml",
+      "name": "TOML",
+      "category": "Data & Config",
+      "extensions": [
+        "toml"
+      ],
+      "file": "packs/toml.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "xml",
+      "name": "XML",
+      "category": "Data & Config",
+      "extensions": [
+        "xml",
+        "xsd",
+        "xsl",
+        "xslt"
+      ],
+      "file": "packs/xml.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "markdown",
+      "name": "Markdown",
+      "category": "Data & Config",
+      "extensions": [
+        "md",
+        "markdown",
+        "mdx"
+      ],
+      "file": "packs/markdown.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "ini",
+      "name": "INI",
+      "category": "Data & Config",
+      "extensions": [
+        "ini",
+        "cfg",
+        "conf"
+      ],
+      "file": "packs/ini.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "env",
+      "name": "DotEnv",
+      "category": "Data & Config",
+      "extensions": [
+        "env"
+      ],
+      "file": "packs/env.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "csv",
+      "name": "CSV",
+      "category": "Data & Config",
+      "extensions": [
+        "csv",
+        "tsv"
+      ],
+      "file": "packs/csv.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "graphql",
+      "name": "GraphQL",
+      "category": "Data & Config",
+      "extensions": [
+        "graphql",
+        "gql"
+      ],
+      "file": "packs/graphql.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "protobuf",
+      "name": "Protocol Buffers",
+      "category": "Data & Config",
+      "extensions": [
+        "proto"
+      ],
+      "file": "packs/protobuf.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
       ]
     },
     {
@@ -1551,11 +608,43 @@
         "dockerfile"
       ],
       "file": "packs/dockerfile.json",
-      "size": "586 B",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform HCL",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "tf",
+        "tfvars",
+        "hcl"
+      ],
+      "file": "packs/terraform.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "nix"
+      ],
+      "file": "packs/nix.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
       ]
     },
     {
@@ -1567,11 +656,11 @@
         "mak"
       ],
       "file": "packs/makefile.json",
-      "size": "547 B",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
       ]
     },
     {
@@ -1582,126 +671,1451 @@
         "cmake"
       ],
       "file": "packs/cmake.json",
-      "size": "603 B",
+      "size": "0.6 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
       ]
     },
     {
       "id": "gradle",
       "name": "Gradle Groovy",
-      "category": "Shell & DevOps",
+      "category": "JVM & .NET",
       "extensions": [
         "gradle"
       ],
       "file": "packs/gradle.json",
-      "size": "590 B",
+      "size": "0.6 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics"
       ]
     },
     {
-      "id": "bazel",
-      "name": "Bazel / Starlark",
-      "category": "Shell & DevOps",
+      "id": "properties",
+      "name": "Properties",
+      "category": "Data & Config",
       "extensions": [
-        "bzl",
-        "bazel"
+        "properties"
       ],
-      "file": "packs/bazel.json",
-      "size": "585 B",
+      "file": "packs/properties.json",
+      "size": "0.4 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
       ]
     },
     {
-      "id": "nginx",
-      "name": "Nginx Config",
-      "category": "Shell & DevOps",
+      "id": "asciidoc",
+      "name": "AsciiDoc",
+      "category": "Data & Config",
       "extensions": [
-        "nginx",
-        "conf"
+        "adoc",
+        "asciidoc"
       ],
-      "file": "packs/nginx.json",
-      "size": "573 B",
+      "file": "packs/asciidoc.json",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
       ]
     },
     {
-      "id": "sql",
-      "name": "SQL",
-      "category": "Database & Query",
+      "id": "rst",
+      "name": "reStructuredText",
+      "category": "Data & Config",
       "extensions": [
-        "sql"
+        "rst"
       ],
-      "file": "packs/sql.json",
-      "size": "924 B",
+      "file": "packs/rst.json",
+      "size": "0.4 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "latex",
+      "name": "LaTeX",
+      "category": "Scientific & Math",
+      "extensions": [
+        "tex",
+        "sty",
+        "cls",
+        "bib"
+      ],
+      "file": "packs/latex.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "scss",
+      "name": "SCSS",
+      "category": "Web",
+      "extensions": [
+        "scss"
+      ],
+      "file": "packs/scss.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "sass",
+      "name": "Sass",
+      "category": "Web",
+      "extensions": [
+        "sass"
+      ],
+      "file": "packs/sass.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "less",
+      "name": "Less",
+      "category": "Web",
+      "extensions": [
+        "less"
+      ],
+      "file": "packs/less.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "svg",
+      "name": "SVG",
+      "category": "Web",
+      "extensions": [
+        "svg"
+      ],
+      "file": "packs/svg.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
         "Diagnostics",
         "Execution"
       ]
     },
     {
-      "id": "plsql",
-      "name": "Oracle PL/SQL",
-      "category": "Database & Query",
+      "id": "pug",
+      "name": "Pug",
+      "category": "Web",
       "extensions": [
-        "pls",
-        "plb",
-        "pck"
+        "pug",
+        "jade"
       ],
-      "file": "packs/plsql.json",
-      "size": "680 B",
+      "file": "packs/pug.json",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics"
       ]
     },
     {
-      "id": "tsql",
-      "name": "T-SQL (SQL Server)",
-      "category": "Database & Query",
+      "id": "zig",
+      "name": "Zig",
+      "category": "Systems",
       "extensions": [
-        "tsql"
+        "zig"
       ],
-      "file": "packs/tsql.json",
-      "size": "627 B",
+      "file": "packs/zig.json",
+      "size": "0.7 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "category": "Systems",
+      "extensions": [
+        "nim",
+        "nims"
+      ],
+      "file": "packs/nim.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal",
+      "category": "Systems",
+      "extensions": [
+        "cr"
+      ],
+      "file": "packs/crystal.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "d",
+      "name": "D",
+      "category": "Systems",
+      "extensions": [
+        "d",
+        "di"
+      ],
+      "file": "packs/d.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
         "Diagnostics"
       ]
     },
     {
-      "id": "graphql",
-      "name": "GraphQL",
-      "category": "Database & Query",
+      "id": "v",
+      "name": "V",
+      "category": "Systems",
       "extensions": [
-        "graphql",
-        "gql"
+        "v",
+        "vsh"
       ],
-      "file": "packs/graphql.json",
-      "size": "601 B",
+      "file": "packs/v.json",
+      "size": "0.6 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "odin",
+      "name": "Odin",
+      "category": "Systems",
+      "extensions": [
+        "odin"
+      ],
+      "file": "packs/odin.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "ada",
+      "name": "Ada",
+      "category": "Systems",
+      "extensions": [
+        "adb",
+        "ads"
+      ],
+      "file": "packs/ada.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "pascal",
+      "name": "Pascal",
+      "category": "Systems",
+      "extensions": [
+        "pas",
+        "pp",
+        "lpr"
+      ],
+      "file": "packs/pascal.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics",
+        "Execution"
+      ]
+    },
+    {
+      "id": "delphi",
+      "name": "Delphi / Object Pascal",
+      "category": "Systems",
+      "extensions": [
+        "dpr",
+        "dfm"
+      ],
+      "file": "packs/delphi.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "fortran",
+      "name": "Fortran",
+      "category": "Scientific & Math",
+      "extensions": [
+        "f90",
+        "f95",
+        "f03",
+        "f"
+      ],
+      "file": "packs/fortran.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "cobol",
+      "name": "COBOL",
+      "category": "Systems",
+      "extensions": [
+        "cob",
+        "cbl",
+        "cpy"
+      ],
+      "file": "packs/cobol.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly (x86/ARM)",
+      "category": "Systems",
+      "extensions": [
+        "asm",
+        "s",
+        "S"
+      ],
+      "file": "packs/assembly.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "nasm",
+      "name": "NASM Assembly",
+      "category": "Systems",
+      "extensions": [
+        "nasm"
+      ],
+      "file": "packs/nasm.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "llvm",
+      "name": "LLVM IR",
+      "category": "Systems",
+      "extensions": [
+        "ll"
+      ],
+      "file": "packs/llvm.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "wat",
+      "name": "WebAssembly Text",
+      "category": "Systems",
+      "extensions": [
+        "wat",
+        "wast"
+      ],
+      "file": "packs/wat.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "cython",
+      "name": "Cython",
+      "category": "Systems",
+      "extensions": [
+        "pyx",
+        "pxd",
+        "pxi"
+      ],
+      "file": "packs/cython.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "vala",
+      "name": "Vala",
+      "category": "Systems",
+      "extensions": [
+        "vala",
+        "vapi"
+      ],
+      "file": "packs/vala.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "genie",
+      "name": "Genie",
+      "category": "Systems",
+      "extensions": [
+        "gs"
+      ],
+      "file": "packs/genie.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "carbon",
+      "name": "Carbon",
+      "category": "Systems",
+      "extensions": [
+        "carbon"
+      ],
+      "file": "packs/carbon.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "mojo",
+      "name": "Mojo",
+      "category": "Systems",
+      "extensions": [
+        "mojo",
+        "🔥"
+      ],
+      "file": "packs/mojo.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "hare",
+      "name": "Hare",
+      "category": "Systems",
+      "extensions": [
+        "ha"
+      ],
+      "file": "packs/hare.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "jai",
+      "name": "Jai",
+      "category": "Systems",
+      "extensions": [
+        "jai"
+      ],
+      "file": "packs/jai.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "c3",
+      "name": "C3",
+      "category": "Systems",
+      "extensions": [
+        "c3",
+        "c3i"
+      ],
+      "file": "packs/c3.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "objectivec",
+      "name": "Objective-C",
+      "category": "Mobile",
+      "extensions": [
+        "m",
+        "mm"
+      ],
+      "file": "packs/objectivec.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "fortran77",
+      "name": "Fortran 77",
+      "category": "Scientific & Math",
+      "extensions": [
+        "f77",
+        "for"
+      ],
+      "file": "packs/fortran77.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "erlang",
+      "name": "Erlang",
+      "category": "Functional",
+      "extensions": [
+        "erl",
+        "hrl"
+      ],
+      "file": "packs/erlang.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "ocaml",
+      "name": "OCaml",
+      "category": "Functional",
+      "extensions": [
+        "ml",
+        "mli"
+      ],
+      "file": "packs/ocaml.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "fsharp",
+      "name": "F#",
+      "category": "Functional",
+      "extensions": [
+        "fs",
+        "fsx",
+        "fsi"
+      ],
+      "file": "packs/fsharp.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "category": "Functional",
+      "extensions": [
+        "clj",
+        "cljs",
+        "cljc",
+        "edn"
+      ],
+      "file": "packs/clojure.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "commonlisp",
+      "name": "Common Lisp",
+      "category": "Functional",
+      "extensions": [
+        "lisp",
+        "lsp",
+        "cl"
+      ],
+      "file": "packs/commonlisp.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "scheme",
+      "name": "Scheme",
+      "category": "Functional",
+      "extensions": [
+        "scm",
+        "ss"
+      ],
+      "file": "packs/scheme.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "racket",
+      "name": "Racket",
+      "category": "Functional",
+      "extensions": [
+        "rkt"
+      ],
+      "file": "packs/racket.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "elm",
+      "name": "Elm",
+      "category": "Functional",
+      "extensions": [
+        "elm"
+      ],
+      "file": "packs/elm.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "purescript",
+      "name": "PureScript",
+      "category": "Functional",
+      "extensions": [
+        "purs"
+      ],
+      "file": "packs/purescript.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "idris",
+      "name": "Idris",
+      "category": "Functional",
+      "extensions": [
+        "idr",
+        "lidr"
+      ],
+      "file": "packs/idris.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "agda",
+      "name": "Agda",
+      "category": "Functional",
+      "extensions": [
+        "agda",
+        "lagda"
+      ],
+      "file": "packs/agda.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "coq",
+      "name": "Coq / Rocq",
+      "category": "Functional",
+      "extensions": [
+        "v",
+        "coq"
+      ],
+      "file": "packs/coq.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "lean",
+      "name": "Lean 4",
+      "category": "Functional",
+      "extensions": [
+        "lean"
+      ],
+      "file": "packs/lean.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "sml",
+      "name": "Standard ML",
+      "category": "Functional",
+      "extensions": [
+        "sml",
+        "sig"
+      ],
+      "file": "packs/sml.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "gleam",
+      "name": "Gleam",
+      "category": "Functional",
+      "extensions": [
+        "gleam"
+      ],
+      "file": "packs/gleam.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "roc",
+      "name": "Roc",
+      "category": "Functional",
+      "extensions": [
+        "roc"
+      ],
+      "file": "packs/roc.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "unison",
+      "name": "Unison",
+      "category": "Functional",
+      "extensions": [
+        "u"
+      ],
+      "file": "packs/unison.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "koka",
+      "name": "Koka",
+      "category": "Functional",
+      "extensions": [
+        "kk"
+      ],
+      "file": "packs/koka.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "rescript",
+      "name": "ReScript",
+      "category": "Functional",
+      "extensions": [
+        "res",
+        "resi"
+      ],
+      "file": "packs/rescript.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "reason",
+      "name": "ReasonML",
+      "category": "Functional",
+      "extensions": [
+        "re",
+        "rei"
+      ],
+      "file": "packs/reason.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "fennel",
+      "name": "Fennel",
+      "category": "Functional",
+      "extensions": [
+        "fnl"
+      ],
+      "file": "packs/fennel.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "hy",
+      "name": "Hy",
+      "category": "Functional",
+      "extensions": [
+        "hy"
+      ],
+      "file": "packs/hy.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "janet",
+      "name": "Janet",
+      "category": "Functional",
+      "extensions": [
+        "janet"
+      ],
+      "file": "packs/janet.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "raku",
+      "name": "Raku",
+      "category": "Scripting",
+      "extensions": [
+        "raku",
+        "rakumod",
+        "p6"
+      ],
+      "file": "packs/raku.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "tcl",
+      "name": "Tcl",
+      "category": "Scripting",
+      "extensions": [
+        "tcl",
+        "tk"
+      ],
+      "file": "packs/tcl.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "groovy",
+      "name": "Groovy",
+      "category": "JVM & .NET",
+      "extensions": [
+        "groovy",
+        "gvy"
+      ],
+      "file": "packs/groovy.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "vbnet",
+      "name": "Visual Basic .NET",
+      "category": "JVM & .NET",
+      "extensions": [
+        "vb"
+      ],
+      "file": "packs/vbnet.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "ceylon",
+      "name": "Ceylon",
+      "category": "JVM & .NET",
+      "extensions": [
+        "ceylon"
+      ],
+      "file": "packs/ceylon.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "xtend",
+      "name": "Xtend",
+      "category": "JVM & .NET",
+      "extensions": [
+        "xtend"
+      ],
+      "file": "packs/xtend.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "gosu",
+      "name": "Gosu",
+      "category": "JVM & .NET",
+      "extensions": [
+        "gs",
+        "gsp"
+      ],
+      "file": "packs/gosu.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "actionscript",
+      "name": "ActionScript",
+      "category": "Web",
+      "extensions": [
+        "as"
+      ],
+      "file": "packs/actionscript.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "haxe",
+      "name": "Haxe",
+      "category": "Mobile",
+      "extensions": [
+        "hx",
+        "hxml"
+      ],
+      "file": "packs/haxe.json",
+      "size": "0.7 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "qml",
+      "name": "QML",
+      "category": "Mobile",
+      "extensions": [
+        "qml"
+      ],
+      "file": "packs/qml.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "arkts",
+      "name": "ArkTS",
+      "category": "Mobile",
+      "extensions": [
+        "ets"
+      ],
+      "file": "packs/arkts.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "nativescript",
+      "name": "NativeScript XML",
+      "category": "Mobile",
+      "extensions": [
+        "ns"
+      ],
+      "file": "packs/nativescript.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "fantom",
+      "name": "Fantom",
+      "category": "JVM & .NET",
+      "extensions": [
+        "fan"
+      ],
+      "file": "packs/fantom.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "boo",
+      "name": "Boo",
+      "category": "JVM & .NET",
+      "extensions": [
+        "boo"
+      ],
+      "file": "packs/boo.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "cobra",
+      "name": "Cobra",
+      "category": "JVM & .NET",
+      "extensions": [
+        "cobra"
+      ],
+      "file": "packs/cobra.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "nemerle",
+      "name": "Nemerle",
+      "category": "JVM & .NET",
+      "extensions": [
+        "n"
+      ],
+      "file": "packs/nemerle.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "mirah",
+      "name": "Mirah",
+      "category": "JVM & .NET",
+      "extensions": [
+        "mirah"
+      ],
+      "file": "packs/mirah.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "frege",
+      "name": "Frege",
+      "category": "JVM & .NET",
+      "extensions": [
+        "fr"
+      ],
+      "file": "packs/frege.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "jython",
+      "name": "Jython",
+      "category": "JVM & .NET",
+      "extensions": [
+        "jy"
+      ],
+      "file": "packs/jython.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "ballerina",
+      "name": "Ballerina",
+      "category": "Web",
+      "extensions": [
+        "bal"
+      ],
+      "file": "packs/ballerina.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "hack",
+      "name": "Hack",
+      "category": "Web",
+      "extensions": [
+        "hack",
+        "hh"
+      ],
+      "file": "packs/hack.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "coffeescript",
+      "name": "CoffeeScript",
+      "category": "Web",
+      "extensions": [
+        "coffee"
+      ],
+      "file": "packs/coffeescript.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "vue",
+      "name": "Vue SFC",
+      "category": "Web",
+      "extensions": [
+        "vue"
+      ],
+      "file": "packs/vue.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "category": "Web",
+      "extensions": [
+        "svelte"
+      ],
+      "file": "packs/svelte.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "astro",
+      "name": "Astro",
+      "category": "Web",
+      "extensions": [
+        "astro"
+      ],
+      "file": "packs/astro.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "handlebars",
+      "name": "Handlebars",
+      "category": "Web",
+      "extensions": [
+        "hbs",
+        "handlebars"
+      ],
+      "file": "packs/handlebars.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "ejs",
+      "name": "EJS",
+      "category": "Web",
+      "extensions": [
+        "ejs"
+      ],
+      "file": "packs/ejs.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "jinja2",
+      "name": "Jinja2",
+      "category": "Web",
+      "extensions": [
+        "j2",
+        "jinja",
+        "jinja2"
+      ],
+      "file": "packs/jinja2.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "blade",
+      "name": "Laravel Blade",
+      "category": "Web",
+      "extensions": [
+        "blade.php"
+      ],
+      "file": "packs/blade.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "twig",
+      "name": "Twig",
+      "category": "Web",
+      "extensions": [
+        "twig"
+      ],
+      "file": "packs/twig.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "liquid",
+      "name": "Liquid",
+      "category": "Web",
+      "extensions": [
+        "liquid"
+      ],
+      "file": "packs/liquid.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "razor",
+      "name": "ASP.NET Razor",
+      "category": "Web",
+      "extensions": [
+        "cshtml",
+        "razor"
+      ],
+      "file": "packs/razor.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "stylus",
+      "name": "Stylus",
+      "category": "Web",
+      "extensions": [
+        "styl"
+      ],
+      "file": "packs/stylus.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "postcss",
+      "name": "PostCSS",
+      "category": "Web",
+      "extensions": [
+        "pcss",
+        "postcss"
+      ],
+      "file": "packs/postcss.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
       ]
     },
     {
@@ -1712,11 +2126,27 @@
         "prisma"
       ],
       "file": "packs/prisma.json",
-      "size": "570 B",
+      "size": "0.6 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "cypher",
+      "name": "Cypher (Neo4j)",
+      "category": "Database & Query",
+      "extensions": [
+        "cypher",
+        "cql"
+      ],
+      "file": "packs/cypher.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
       ]
     },
     {
@@ -1728,500 +2158,1023 @@
         "sparql"
       ],
       "file": "packs/sparql.json",
-      "size": "567 B",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
       ]
     },
     {
-      "id": "cypher",
-      "name": "Cypher (Neo4j)",
+      "id": "plsql",
+      "name": "PL/SQL",
       "category": "Database & Query",
       "extensions": [
-        "cyp",
-        "cypher"
+        "pls",
+        "plsql",
+        "pck"
       ],
-      "file": "packs/cypher.json",
-      "size": "604 B",
+      "file": "packs/plsql.json",
+      "size": "0.6 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics"
       ]
     },
     {
-      "id": "yaml",
-      "name": "YAML",
-      "category": "Config & Data",
+      "id": "tsql",
+      "name": "T-SQL",
+      "category": "Database & Query",
       "extensions": [
-        "yml",
-        "yaml"
+        "tsql"
       ],
-      "file": "packs/yaml.json",
-      "size": "493 B",
+      "file": "packs/tsql.json",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "toml",
-      "name": "TOML",
-      "category": "Config & Data",
-      "extensions": [
-        "toml"
-      ],
-      "file": "packs/toml.json",
-      "size": "428 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "ini",
-      "name": "INI / Properties / Env",
-      "category": "Config & Data",
-      "extensions": [
-        "ini",
-        "cfg",
-        "properties",
-        "env"
-      ],
-      "file": "packs/ini.json",
-      "size": "484 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "csv",
-      "name": "CSV / TSV",
-      "category": "Config & Data",
-      "extensions": [
-        "csv",
-        "tsv"
-      ],
-      "file": "packs/csv.json",
-      "size": "400 B",
-      "tiers": [
-        "Syntax",
-        "Snippets"
-      ]
-    },
-    {
-      "id": "proto",
-      "name": "Protocol Buffers",
-      "category": "Config & Data",
-      "extensions": [
-        "proto"
-      ],
-      "file": "packs/proto.json",
-      "size": "687 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
         "Diagnostics"
       ]
     },
     {
-      "id": "hcl",
-      "name": "HCL / Terraform",
-      "category": "Config & DevOps",
+      "id": "mongodb",
+      "name": "MongoDB Query",
+      "category": "Database & Query",
       "extensions": [
-        "hcl",
-        "tf",
-        "tfvars"
+        "mql"
       ],
-      "file": "packs/hcl.json",
-      "size": "611 B",
+      "file": "packs/mongodb.json",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics"
       ]
     },
     {
-      "id": "nix",
-      "name": "Nix",
-      "category": "Config & Data",
+      "id": "promql",
+      "name": "PromQL",
+      "category": "Database & Query",
       "extensions": [
-        "nix"
+        "promql"
       ],
-      "file": "packs/nix.json",
-      "size": "579 B",
+      "file": "packs/promql.json",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics"
       ]
     },
     {
-      "id": "cue",
-      "name": "CUE",
-      "category": "Config & Data",
+      "id": "kql",
+      "name": "Kusto (KQL)",
+      "category": "Database & Query",
       "extensions": [
-        "cue"
+        "kql",
+        "csl"
       ],
-      "file": "packs/cue.json",
-      "size": "546 B",
+      "file": "packs/kql.json",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "rst",
-      "name": "reStructuredText",
-      "category": "Docs & Markup",
-      "extensions": [
-        "rst"
-      ],
-      "file": "packs/rst.json",
-      "size": "501 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "latex",
-      "name": "LaTeX",
-      "category": "Docs & Markup",
-      "extensions": [
-        "tex",
-        "sty",
-        "cls",
-        "bib"
-      ],
-      "file": "packs/latex.json",
-      "size": "627 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "asciidoc",
-      "name": "AsciiDoc",
-      "category": "Docs & Markup",
-      "extensions": [
-        "adoc",
-        "asciidoc"
-      ],
-      "file": "packs/asciidoc.json",
-      "size": "539 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "org",
-      "name": "Org-mode",
-      "category": "Docs & Markup",
-      "extensions": [
-        "org"
-      ],
-      "file": "packs/org.json",
-      "size": "488 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "gdscript",
-      "name": "GDScript (Godot)",
-      "category": "Game Dev & Shaders",
-      "extensions": [
-        "gd"
-      ],
-      "file": "packs/gdscript.json",
-      "size": "676 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments"
-      ]
-    },
-    {
-      "id": "gml",
-      "name": "GameMaker (GML)",
-      "category": "Game Dev & Shaders",
-      "extensions": [
-        "gml"
-      ],
-      "file": "packs/gml.json",
-      "size": "613 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
         "Diagnostics"
-      ]
-    },
-    {
-      "id": "glsl",
-      "name": "GLSL Shader",
-      "category": "Game Dev & Shaders",
-      "extensions": [
-        "glsl",
-        "vert",
-        "frag",
-        "comp",
-        "geom"
-      ],
-      "file": "packs/glsl.json",
-      "size": "716 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "hlsl",
-      "name": "HLSL Shader",
-      "category": "Game Dev & Shaders",
-      "extensions": [
-        "hlsl",
-        "fx",
-        "fxh"
-      ],
-      "file": "packs/hlsl.json",
-      "size": "658 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "wgsl",
-      "name": "WebGPU (WGSL)",
-      "category": "Game Dev & Shaders",
-      "extensions": [
-        "wgsl"
-      ],
-      "file": "packs/wgsl.json",
-      "size": "621 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "shaderlab",
-      "name": "Unity ShaderLab",
-      "category": "Game Dev & Shaders",
-      "extensions": [
-        "shader",
-        "cginc"
-      ],
-      "file": "packs/shaderlab.json",
-      "size": "631 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Diagnostics"
-      ]
-    },
-    {
-      "id": "r",
-      "name": "R",
-      "category": "Scientific & Hardware",
-      "extensions": [
-        "r",
-        "R",
-        "rmd"
-      ],
-      "file": "packs/r.json",
-      "size": "623 B",
-      "tiers": [
-        "Syntax",
-        "Snippets",
-        "Comments",
-        "Execution"
       ]
     },
     {
       "id": "julia",
       "name": "Julia",
-      "category": "Scientific & Hardware",
+      "category": "Scientific & Math",
       "extensions": [
         "jl"
       ],
       "file": "packs/julia.json",
-      "size": "653 B",
+      "size": "0.6 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
+        "Diagnostics",
         "Execution"
       ]
     },
     {
       "id": "matlab",
-      "name": "MATLAB / Octave",
-      "category": "Scientific & Hardware",
+      "name": "MATLAB",
+      "category": "Scientific & Math",
       "extensions": [
-        "mat",
-        "mlx"
+        "m",
+        "mat"
       ],
       "file": "packs/matlab.json",
-      "size": "590 B",
+      "size": "0.6 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "octave",
+      "name": "GNU Octave",
+      "category": "Scientific & Math",
+      "extensions": [
+        "oct"
+      ],
+      "file": "packs/octave.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "wolfram",
+      "name": "Wolfram Language",
+      "category": "Scientific & Math",
+      "extensions": [
+        "wl",
+        "wls",
+        "nb"
+      ],
+      "file": "packs/wolfram.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "sas",
+      "name": "SAS",
+      "category": "Scientific & Math",
+      "extensions": [
+        "sas"
+      ],
+      "file": "packs/sas.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "stata",
+      "name": "Stata",
+      "category": "Scientific & Math",
+      "extensions": [
+        "do",
+        "ado"
+      ],
+      "file": "packs/stata.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "spss",
+      "name": "SPSS Syntax",
+      "category": "Scientific & Math",
+      "extensions": [
+        "sps"
+      ],
+      "file": "packs/spss.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "scilab",
+      "name": "Scilab",
+      "category": "Scientific & Math",
+      "extensions": [
+        "sce",
+        "sci"
+      ],
+      "file": "packs/scilab.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "apl",
+      "name": "APL",
+      "category": "Scientific & Math",
+      "extensions": [
+        "apl",
+        "dyalog"
+      ],
+      "file": "packs/apl.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "j",
+      "name": "J",
+      "category": "Scientific & Math",
+      "extensions": [
+        "ijs"
+      ],
+      "file": "packs/j.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "k",
+      "name": "K / Q (kdb+)",
+      "category": "Scientific & Math",
+      "extensions": [
+        "q",
+        "k"
+      ],
+      "file": "packs/k.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "maxima",
+      "name": "Maxima",
+      "category": "Scientific & Math",
+      "extensions": [
+        "mac",
+        "wxm"
+      ],
+      "file": "packs/maxima.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "maple",
+      "name": "Maple",
+      "category": "Scientific & Math",
+      "extensions": [
+        "mpl",
+        "mw"
+      ],
+      "file": "packs/maple.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "gap",
+      "name": "GAP",
+      "category": "Scientific & Math",
+      "extensions": [
+        "g",
+        "gap"
+      ],
+      "file": "packs/gap.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "stan",
+      "name": "Stan",
+      "category": "Scientific & Math",
+      "extensions": [
+        "stan"
+      ],
+      "file": "packs/stan.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "modelica",
+      "name": "Modelica",
+      "category": "Scientific & Math",
+      "extensions": [
+        "mo"
+      ],
+      "file": "packs/modelica.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "prolog",
+      "name": "Prolog",
+      "category": "Functional",
+      "extensions": [
+        "pl",
+        "pro"
+      ],
+      "file": "packs/prolog.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "category": "Functional",
+      "extensions": [
+        "m"
+      ],
+      "file": "packs/mercury.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "datalog",
+      "name": "Datalog",
+      "category": "Database & Query",
+      "extensions": [
+        "dl",
+        "datalog"
+      ],
+      "file": "packs/datalog.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "minizinc",
+      "name": "MiniZinc",
+      "category": "Scientific & Math",
+      "extensions": [
+        "mzn",
+        "dzn"
+      ],
+      "file": "packs/minizinc.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
       ]
     },
     {
       "id": "verilog",
-      "name": "Verilog / SystemVerilog",
-      "category": "Scientific & Hardware",
+      "name": "Verilog",
+      "category": "Hardware & Embedded",
       "extensions": [
         "v",
-        "sv",
-        "svh"
+        "vh"
       ],
       "file": "packs/verilog.json",
-      "size": "692 B",
+      "size": "0.6 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "systemverilog",
+      "name": "SystemVerilog",
+      "category": "Hardware & Embedded",
+      "extensions": [
+        "sv",
+        "svh"
+      ],
+      "file": "packs/systemverilog.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
         "Diagnostics"
       ]
     },
     {
       "id": "vhdl",
       "name": "VHDL",
-      "category": "Scientific & Hardware",
+      "category": "Hardware & Embedded",
       "extensions": [
         "vhd",
         "vhdl"
       ],
       "file": "packs/vhdl.json",
-      "size": "623 B",
+      "size": "0.6 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino (INO)",
+      "category": "Hardware & Embedded",
+      "extensions": [
+        "ino",
+        "pde"
+      ],
+      "file": "packs/arduino.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "cuda",
+      "name": "CUDA C++",
+      "category": "Hardware & Embedded",
+      "extensions": [
+        "cu",
+        "cuh"
+      ],
+      "file": "packs/cuda.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "opencl",
+      "name": "OpenCL C",
+      "category": "Hardware & Embedded",
+      "extensions": [
+        "cl"
+      ],
+      "file": "packs/opencl.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "glsl",
+      "name": "GLSL",
+      "category": "Blockchain & Shaders",
+      "extensions": [
+        "glsl",
+        "vert",
+        "frag",
+        "comp"
+      ],
+      "file": "packs/glsl.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "hlsl",
+      "name": "HLSL",
+      "category": "Blockchain & Shaders",
+      "extensions": [
+        "hlsl",
+        "fx",
+        "fxh"
+      ],
+      "file": "packs/hlsl.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "wgsl",
+      "name": "WGSL (WebGPU)",
+      "category": "Blockchain & Shaders",
+      "extensions": [
+        "wgsl"
+      ],
+      "file": "packs/wgsl.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "metal",
+      "name": "Metal Shading",
+      "category": "Blockchain & Shaders",
+      "extensions": [
+        "metal"
+      ],
+      "file": "packs/metal.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
       ]
     },
     {
       "id": "solidity",
       "name": "Solidity",
-      "category": "Blockchain & Emerging",
+      "category": "Blockchain & Shaders",
       "extensions": [
         "sol"
       ],
       "file": "packs/solidity.json",
-      "size": "807 B",
+      "size": "0.7 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "vyper",
+      "name": "Vyper",
+      "category": "Blockchain & Shaders",
+      "extensions": [
+        "vy"
+      ],
+      "file": "packs/vyper.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
         "Diagnostics"
       ]
     },
     {
       "id": "move",
       "name": "Move",
-      "category": "Blockchain & Emerging",
+      "category": "Blockchain & Shaders",
       "extensions": [
         "move"
       ],
       "file": "packs/move.json",
-      "size": "655 B",
+      "size": "0.6 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments",
         "Diagnostics"
       ]
     },
     {
       "id": "cairo",
-      "name": "Cairo",
-      "category": "Blockchain & Emerging",
+      "name": "Cairo (Starknet)",
+      "category": "Blockchain & Shaders",
       "extensions": [
         "cairo"
       ],
       "file": "packs/cairo.json",
-      "size": "586 B",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
       ]
     },
     {
-      "id": "vyper",
-      "name": "Vyper",
-      "category": "Blockchain & Emerging",
+      "id": "clarity",
+      "name": "Clarity",
+      "category": "Blockchain & Shaders",
       "extensions": [
-        "vy"
+        "clar"
       ],
-      "file": "packs/vyper.json",
-      "size": "631 B",
+      "file": "packs/clarity.json",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
       ]
     },
     {
-      "id": "gleam",
-      "name": "Gleam",
-      "category": "Blockchain & Emerging",
+      "id": "ink",
+      "name": "ink! (Rust)",
+      "category": "Blockchain & Shaders",
       "extensions": [
-        "gleam"
+        "ink"
       ],
-      "file": "packs/gleam.json",
-      "size": "550 B",
+      "file": "packs/ink.json",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
       ]
     },
     {
-      "id": "mojo",
-      "name": "Mojo",
-      "category": "Blockchain & Emerging",
+      "id": "chisel",
+      "name": "Chisel (Scala HDL)",
+      "category": "Hardware & Embedded",
       "extensions": [
-        "mojo",
-        "🔥"
+        "chisel"
       ],
-      "file": "packs/mojo.json",
-      "size": "608 B",
+      "file": "packs/chisel.json",
+      "size": "0.5 KB",
       "tiers": [
         "Syntax",
         "Snippets",
-        "Comments"
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "bluespec",
+      "name": "Bluespec (BSV)",
+      "category": "Hardware & Embedded",
+      "extensions": [
+        "bsv"
+      ],
+      "file": "packs/bluespec.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "spice",
+      "name": "SPICE Netlist",
+      "category": "Hardware & Embedded",
+      "extensions": [
+        "sp",
+        "cir",
+        "net"
+      ],
+      "file": "packs/spice.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "gcode",
+      "name": "G-Code (CNC/3D)",
+      "category": "Hardware & Embedded",
+      "extensions": [
+        "gcode",
+        "nc",
+        "ngc"
+      ],
+      "file": "packs/gcode.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "zsh",
+      "name": "Zsh",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "zsh"
+      ],
+      "file": "packs/zsh.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "fish",
+      "name": "Fish Shell",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "fish"
+      ],
+      "file": "packs/fish.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "nushell",
+      "name": "Nushell",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "nu"
+      ],
+      "file": "packs/nushell.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "batch",
+      "name": "Windows Batch",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "bat",
+        "cmd"
+      ],
+      "file": "packs/batch.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "awk",
+      "name": "AWK",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "awk",
+        "gawk"
+      ],
+      "file": "packs/awk.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "sed",
+      "name": "Sed",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "sed"
+      ],
+      "file": "packs/sed.json",
+      "size": "0.4 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "ansible",
+      "name": "Ansible Playbook",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "ansible"
+      ],
+      "file": "packs/ansible.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes YAML",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "k8s"
+      ],
+      "file": "packs/kubernetes.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "nginx",
+      "name": "Nginx Config",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "nginx",
+        "conf"
+      ],
+      "file": "packs/nginx.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "apache",
+      "name": "Apache Config",
+      "category": "Shell & DevOps",
+      "extensions": [
+        "htaccess"
+      ],
+      "file": "packs/apache.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "gdscript",
+      "name": "GDScript (Godot)",
+      "category": "Scripting",
+      "extensions": [
+        "gd"
+      ],
+      "file": "packs/gdscript.json",
+      "size": "0.6 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "squirrel",
+      "name": "Squirrel",
+      "category": "Scripting",
+      "extensions": [
+        "nut"
+      ],
+      "file": "packs/squirrel.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "angelscript",
+      "name": "AngelScript",
+      "category": "Scripting",
+      "extensions": [
+        "as",
+        "angelscript"
+      ],
+      "file": "packs/angelscript.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "pawn",
+      "name": "Pawn",
+      "category": "Scripting",
+      "extensions": [
+        "pwn",
+        "inc"
+      ],
+      "file": "packs/pawn.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "skript",
+      "name": "Skript",
+      "category": "Scripting",
+      "extensions": [
+        "sk"
+      ],
+      "file": "packs/skript.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "autohotkey",
+      "name": "AutoHotkey",
+      "category": "Scripting",
+      "extensions": [
+        "ahk"
+      ],
+      "file": "packs/autohotkey.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "autoit",
+      "name": "AutoIt",
+      "category": "Scripting",
+      "extensions": [
+        "au3"
+      ],
+      "file": "packs/autoit.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "applescript",
+      "name": "AppleScript",
+      "category": "Scripting",
+      "extensions": [
+        "scpt",
+        "applescript"
+      ],
+      "file": "packs/applescript.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "wren",
+      "name": "Wren",
+      "category": "Scripting",
+      "extensions": [
+        "wren"
+      ],
+      "file": "packs/wren.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "gravity",
+      "name": "Gravity",
+      "category": "Scripting",
+      "extensions": [
+        "gravity"
+      ],
+      "file": "packs/gravity.json",
+      "size": "0.5 KB",
+      "tiers": [
+        "Syntax",
+        "Snippets",
+        "Diagnostics"
       ]
     }
   ]

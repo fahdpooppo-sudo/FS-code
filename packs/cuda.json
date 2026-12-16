@@ -1,0 +1,37 @@
+{
+  "id": "cuda",
+  "displayName": "CUDA C++",
+  "extensions": [
+    "cu",
+    "cuh"
+  ],
+  "keywords": [
+    "__global__",
+    "__device__",
+    "__host__",
+    "__shared__",
+    "cudaMalloc",
+    "cudaMemcpy",
+    "cudaFree",
+    "threadIdx",
+    "blockIdx",
+    "blockDim",
+    "gridDim",
+    "void",
+    "int",
+    "float"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "__global__ void kernel() {}\nint main() {\n  kernel<<<1, 1>>>();\n  return 0;\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

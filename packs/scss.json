@@ -16,31 +16,23 @@
     "for",
     "each",
     "while",
+    "function",
     "return",
     "color",
-    "background",
     "display",
-    "flex",
-    "grid",
-    "margin",
-    "padding"
+    "flex"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "$accent: #5b8def;\n.btn { color: $accent; }"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

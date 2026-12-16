@@ -2,14 +2,17 @@
   "id": "nim",
   "displayName": "Nim",
   "extensions": [
-    "nim"
+    "nim",
+    "nims"
   ],
   "keywords": [
     "proc",
     "func",
     "method",
-    "var",
+    "template",
+    "macro",
     "let",
+    "var",
     "const",
     "type",
     "object",
@@ -17,33 +20,30 @@
     "if",
     "elif",
     "else",
-    "for",
-    "while",
     "case",
     "of",
+    "for",
+    "while",
     "return",
     "import",
     "from",
+    "export",
     "true",
     "false",
-    "nil"
+    "nil",
+    "echo"
   ],
   "lineComment": "#",
   "blockCommentStart": "#[",
   "blockCommentEnd": "]#",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "echo \"Hello, FS Code!\""
+    }
+  ],
   "execution": {
     "mode": "wandbox",
     "compilerKey": "nim"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Execution"
-  ]
+  }
 }

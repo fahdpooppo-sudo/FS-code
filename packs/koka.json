@@ -1,0 +1,36 @@
+{
+  "id": "koka",
+  "displayName": "Koka",
+  "extensions": [
+    "kk"
+  ],
+  "keywords": [
+    "module",
+    "import",
+    "fun",
+    "val",
+    "var",
+    "effect",
+    "handler",
+    "with",
+    "match",
+    "if",
+    "then",
+    "else",
+    "return",
+    "println"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "fun main() {\n  println(\"Hello, FS Code!\")\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

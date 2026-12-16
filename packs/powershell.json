@@ -13,30 +13,36 @@
     "process",
     "end",
     "if",
-    "else",
     "elseif",
+    "else",
+    "switch",
     "foreach",
+    "for",
     "while",
+    "do",
     "return",
+    "try",
+    "catch",
+    "finally",
+    "throw",
     "Write-Host",
+    "Get-Item",
+    "Set-Location",
     "true",
-    "false"
+    "false",
+    "null"
   ],
   "lineComment": "#",
   "blockCommentStart": "<#",
   "blockCommentEnd": "#>",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "Write-Host \"Hello, FS Code!\""
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments"
-  ]
+  }
 }

@@ -1,0 +1,34 @@
+{
+  "id": "opencl",
+  "displayName": "OpenCL C",
+  "extensions": [
+    "cl"
+  ],
+  "keywords": [
+    "__kernel",
+    "__global",
+    "__local",
+    "__constant",
+    "__private",
+    "get_global_id",
+    "get_local_id",
+    "barrier",
+    "void",
+    "int",
+    "float",
+    "float4"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "__kernel void add(__global float* a) {\n  int id = get_global_id(0);\n}"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

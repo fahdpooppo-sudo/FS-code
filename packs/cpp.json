@@ -3,67 +3,56 @@
   "displayName": "C++",
   "extensions": [
     "cpp",
-    "hpp",
     "cc",
     "cxx",
-    "hh"
+    "hpp",
+    "hh",
+    "hxx"
   ],
   "keywords": [
-    "int",
-    "char",
-    "float",
-    "double",
-    "void",
-    "auto",
-    "class",
-    "struct",
+    "include",
     "namespace",
     "using",
-    "template",
-    "typename",
+    "class",
+    "struct",
     "public",
     "private",
     "protected",
     "virtual",
     "override",
+    "template",
+    "typename",
+    "auto",
     "const",
     "constexpr",
-    "nullptr",
-    "new",
-    "delete",
+    "void",
+    "int",
+    "double",
+    "bool",
     "if",
     "else",
     "for",
     "while",
     "return",
-    "include"
+    "try",
+    "catch",
+    "new",
+    "delete",
+    "nullptr",
+    "true",
+    "false"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
   "snippets": [
     {
-      "label": "main()",
-      "code": "#include <iostream>\nint main() {\n  std::cout << \"Hello FS Code\\n\";\n  return 0;\n}"
-    },
-    {
-      "label": "cout",
-      "code": "std::cout <<  << std::endl;"
+      "label": "hello",
+      "code": "#include <iostream>\n\nint main() {\n    std::cout << \"Hello, FS Code!\" << std::endl;\n    return 0;\n}"
     }
   ],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
   "execution": {
     "mode": "wandbox",
-    "compilerKey": "c++"
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics",
-    "Execution"
-  ]
+    "compilerKey": "cpp"
+  }
 }

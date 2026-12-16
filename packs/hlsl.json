@@ -1,44 +1,36 @@
 {
   "id": "hlsl",
-  "displayName": "HLSL Shader",
+  "displayName": "HLSL",
   "extensions": [
     "hlsl",
     "fx",
     "fxh"
   ],
   "keywords": [
-    "void",
-    "float",
+    "cbuffer",
+    "struct",
     "float2",
     "float3",
     "float4",
     "float4x4",
-    "int",
-    "cbuffer",
-    "struct",
     "Texture2D",
     "SamplerState",
-    "if",
-    "else",
-    "for",
-    "return"
+    "SV_POSITION",
+    "SV_Target",
+    "return",
+    "void"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "float4 PSMain() : SV_Target {\n  return float4(1.0, 1.0, 1.0, 1.0);\n}"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

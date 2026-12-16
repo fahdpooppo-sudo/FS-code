@@ -7,31 +7,28 @@
   "keywords": [
     "MsgBox",
     "Send",
-    "Run",
+    "Return",
     "If",
     "Else",
     "Loop",
-    "Return",
-    "ExitApp",
+    "While",
+    "Function",
     "Global",
-    "Local"
+    "Local",
+    "True",
+    "False"
   ],
   "lineComment": ";",
-  "blockCommentStart": "/*",
-  "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "MsgBox, Hello, FS Code!"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

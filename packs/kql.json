@@ -1,0 +1,35 @@
+{
+  "id": "kql",
+  "displayName": "Kusto (KQL)",
+  "extensions": [
+    "kql",
+    "csl"
+  ],
+  "keywords": [
+    "where",
+    "project",
+    "extend",
+    "summarize",
+    "by",
+    "order",
+    "top",
+    "take",
+    "limit",
+    "join",
+    "count",
+    "ago"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "StormEvents\n| summarize Count = count() by State\n| top 10 by Count"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

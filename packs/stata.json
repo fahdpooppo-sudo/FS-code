@@ -1,0 +1,37 @@
+{
+  "id": "stata",
+  "displayName": "Stata",
+  "extensions": [
+    "do",
+    "ado"
+  ],
+  "keywords": [
+    "use",
+    "clear",
+    "generate",
+    "replace",
+    "summarize",
+    "regress",
+    "if",
+    "in",
+    "by",
+    "foreach",
+    "forvalues",
+    "display",
+    "program",
+    "end"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "display \"Hello, FS Code!\""
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

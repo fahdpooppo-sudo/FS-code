@@ -11,26 +11,23 @@
     "testImplementation",
     "android",
     "repositories",
-    "id",
-    "alias",
+    "mavenCentral",
+    "google",
+    "task",
+    "def",
     "apply"
   ],
   "lineComment": "//",
   "blockCommentStart": "/*",
   "blockCommentEnd": "*/",
-  "snippets": [],
-  "diagnostics": {
-    "checkBrackets": true,
-    "checkStrings": true
-  },
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "plugins {\n    id \"java\"\n}\nrepositories { mavenCentral() }"
+    }
+  ],
   "execution": {
     "mode": "none",
     "compilerKey": ""
-  },
-  "supportTiers": [
-    "Syntax",
-    "Snippets",
-    "Comments",
-    "Diagnostics"
-  ]
+  }
 }

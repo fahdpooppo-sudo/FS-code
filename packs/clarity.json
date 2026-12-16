@@ -1,0 +1,33 @@
+{
+  "id": "clarity",
+  "displayName": "Clarity",
+  "extensions": [
+    "clar"
+  ],
+  "keywords": [
+    "define-public",
+    "define-read-only",
+    "define-private",
+    "define-data-var",
+    "define-map",
+    "let",
+    "if",
+    "begin",
+    "ok",
+    "err",
+    "tx-sender"
+  ],
+  "lineComment": ";",
+  "blockCommentStart": null,
+  "blockCommentEnd": null,
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "(define-read-only (say-hi)\n  (ok \"Hello, FS Code!\"))"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}

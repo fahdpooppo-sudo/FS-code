@@ -1,0 +1,34 @@
+{
+  "id": "mongodb",
+  "displayName": "MongoDB Query",
+  "extensions": [
+    "mql"
+  ],
+  "keywords": [
+    "db",
+    "find",
+    "findOne",
+    "insertOne",
+    "updateOne",
+    "deleteOne",
+    "aggregate",
+    "match",
+    "group",
+    "sort",
+    "limit",
+    "project"
+  ],
+  "lineComment": "//",
+  "blockCommentStart": "/*",
+  "blockCommentEnd": "*/",
+  "snippets": [
+    {
+      "label": "hello",
+      "code": "db.users.find({ active: true }).limit(10);"
+    }
+  ],
+  "execution": {
+    "mode": "none",
+    "compilerKey": ""
+  }
+}
