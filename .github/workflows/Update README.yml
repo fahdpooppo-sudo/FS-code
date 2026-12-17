@@ -1,0 +1,173 @@
+name: Update README Automatically
+
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+    inputs:
+      app_site_url:
+        description: 'Your F-Studio Apps website URL'
+        required: false
+        default: 'https://f-studio.pages.dev'
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Generate & Commit README.md
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Generate README.md from Latest Release & Screenshots
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          SITE_URL: ${{ github.event.inputs.app_site_url || 'https://f-studio.pages.dev' }}
+        run: |
+          python3 - << 'PYEOF'
+          import json, os, urllib.request
+
+          repo = os.environ["REPO"]
+          token = os.environ["GH_TOKEN"]
+          site_url = os.environ["SITE_URL"].strip()
+
+          # Fetch latest release info (safe fallback if no release published yet)
+          tag = "v1.7.0"
+          notes = ""
+          assets = []
+          try:
+              req = urllib.request.Request(
+                  f"https://api.github.com/repos/{repo}/releases/latest",
+                  headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json", "User-Agent": "readme-bot"}
+              )
+              with urllib.request.urlopen(req, timeout=15) as r:
+                  data = json.loads(r.read().decode("utf-8"))
+                  tag = data.get("tag_name") or tag
+                  notes = (data.get("body") or "").strip()
+                  assets = data.get("assets") or []
+          except Exception as e:
+              print(f"No published release fetched yet ({e}); using defaults.")
+
+          if not notes:
+              notes = "\n".join([
+                  "- **Monochrome Pro Dark (#10) & Clean Daylight Light (#09)** themes with first-launch mode picker",
+                  "- **20 Real Offline Plugins** with in-editor quick runner and project/file picker",
+                  "- **Separated Account & Settings** with wide GitHub OAuth bar and connected status badge",
+                  "- **GitHub Clone** listing your own repositories with automatic `-backup` and `-fs-code-edited` safe dual-copy saving",
+                  "- **Clear Loading Overlays** for catalog loading, downloads, and cloud sync",
+                  "- **Removed AI Tab** for a faster, leaner release (planned optionally as a local-model update later)"
+              ])
+
+          # Detect screenshots inside screenshots/ folder
+          shot_dir = "screenshots"
+          shots_block = "> Add your screenshots inside a `screenshots/` folder in this repository — the workflow automatically displays them here."
+          if os.path.isdir(shot_dir):
+              exts = (".png", ".jpg", ".jpeg", ".webp")
+              imgs = sorted(f for f in os.listdir(shot_dir) if f.lower().endswith(exts))[:4]
+              if imgs:
+                  cols = "".join(f'<td><img src="screenshots/{img}" alt="{img}" width="210"></td>' for img in imgs)
+                  shots_block = f"<table>\n  <tr>{cols}</tr>\n</table>"
+
+          # Format direct release asset links
+          if assets:
+              asset_lines = []
+              for a in assets:
+                  name = a.get("name", "")
+                  url = a.get("browser_download_url", "")
+                  size_mb = a.get("size", 0) / (1024 * 1024)
+                  if name and url:
+                      asset_lines.append(f"- [`{name}`]({url}) ({size_mb:.1f} MB)")
+              direct_files = "\n".join(asset_lines)
+          else:
+              direct_files = f"> View downloadable files on the [Releases page](https://github.com/{repo}/releases/latest)."
+
+          readme = f"""# FS Code
+
+          <p>
+            <a href="https://github.com/{repo}/releases/latest">
+              <img src="https://img.shields.io/github/v/release/{repo}?style=for-the-badge&color=22c55e" alt="Release">
+            </a>
+            <a href="https://github.com/{repo}/releases">
+              <img src="https://img.shields.io/github/downloads/{repo}/total?style=for-the-badge&color=2563eb" alt="Downloads">
+            </a>
+            <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+">
+            <img src="https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+            <img src="https://img.shields.io/badge/Linux-.deb%20%7C%20AppImage%20%7C%20tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+            <img src="https://img.shields.io/github/license/{repo}?style=for-the-badge&color=f97316" alt="License">
+          </p>
+
+          **FS Code** is a fast, ad-free, offline-first code editor and IDE by **F-Studio** — combining multi-language editing (200+ packs), live HTML/CSS/JS preview, interactive terminal, 20 real offline plugins, and seamless GitHub integration across **Android, Windows, Linux, and Web (PWA)**.
+
+          ---
+
+          ## Screenshots
+
+          {shots_block}
+
+          ---
+
+          ## What's New in {tag}
+
+          {notes}
+
+          ---
+
+          ## Key Features
+
+          - **Offline-First Code Editor:** Multi-tab editing, syntax highlighting, line numbers, undo/redo, symbol bar, autocomplete, and auto-save.
+          - **20 Built-in Real Plugins:** Minifier, Beautifier, JSON↔CSV, Base64, URL Encode/Decode, Security Audit, TODO Scanner, Code Metrics, SHA-256, SQL Formatter, HTML SEO Audit, and more.
+          - **Live Web Preview & Remote Runner:** Fullscreen HTML + CSS + JS preview and Wandbox execution for Python, Kotlin, C++, Java, Go, Rust, and JS.
+          - **Interactive Terminal:** File management, search, and project commands directly inside the editor.
+          - **GitHub Integration:** Clone your repositories, push manually or automatically on save, and cloud backup (`fscode-cloud-sync`).
+          - **Multi-Platform Suite:** Available on Android (APK), Windows (EXE), Linux (`.deb`, `.AppImage`, `.tar.gz`), and Web (PWA).
+
+          ---
+
+          ## Requirements
+
+          - **Android:** 7.0 (Nougat) or above (`API 24+`)
+          - **Windows:** Windows 10 / 11 (64-bit) *(click "More info" → "Run anyway" on unsigned SmartScreen prompt)*
+          - **Linux:** `x86_64` — `.deb` (Ubuntu/Debian/Mint/Kali), `.AppImage` (universal), or `.tar.gz` (portable for Arch & others)
+          - **Web / PWA:** Any modern browser
+
+          ---
+
+          ## Download
+
+          <p>
+            <a href="https://github.com/{repo}/releases/latest">
+              <img src="https://img.shields.io/badge/GET%20IT%20ON-GITHUB%20RELEASES-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases">
+            </a>
+            <a href="{site_url}">
+              <img src="https://img.shields.io/badge/GET%20IT%20ON-F--STUDIO%20APPS-F5C542?style=for-the-badge&labelColor=1F2937" alt="F-Studio Apps">
+            </a>
+          </p>
+
+          ### Direct Downloads ({tag})
+
+          {direct_files}
+
+          [View all releases](https://github.com/{repo}/releases)
+          """
+
+          # Remove leading indentation added by Python triple-quoted block
+          import textwrap
+          open("README.md", "w", encoding="utf-8").write(textwrap.dedent(readme).lstrip())
+          print(f"README.md updated for {tag} ({len(assets)} assets).")
+          PYEOF
+
+      - name: Commit & Push Updated README.md
+        run: |
+          if git diff --quiet README.md && git ls-files --error-unmatch README.md >/dev/null 2>&1; then
+            echo "README.md is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: auto-update README.md from latest release"
+          git push
