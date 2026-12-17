@@ -9,7 +9,7 @@ FS Code
 <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+">
 <img src="https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
 <img src="https://img.shields.io/badge/Linux-.deb%20%7C%20AppImage%20%7C%20tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-<img src="https://img.shields.io/github/license/fahdpooppo-sudo/FS-code?style=for-the-badge&color=f97316" alt="License">
+<a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-ALL%20RIGHTS%20RESERVED-f97316?style=for-the-badge" alt="License: All Rights Reserved"></a>
 </p>
 FS Code is a fast, ad-free, offline-first code editor and IDE by F-Studio — combining multi-language editing (200+ packs), live HTML/CSS/JS preview, interactive terminal, 20 real offline plugins, and seamless GitHub integration across Android, Windows, Linux, and Web (PWA).
 Screenshots
