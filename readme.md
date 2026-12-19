@@ -38,7 +38,7 @@ Download
 <a href="https://github.com/fahdpooppo-sudo/FS-code/releases/latest">
 <img src="https://img.shields.io/badge/GET%20IT%20ON-GITHUB%20RELEASES-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases">
 </a>
-<a href="https://f-studio.pages.dev">
+<a href="https://f-studio-apps.foo.ng/FS-code">
 <img src="https://img.shields.io/badge/GET%20IT%20ON-F--STUDIO%20APPS-F5C542?style=for-the-badge&labelColor=1F2937" alt="F-Studio Apps">
 </a>
 </p>
