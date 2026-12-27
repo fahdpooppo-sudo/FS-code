@@ -1,0 +1,62 @@
+# === Secrets & Signing (IMPORTANT) ===
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+local.properties
+google-services.json
+keystore.properties
+signing.properties
+
+# === Android / Gradle / Kotlin ===
+*.apk
+*.aab
+*.ap_
+*.dex
+.gradle/
+build/
+app/build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+output-metadata.json
+
+# === IDE & Editors ===
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# === Node / Web / Cloudflare ===
+node_modules/
+dist/
+.next/
+.wrangler/
+.dev.vars
+npm-debug.log*
+yarn-error.log*
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# === OS & Misc ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.part
